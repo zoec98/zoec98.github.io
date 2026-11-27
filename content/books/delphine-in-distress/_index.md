@@ -41,7 +41,6 @@ Read below, or click on the image for the EPUB download:
 
 [![](delphine-title.jpg)](delphine-in-distress.epub)
 
-
 # Delphine in Distress
 
 ### Engineering
