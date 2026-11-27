@@ -73,5 +73,6 @@ Zoé's Stories
 - Something about Zoé: /books/something-about-zoe/
 - Sol Invictus: /books/sol-invictus/
 - Survivors: /books/survivors/
+- Slave to the Machine: /books/slave-to-the-machine/
 
 
