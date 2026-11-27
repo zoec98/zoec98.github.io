@@ -36,11 +36,11 @@ Read below, or click on the image for the EPUB download:
 
 Do you know what an Alcubierre drive is?
 A theoretical marvel of physics and mathematics,
-it's a concept for a warp drive, science fiction anchored in hard calculations.
+it's a concept for a warp drive—science fiction anchored in hard calculations.
 The idea involves creating a bubble of spacetime around a spacecraft,
 contracting spacetime in front and expanding it behind, enabling faster-than-light travel without violating relativity.
 The catch?
-It requires inconceivably vast amounts of energy, stellar quantities, to bend spacetime itself.
+It requires inconceivably vast amounts of energy—stellar quantities—to bend spacetime itself.
 
 Also, it does not exist.
 
@@ -48,7 +48,7 @@ What does exist, however, is the Large Hadron Collider (LHC) at CERN, a stunning
 Beneath the Earth, hundreds of meters down, lies a circular tunnel stretching 27 kilometers in circumference.
 Inside it, a vacuum-sealed pipe forms the battleground for subatomic particles.
 Within this pipe,
-matter is accelerated close to the speed of light in opposing directions, clockwise and counterclockwise.
+matter is accelerated close to the speed of light in opposing directions—clockwise and counterclockwise.
 
 These particles are orchestrated to collide at meticulously planned locations where massive detectors lie in wait.
 One such detector, weighing an extraordinary 6,500 tons, is stationed near Geneva International Airport in Meyrin.
@@ -64,11 +64,11 @@ somewhere nondescript in the french countryside.
 Officially just one of several minor accelerator stations supporting the larger experiments.
 Unofficially, very unofficially and completely off the books,
 it is home to the Exotic Matter Synchrotron
-(EMS), a facility so clandestine it doesn't appear on any diagram or funding disclosure.
+(EMS)—a facility so clandestine it doesn't appear on any diagram or funding disclosure.
 
 Officially,
-the LHC’s two particle injector sources, the Proton Synchrotron (PS)
-and the Super Proton Synchrotron (SPS), perform essential tasks.
+the LHC’s two particle injector sources—the Proton Synchrotron (PS)
+and the Super Proton Synchrotron (SPS)—perform essential tasks.
 These injectors accelerate particles to a fraction beneath light speed before funneling them into the main ring,
 setting the stage for high-energy collisions.
 
@@ -77,10 +77,12 @@ It exists outside official boundaries,
 built to perform experiments on phenomena even physics textbooks dare not speculate about.
 It is here that the real warping of reality begins.
 
+
+
 With the EMS, we forge something far beyond the grasp of traditional particle physics:
 packetized beams of exotic matter, the same hypothetical substance envisioned in theories like the Alcubierre drive.
 These beams are injected into the LHC’s ring, pushed to unimaginable velocities.
-As the energy density increases, compressing more and more energy into infinitesimally smaller volumes, we approach a frontier
+As the energy density increases—compressing more and more energy into infinitesimally smaller volumes—we approach a frontier
 where conventional physics breaks down.
 Then, we force these packets to collide.
 
@@ -94,7 +96,7 @@ Unofficially, it is a gateway to the impossible.
 Colliding packets of exotic matter does not result in mere warp bubbles or sci-fi propulsion systems.
 That would be pedestrian.
 Instead, the fabric of spacetime itself tears and frays, breaching the thin veil separating our reality from others.
-These rifts, transdimensional doors, open pathways to alternate versions of Earth.
+These rifts—transdimensional doors—open pathways to alternate versions of Earth.
 Variants where history diverged, took twisted turns, and created realities both horrifying and surreal.
 
 Using the EMS to manipulate quantum resonance, we fine-tune the collision frequencies,
@@ -102,7 +104,7 @@ dictating the specific exit point of the Exotic Transdimensional Gateway (ETG).
 This precision allows us to open doors to specific alternate Earths.
 
 Some are subtle nightmares: a world where a constructed virus didn’t just ravage populations but enslaved them,
-twisting humanity into mind-controlled drones, the world of the Changed.
+twisting humanity into mind-controlled drones – the world of the Changed.
 Others are bizarre reflections of our cultural evolution:
 a version of Earth where the drafting of women into World War II permanently altered gender dynamics,
 creating a society where uniformed,
@@ -112,16 +114,18 @@ Then there are the catastrophic horrors: an America that re-elected a fascist ca
 fully aware of the atrocities the Nazis committed,
 and reshaped itself into something worse.
 
-And Earths far stranger still, places so alien that even the term "Earth" seems inadequate,
+And Earths far stranger still—places so alien that even the term "Earth" seems inadequate,
 where biology, physics, and even consciousness itself are distorted beyond recognition.
 
 These gateways unveil endless possibilities, but also dangerous temptations.
 What happens when we peer too long into the abyss?
 Or worse, when something peers back?
 
-Hi, I’m Zoë.
+
+
+Hi, I’m Zoé.
 A former data scientist at CERN,
-now a prisoner and unwilling test subject at the ETG in Point 4, the facility that officially doesn’t exist.
+now a prisoner and unwilling test subject at the ETG in Point 4—the facility that officially doesn’t exist.
 
 I was born in 1998 in Grenoble to parents steeped in high-energy physics.
 My dad is a theoretician, working on quantum field theory, while my mom specializes in quantum chromodynamics.
@@ -137,14 +141,14 @@ I earned a modest living doing systems administration on the side, but it was CE
 By the time I was 20, I had landed a coveted summer internship, analyzing data from the Large Hadron Collider.
 
 Most people glaze over when I try to explain what I do,
-so here’s the short version: Hi, I’m Zoë, I do computers and big data.
+so here’s the short version: Hi, I’m Zoé, I do computers and big data.
 :-)
 
 At CERN, I was part of a team working on a cutting-edge large language model.
 The goal?
 To turn it into a revolutionary search engine using retrieval-augmented generation, or RAG.
 This approach feeds the AI every scrap of data in your possession,
-enabling it to retrieve precise information, or just fabricate a convincing answer.
+enabling it to retrieve precise information—or just fabricate a convincing answer.
 RAG was a dream for research efficiency but a security nightmare.
 Once the AI ingests your data, you hope it obeys commands like, “Don’t reveal this to unauthorized users.”
 But hope is a fragile safeguard.
@@ -152,11 +156,11 @@ But hope is a fragile safeguard.
 In my case, it failed spectacularly.
 
 During the COVID pandemic, at barely 22, I started noticing something strange.
-My AI endpoint began sharing bizarre, detailed stories about the EMS and ETG, terms I had never heard of.
+My AI endpoint began sharing bizarre, detailed stories about the EMS and ETG—terms I had never heard of.
 At first, I dismissed them as hallucinations; LLMs are infamous for inventing plausible nonsense.
 But then it began dropping URLs.
 These URLs led to restricted resources I couldn’t access,
-yet I managed to trace them back to our training corpus, the supposedly curated and sanitized source data for the model.
+yet I managed to trace them back to our training corpus—the supposedly curated and sanitized source data for the model.
 
 What I found was astonishing.
 
@@ -173,7 +177,7 @@ The deeper I dug, the more I realized the magnitude of what I’d uncovered. And
 I made it too easy for them.
 In hindsight, I practically gift-wrapped myself.
 My official reason for visiting Point 4 was
-to perform a routine systems installation, just another tech job in a string of tech jobs.
+to perform a routine systems installation—just another tech job in a string of tech jobs.
 But I had other plans.
 With my access codes, I bypassed the mundane levels and made my way to the ground floor of Point 4. There,
 I found it: a heavy door, unassuming but clearly not meant for my eyes.
@@ -190,7 +194,7 @@ They probably had been the moment my access codes flagged their systems.
 I didn’t fight. What would have been the point?
 
 That was two years ago.
-The world thinks I’m dead, killed in a gruesome traffic accident involving a fuel tanker.
+The world thinks I’m dead—killed in a gruesome traffic accident involving a fuel tanker.
 An "empty cask," they said.
 It’s a convenient story, tied up with the kind of grim believability that no one questions.
 But I didn’t die.
@@ -203,7 +207,7 @@ Other times, I’m left to rot in my cell, a metal collar locked around my neck,
 the tracker ensuring I can never go too far.
 
 When the boredom gnaws at me, I hack the entertainment system they installed in my room.
-It’s laughable, Windows-based, riddled with exploitable holes.
+It’s laughable—Windows-based, riddled with exploitable holes.
 Breaking into its guts is easy.
 But the proxy server that connects me to the outside world?
 Heavily restricted.
