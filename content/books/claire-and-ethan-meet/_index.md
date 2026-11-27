@@ -30,7 +30,6 @@ Read below, or click on the image for the EPUB download:
 
 [![](title.jpeg)](how-ethan-met-claire.epub)
 
-
 # Campus Canteen
 
 It was one of those strange, drifting days at the university, after the exams but before the great escape.
@@ -857,6 +856,7 @@ He turned.
 Ethan smiled, calm and steady.
 
 “I wouldn’t dream of it.”
+
 # Rope Workshop
 
 With the university almost empty for the summer, the arts building sat quietly in the afternoon light,
@@ -1955,7 +1955,7 @@ She knelt, he sat cross-legged.
 She poured coffee into cups, the steam curling between them.
 
 For a while, they ate in companionable silence.
-The pastry was dense but tender, and Ethan let the taste settle before he spoke.
+The pastry was dense but tender, and Ethan let the taste settle before he spoke.\
 
 “So,” he said, setting down his plate. “You want to talk. About spice.”
 
