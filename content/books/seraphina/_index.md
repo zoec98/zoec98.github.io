@@ -47,6 +47,21 @@ Read below, or click on the image for the EPUB download:
 
 [![](seraphina-title.jpg)](seraphina.epub)
 
+**Storycodes:** Mf, Ff, BDSM, noncon, coercion, abduction, institutional,
+discipline, humiliation, bondage, corset training, glove bondage, gag,
+hobble skirt, ballet boots, inspection, caning, Victorian, historical, marriage,
+ownership, confinement, hypnosis, prayer machine, poisoning, widowhood,
+
+**A Victorian tale of restraint, revenge, and the perilous seduction of power.**
+
+*In Victorian London and India, Seraphina endures punishment,
+widowhood, and scandal only to turn her enemies’ weapons into her own.
+Once a captive of corsets, boots, and veils, she rises to power as headmistress of Loch Thorne,
+reshaping the notorious reformatory into her vision of discipline and dignity.
+Yet with every corset laced tighter, every girl corrected into silence,
+she risks becoming the very figure she once sought to destroy.
+A darkly elegant story of revenge, control, and the uneasy boundary between survival and corruption.*
+
 # India
 
 The humid air clung to Seraphina’s skin as she sprinted through the tangled jungle,
@@ -667,6 +682,7 @@ Penelope’s smile didn’t falter.
 
 Seraphina looked away, her jaw tight.
 She had no intention of playing by their rules, but for now, she would bide her time.
+
 # Loch Thorne, Evening
 
 Sitting on the edge of the narrow bed, Seraphina fumbled uselessly at the buttons on her wrists.
@@ -964,7 +980,7 @@ Morag secured them tightly, buckling the straps with practiced efficiency.
 Next came the night corset, looser than the day version but longer, extending from her knees to her overbust.
 Morag laced it in two passes, humming softly under her breath as she pulled the laces taut.
 
-“Ye’ll get used tae it,” she said as she knotted the laces and sealed the knot with the screw and the washers, 
+“Ye’ll get used tae it,” she said as she knotted the laces and sealed the knot with the screw and the washers,
 and a final small dab of wax.
 “This one’s nothin’ compared tae yer trainin’ corset.”
 
@@ -1168,8 +1184,6 @@ The third strike bit cruelly against her skin, her fingers instinctively twitchi
 
 “Three,” she finished, her voice even. “Thank you, Miss Blackthorn.”
 
-![](seraphina.jpg)
-
 Tears pricked at the edges of her vision, but she held them back, forcing her mind to another place.
 She remembered a time in the jungle when she had stepped barefoot onto a thorny vine,
 its sharp barbs slicing deep into her skin.
@@ -1364,6 +1378,7 @@ The maids curtsied before stepping forward.
 Seraphina, still bound and gagged, was hauled unceremoniously to her feet.
 They marched her down the hallway, their footsteps heavy against the stone floor.
 In the dressing room, a single lacing bar hung ominously from the ceiling.
+
 # Loch Thorne, "Dressing Room"
 
 With practiced efficiency, Morag and Tatiana untied Seraphina’s wrists, though they kept the gag firmly in place.
@@ -1513,6 +1528,7 @@ her limited field of vision reinforcing her inability to look down or to the sid
 Tatiana stepped back, her critical eye assessing their work, while Morag gave a short nod of approval.
 “Right,” Morag said briskly.
 “Let’s take her tae Miss Blackthorn.”
+
 # Loch Thorne, "In Punishment"
 
 With Morag on one side and Tatiana on the other, they led Seraphina from the dressing room.
@@ -1842,7 +1858,7 @@ Under her tutelage, the girls learned to speak with sophistication.
 
 Through it all, Seraphina outwardly joined in the enthusiasm of her peers,
 discussing gowns and dances with the same demure excitement.
-She mastered the art of the coy smile, the flirtatious glance, 
+She mastered the art of the coy smile, the flirtatious glance,
 all while her mind remained firmly on her own objectives.
 As the ball approached, she felt the weight of expectation, of the roles they were preparing to play,
 but her resolve remained untouched.
@@ -2113,6 +2129,7 @@ As the music swelled and the ballroom spun around them, Seraphina allowed hersel
 to feel something beyond anger and resolve.
 She felt triumphant.
 And perhaps, just perhaps, she felt the faintest flicker of something else—a hope she hadn't dared to name before.
+
 # Thistledown House, London
 
 The morning light streamed through the tall windows of Thistledown House,
@@ -2476,6 +2493,7 @@ She would play the role of the obedient wife as skillfully as she had the obedie
 She would give him exactly what he wanted,
 all while waiting for the moment when she could take back the control he so clearly relished.
 For now, she rested in his arms, silent and composed, her thoughts a tapestry of patience and revenge.
+
 # Voyage to India
 
 The Major introduced her new personal maid the day after their wedding.
@@ -2999,6 +3017,7 @@ and for a few moments, the weight of mourning–of guilt, of resolve–seemed to
 When the cylinders stilled, and silence returned, Seraphina rose, her movements slow and deliberate.
 She adjusted the veil over her face, its soft lace brushing against her skin, and turned to leave the room.
 Though the Major was gone, the bindings remained, her mourning as much a part of her as the revenge she had carried out.
+
 # House in Madras
 
 The months following the Major's death unfurled with the relentless formality of Victorian mourning customs.
@@ -3436,7 +3455,7 @@ While Pike’s information was useful, Seraphina resolved to pursue a more direc
 She intended to approach Kemal Bey herself–but on her terms, and with her timing.
 Ascot presented the perfect opportunity.
 She was confident he would be there, gambling on horses in a last-ditch effort to chase solvency.
-He would be easy to spot, his face known to her from his frequent appearances in the Illustrated London News. 
+He would be easy to spot, his face known to her from his frequent appearances in the Illustrated London News.
 
 Before setting out, she penned an elegant, anonymous note on cream-laid paper,
 the ink drying quickly in the warm spring air.
@@ -3698,7 +3717,7 @@ Their meetings had grown more frequent, the nature of their interactions unmista
 Seraphina, receiving these updates, felt a sense of satisfaction.
 Her plan was unfolding as intended, each piece falling into place with precision.
 The scandal that would ensnare Lady Thistledown was nearing its precipice,
-and Seraphina remained confident that her strategy would yield the desired outcome. 
+and Seraphina remained confident that her strategy would yield the desired outcome.
 
 # Pub in Lambeth
 
@@ -3760,7 +3779,7 @@ Tom tipped his cap, a grin spreading across his face.
 Anytime you need somethin' done on the quiet, you know where to find us."
 
 With that, they departed, leaving Seraphina to her thoughts.
-The documents were now in her possession, a crucial piece of her plan to implicate the Lord in his Lady's affairs. 
+The documents were now in her possession, a crucial piece of her plan to implicate the Lord in his Lady's affairs.
 
 One morning soon after, an errand boy arrived breathlessly at the door of Seraphina's room.
 "Message for you, ma'am," he announced between gasps, extending a slightly crumpled envelope toward her.
@@ -3779,11 +3798,11 @@ nestled between a gentleman’s club and a publisher’s office, known for cater
 
 Wasting no time, Seraphina penned a note for the waiting errand boy to deliver to Felix Dunsley,
 a reporter at the Illustrated London News.
-Her message was anonymous, but concise: 
+Her message was anonymous, but concise:
 "Be present at the Albemarle Private Hotel on Wednesday evening, at the Stafford Mews entrance.
 Await further instructions.
 A scandal of considerable interest awaits."
-She handed the note to the boy, who accepted it with a nod, and watched as he darted off to complete his errand. 
+She handed the note to the boy, who accepted it with a nod, and watched as he darted off to complete his errand.
 
 Additionally, Seraphina instructed Pike to contact someone at the Yard.
 The unfolding events would soon involve a diplomatic incident requiring discreet handling.
@@ -3839,7 +3858,7 @@ she understood well enough that keeping this secret was essential to her own wel
 With all the pieces set upon the board, Seraphina awaited Wednesday evening with a sense of anticipation.
 Her plan was poised to unfold, each element arranged with meticulous precision.
 As the day approached, she remained confident,
-knowing that the scandal she intended to orchestrate would soon come to fruition. 
+knowing that the scandal she intended to orchestrate would soon come to fruition.
 
 # Albemarle Hotel
 
@@ -3894,7 +3913,7 @@ drawing Lord Thistledown into its web of intrigue and implication.
 
 ![](scandal-thistledown.jpg)
 
-*From the Illustrated London News: 
+*From the Illustrated London News:
 Lady Thistledown Discovered in a State of Impropriety–an Encounter of Notable Indiscretion with an Eastern Envoy.*
 
 Dunsley's piece in the Illustrated London News skirted the line of propriety,
