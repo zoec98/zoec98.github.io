@@ -36,7 +36,6 @@ Read below, or click on the image for the EPUB download:
 
 [![](claire-title.jpg)](claire-s-valentines-day.epub)
 
-
 # Claire's Valentine's Day
 
 Claire stood before the mirror in her bedroom, adjusting the high collar of her Victorian-style blouse.
@@ -945,7 +944,7 @@ She was a wreck.
 
 And still, there was one more call to go.
 
---- 
+---
 
 Shortly before four, Sophie appeared at her desk, leaning in close, her voice laced with amusement.
 
