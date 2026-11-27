@@ -46,20 +46,6 @@ Read below, or click on the image for the EPUB download:
 
 # The Citadel
 
-**Storycodes:** F/f, BDSM, Bondage, Humiliation, D/s, Exhibitionism, con
-
-**A guided tour of a medieval citadel turns into a sensual lesson in restraint,
-exposure, and surrender.**
-
-*When Sonia joins her colleagues on a tour of the old citadel in Bitche, she expects a history lesson, not an awakening.
-Their guide, Amelie, reveals a private collection of medieval punishment devices and selects Sonia as her subject.
-Locked in branks, stocks, fiddles, and the merciless stork,
-Sonia finds herself displayed, humiliated, and helpless before the group.
-Yet beneath the discomfort, a dangerous spark stirs:
-the thrill of submission and the intoxicating pull of Amelie’s authority.
-What begins as a demonstration becomes an invitation to a darker,
-more intimate encounter—one Sonia never imagined desiring.*
-
 Sonia and her colleagues trailed Amelie through the winding corridors of the old citadel,
 surrounded by the cold, damp stone walls that seemed to breathe the shadows of history.
 The citadel in Bitche, burrowed deep into the rock, felt far from the castles they'd toured earlier that week.

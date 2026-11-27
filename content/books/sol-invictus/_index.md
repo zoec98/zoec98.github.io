@@ -33,18 +33,6 @@ Read below, or click on the image for the EPUB download:
 
 # Sol Invictus
 
-**A lone traveler crosses worlds and witnesses a druidic solstice ritual that strips power,
-body, and spirit bare beneath the rising sun.**
-
-*Zoë steps through the gate into a land where ancient stone circles hum with hidden power and cities thrive in harmony with nature.
-Drawn into the rhythm of solstice celebrations,
-she witnesses a primal ritual led by a High Druidess who bares herself to the dawn,
-body painted and crowned in antlers, before a crowd enraptured by light and sound.
-Immersed in a culture that merges timeless reverence with modern grace, Zoë tastes its food, music,
-and ecstatic devotion, even as her mission threatens to drag her back to a sterile world of control.
-What she carries home is more than data: it is the memory of freedom, fire,
-and the raw beauty of a world unafraid to celebrate the sacred in flesh.*
-
 ## Transfer
 
 Zoë stepped through the shimmering haze of the exotic matter gate

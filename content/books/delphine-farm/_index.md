@@ -52,28 +52,6 @@ Read below, or click on the image for the EPUB download:
 
 # Delphine takes a Break
 
-**Storycodes:** Fsolo, Ff, BDSM, self-bondage, latex, gag, hood, breathplay,
-suspension, spreader bar, orgasm denial, overstimulation, edging,
-electrostim, vacuum bed, plugs, public play, exhibitionism,
-risk-of-discovery, consensual-nonconsent, rural setting, house-sitting.
-
-**A burnt-out self-bondage creator house-sits a Provençal farm, dives into escalating restraints,
-and meets a mysterious woman who tests her limits in the woods.**
-
-*Delphine runs a notorious self-bondage livestream, but success numbed the thrill she craves.
-She escapes Paris to watch over a sunlit farm near Roussillon,
-where the barn hides carriages, frames, and every toy a clever pervert could want.
-Alone and hungry for sensation, she builds scenes that flood her body with pressure and denial:
-latex nights on squeaking sheets,
-motorized suspensions that wring climax after climax, a homemade vacuum bed that seals her in merciless stillness.
-Daylight adventures follow,
-from lake swims in heavy rubber to scouting a secret oak above the road for the perfect spread-eagle.
-There, masked and bound, Delphine becomes bait for chance and courage.
-Oceanmaster's knowing hands find her, the mysterious woman that expertly played her body in a previous story,
-and understands control and reward.
-This story blends inventive hardware kink with sensual, confident touch, celebrates exhibitionist risk without cruelty,
-and follows an adult heroine reclaiming desire on her terms as another woman invites her into a deeper game.*
-
 ## Safewording from Business
 
 Delphine had reached her limit.

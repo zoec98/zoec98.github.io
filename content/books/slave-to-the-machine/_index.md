@@ -1,7 +1,7 @@
 ---
 title: "Slave to the Machine"
 weight: 180
-bookCollapseSection: true
+bookCollapseSection: false
 ---
 
 # EPUB

@@ -49,22 +49,6 @@ Read below, or download the EPUB here:
 
 [dressing-sonia.epub](dressing-sonia.epub)
 
-**Storycodes:** Mf, bdsm, bondage, corset, discipline, fetish, con,
-dressing, restraint, control, posture, clothing, boots, gloves, veil, cape
-
-**Sonia wakes tightly bound and corseted, then submits to Henry’s ritual of unlocking,
-restraining, and dressing her into a full day’s ensemble of strict Victorian elegance.**
-
-*Sonia begins her day confined in a night corset, her body aching for release.
-Under Henry’s calm guidance, her restraints are removed only to be replaced with new ones,
-as he dresses her in layers of silk, leather, lace, and bone.
-Each garment binds her tighter, molding her posture, stride,
-and presence until she stands as a vision of restrained beauty, poised yet controlled.
-From unlocking her mittens to lacing her corset and buttoning her cape,
-Henry ensures every detail enforces Sonia’s discipline.
-What unfolds is a sensual ritual of bondage and dressing, where devotion,
-elegance, and submission are woven as tightly as the laces that shape her body.*
-
 # Dressing Sonia
 
 Winter chill lingered in the room.

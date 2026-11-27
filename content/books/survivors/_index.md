@@ -93,7 +93,7 @@ The time when sleep and nightmares tangled, when the body’s defenses were lowe
 She'd been on four of these raids.
 Every one of them was worse than the last.
 
-She was the last inside to put on her helmet. 
+She was the last inside to put on her helmet.
 Her black combat vest read PSYCHOLOGUE in white block letters, front and back.
 She had no gun.
 Just a combat shield, and the injector kit on her thigh,
@@ -112,21 +112,21 @@ and a kind of modified cow catcher as a debris shield.
 Welders in heavy combat armor rode its sides, hydraulic shears and oxygen lances stowed.
 They looked like insects from another planet—bulky, faceless, hunched forward with brutal purpose.
 The headlights were dimmed, just enough to see.
-The seven-meter hedge loomed like a wall of shadow, dense, 
+The seven-meter hedge loomed like a wall of shadow, dense,
 and electrified fencing inside, behind the foilage.
 They crashed through wrought iron gates, over the pristine white gravel pathway, ruining it.
-Lights turn on, alarm bells ring, but the tank is fast, the armored transport following it. 
+Lights turn on, alarm bells ring, but the tank is fast, the armored transport following it.
 
 The villa was a pale ghost under the night sky.
-Cold white plaster and obsidian shutters, 
+Cold white plaster and obsidian shutters,
 restored bones of an old Art Nouveau mansion dressed in high-end surveillance and synthetic quiet.
-Le Vésinet. 
+Le Vésinet.
 The sort of place that didn't call the police, not even when girls screamed.
 
 The plan was simple.
 Front and rear breach, simultaneous.
 First tank takes the main foyer.
-Second takes the rear solarium. 
+Second takes the rear solarium.
 Then secure, sweep, contain.
 
 The truth was never simple.
@@ -143,7 +143,7 @@ Stripped of their names and memories,
 often also of their words.
 Just automatic smiles and glazed, hungry eyes.
 They cooed and moaned and begged for permission to come.
-Some were so deep into the protocol, 
+Some were so deep into the protocol,
 they couldn't to anything without an order.
 
 She clenched her jaw and forced her spine straight. No time for softness. No space for revulsion.
@@ -173,7 +173,7 @@ Mostly to rebuild them, after the horror.
 Gunmetal night air poured in.
 Shouts.
 The deep thud of boots hitting gravel.
-The whispering crunch underfoot. 
+The whispering crunch underfoot.
 
 Outside, the tank rolled forward, silent except for the crunch of the wheels.
 The steel ram charged and breached the front door.
@@ -190,7 +190,7 @@ the electronic chatter of HUD comms—and the dull,
 unmistakable throb of low-frequency ambient music piped through hidden speakers.
 Bass and breath, designed to sink into the mind and soften it.
 
-Vicky moved past a velvet-curtained archway, 
+Vicky moved past a velvet-curtained archway,
 her steps precise, checking for signs of breath, life, resistance.
 Smoke curled in the air.
 Incense—mixed with sex and sweat and antiseptic.
@@ -215,7 +215,7 @@ Chestnut hair in a low twist, eyes wide and shining, lips parted in a hopeful, d
 
 When she saw the RAID operator, she leaned forward on her hands and looked up eagerly.
 
-“Oh… are you here to use me?” she asked, softly. 
+“Oh… are you here to use me?” she asked, softly.
 “I’m ready.
 Please.
 I’ve been very good.”
@@ -223,7 +223,7 @@ I’ve been very good.”
 Her voice was high and clear, painfully sweet.
 
 Vicky stepped forward.
-The trooper beside her raised his weapon instinctively. 
+The trooper beside her raised his weapon instinctively.
 “Target—civilian—”
 
 “Lower it,” Vicky snapped. “She’s not a target. She's a victim.”
@@ -232,13 +232,13 @@ The girl—no, woman—tilted her head at Vicky, blinking. “Are you the new mi
 
 Vicky knelt. Slowly. “No. I’m Vicky. You don’t have to do anything right now.”
 
-The woman gasped, suddenly looking distressed. 
+The woman gasped, suddenly looking distressed.
 “Did I do something wrong?
 Please, I can try again, I can—”
 
 “Shh,” Vicky said, and reached for her sedative injector.
 
-It was already loaded. 
+It was already loaded.
 Setting 3, default for a woman.
 She angled for the thigh, pressed it on and counted, 3, 2, 1.
 
@@ -246,7 +246,7 @@ Skin warm.
 Slight tremble.
 The woman’s eyes tracked her, still trying to guess what she wanted.
 
-“Please… am I still good?” she whispered. 
+“Please… am I still good?” she whispered.
 “I can learn what you like, just don’t—”
 
 The change was almost immediate.
@@ -288,7 +288,7 @@ She turned away and moved deeper into the villa.
 
 The hunt wasn’t over.
 
-The hallway narrowed, 
+The hallway narrowed,
 twisted into a service corridor where the gilded sin of the villa thinned into sterile plaster and concealed wiring.
 Somewhere beneath them, the team breached another level.
 Gunfire echoed faintly—tight bursts, suppressed, professional.
@@ -309,7 +309,7 @@ One of the RAID officers had shot her clean through the throat.
 
 Vicky crouched beside the body.
 The blade was still clutched in her hand, surgical steel.
-No emotion. 
+No emotion.
 Just the command to protect.
 Loyalty looped into violence.
 
@@ -347,7 +347,7 @@ Droned.
 Deep.
 No conscious mind left at the surface, “full wipes.”
 Identity dissolved, conditioned to please in any way conceiveable.
-They would need months—years, maybe—of rebuilding. 
+They would need months—years, maybe—of rebuilding.
 There might be nothing to recover.
 
 She hit her comms.
@@ -420,7 +420,7 @@ She scanned the display.
 > Core Personality Remodeling
 > Trigger Cycle: Active
 > Multimode Sexuality Conditioning, custom engram base.
-> 
+>
 > Done: 60%, perineuronal fixation: pending
 ```
 
@@ -453,7 +453,7 @@ Whoever designed this knew how to hollow a human out precisely.
 She clicked open an admin node.
 
 > Warning: Unsafe Termination.
-> 
+>
 > Danger of Neural destabilization, compulsion lock, memory fragmentation.
 
 Vicky swore under her breath.
@@ -470,7 +470,7 @@ Probably someone important.”
 
 She found a patch node.
 
-> Manual shutdown. Cascade delay. Bypass reward feedback. 
+> Manual shutdown. Cascade delay. Bypass reward feedback.
 
 No spike.
 
@@ -486,7 +486,7 @@ She might have a chance, there might be something, someone left.
 
 Countdowns, checkmarks.
 The helmet cracked open with a hiss of depressurization,
-pulling back like a retracting beetle shell — the plates unfurling wetly, 
+pulling back like a retracting beetle shell — the plates unfurling wetly,
 layered like chitin, glistening where condensation clung to the inner surfaces.
 Fluid streamed down its curve, milky and tinged faintly pink, viscous with organic runoff.
 
@@ -513,7 +513,7 @@ Vicky didn’t answer.
 
 She stared as the rest of the system disengaged.
 
-The headrest flexed, unlocking spinal stabilizers with soft pneumatic clicks. 
+The headrest flexed, unlocking spinal stabilizers with soft pneumatic clicks.
 Then came the chest.
 
 Wires retracted from the woman’s temples and the base of her skull with slow,
@@ -530,7 +530,7 @@ Then the central brace unfolded.
 It flexed open like a carapace, its frame soft-lined with biopolymer pads soaked in fluid.
 Tubes snaked down from her abdomen, attached at intimate points via swollen,
 rubbery sockets that looked disturbingly grown rather than manufactured.
-Two long insert shafts—one vaginal, one anal—were still lodged deep, 
+Two long insert shafts—one vaginal, one anal—were still lodged deep,
 bulbous ends twitching slightly as if tasting the air.
 Their surfaces gleamed with a slime that stank of synthetic aphrodisiac and fermented arousal.
 
@@ -554,9 +554,9 @@ A wet, living prison engineered for pleasure and compliance.
 Beneath her, the chair's catch basin overflowed with pink-tinted fluid,
 slow drips falling like saliva from the base of the unit.
 
-The last restraint — a fine, barbed clamp locked just above her clitoris — retracted with a hiss 
+The last restraint — a fine, barbed clamp locked just above her clitoris — retracted with a hiss
 and a flash of red light.
-The site twitched violently. 
+The site twitched violently.
 The woman moaned again, mouth slack, eyes fluttering behind sticky lashes.
 
 The medics stood back, uneasy. One of them retched quietly.
@@ -575,7 +575,7 @@ and her thighs. The fabric stuck where it touched the fluids, clinging like foil
 
 She turned to the RAID lead.
 
-“She was someone once. They didn’t erase her. They flipped her. 
+“She was someone once. They didn’t erase her. They flipped her.
 Broke her mind open and poured themselves inside.”
 
 The woman’s fingers twitched on the gurney. A whisper, barely audible:
@@ -695,7 +695,7 @@ Three of them.
 Sleek, polished units mounted to reclining medical platforms.
 Connected to a wall-mounted GPU array and a cluster of control units built to handle live neural feedback.
 
-Vicky had seen it before. 
+Vicky had seen it before.
 But never like this.
 
 These helmets weren’t running prefab conditioning sessions.
@@ -795,13 +795,14 @@ She would never do it.
 But sometimes, in mornings like this…
 
 …it was the only thing that kept her alive.
+
 # Toy
 
 The Pavilion didn’t look like a clinic.
 
 No sign.
 No entrance desk.
-Just a converted hunting lodge buried in state-owned forestland, 
+Just a converted hunting lodge buried in state-owned forestland,
 halfway between Rambouillet and nowhere.
 The kind of place no one asked about.
 High hedges.
@@ -814,18 +815,18 @@ Clean without being antiseptic.
 Diffused lighting.
 Natural fibers.
 No mirrors, no sudden noises.
-Silence was part of the architecture. 
+Silence was part of the architecture.
 
 Dr. Ysolde Ferin sat at a narrow desk near the observation suite.
 Her glasses hung on a chain over a linen blouse, her sleeves rolled.
-Her grey-blonde hair was tied back in a French twist, 
+Her grey-blonde hair was tied back in a French twist,
 streaks of silver catching the soft morning light.
 Her face was precise, unreadable, not unkind—but there was no softness left in it.
 Only discipline.
 
 Vicky sat across from her, elbows on her knees. She hadn’t slept well. She never did after a RAID.
 
-Two open dossiers lay between them, each clipped with biometric IDs, 
+Two open dossiers lay between them, each clipped with biometric IDs,
 gene samples, and preliminary brainwave graphs.
 
 Vicky exhaled slowly. “Let’s start with the one from the Neuropath chair.”
@@ -926,7 +927,7 @@ All responses tied directly to reward feedback — praise, orgasm denial, degrad
 
 Vicky’s face didn’t change, but her fingers curled slightly on the table.
 
-“However,” Ysolde went on, “there are things different about this one. 
+“However,” Ysolde went on, “there are things different about this one.
 Firstly, her programming varies with her cycle.”
 
 “Fertility surge?” Vicky asked.
@@ -936,7 +937,7 @@ Her arousal spikes dramatically near ovulation — we verified through endocrine
 She doesn’t just want sex.
 She needs it.
 Her reward systems light up like a floodlight.
-And secondly, when she’s not in that phase, 
+And secondly, when she’s not in that phase,
 some residual fragments start to surface, she remembers who she is.”
 
 Vicky frowned. “Memories?”
@@ -962,10 +963,10 @@ It doesn’t feel like healing.”
 “It isn’t,” Ysolde said, measured.
 “It’s engineering.
 But if we can give her a self that doesn’t beg to be used,
-one that can choose, it’s better than leaving her in her current state. 
+one that can choose, it’s better than leaving her in her current state.
 She can be a person, not just a fucktoy.”
 
-Vicky’s jaw flexed. 
+Vicky’s jaw flexed.
 “That cycle sensitivity. It's a breeder wiring, is it?”
 
 “Yes.”
@@ -1214,7 +1215,7 @@ All three have considerable funds…
 And I admit I was abrasive and gave them reason to act.”
 Céline’s fingers clenched briefly in her lap.
 
-Ysolde nodded slowly. 
+Ysolde nodded slowly.
 “We’ll run proximity simulations.
 Facial stimulus.
 Vocal test patterns.
@@ -1266,8 +1267,8 @@ One thread closer to the architects. One step nearer to dismantling it from the 
 For now, Céline was both patient… and evidence.
 
 
-Later: 
-Celine's room was silent but for the faint hum of the air system 
+Later:
+Celine's room was silent but for the faint hum of the air system
 and the soft creak of leather as she adjusted her posture.
 She stood before the full-length mirror next to the vanity table she insisted she must have.
 No frame, no decoration.
@@ -1459,6 +1460,7 @@ Sponsors, donors, the men who orbit influence and pretend they invented gravity.
 She flipped a page, then another.
 
 A face stopped her hand.
+
 # Fragments
 
 The observation room was warm.
@@ -1478,13 +1480,13 @@ Her knees spread slightly without instruction,
 opening herself up for accessibility.
 She tilted her head with practiced innocence and beamed.
 
-“Hello, Doctor,” she said, voice light and sweet as a schoolgirl. 
+“Hello, Doctor,” she said, voice light and sweet as a schoolgirl.
 “How would you like to use me?”
 
 Ferin stopped a meter away.
 She didn’t flinch.
 
-Elise tilted her head the other direction. 
+Elise tilted her head the other direction.
 “I can be quiet, if you prefer. Or soft. Or eager. Or anything you want.”
 
 Her hands touched the insides of her thighs as if waiting for instruction.
@@ -1493,7 +1495,7 @@ Ferin clicked the stylus once, recording baseline vocal tone, posture, limb posi
 
 “Elise,” she said softly. “Do you know where you are?”
 
-The girl blinked. “In service.” 
+The girl blinked. “In service.”
 A beat.
 “Or recovery? I’m not sure what you need me for yet.”
 
@@ -1588,13 +1590,13 @@ It was better to stop."
 
 Ferin didn't respond.
 
-Elise continued, voice light, like explaining a recipe. 
+Elise continued, voice light, like explaining a recipe.
 “I remember what I used to do. There was a job. Dresses.
 People who wanted things. I smiled a lot. But I didn’t mean it.”
 
 “Why not?”
 
-The girl shrugged. 
+The girl shrugged.
 “Because it wasn’t the right kind of smile. It didn’t earn anything. Not like now.”
 
 Ferin waited a beat. “Do you remember who you were?”
@@ -1613,8 +1615,8 @@ Elise looked puzzled.
 
 Ferin’s stylus paused. “Do you remember why you cared about anything, before?”
 
-Another shrug, this one small and almost childlike. 
-“That woman wanted things. 
+Another shrug, this one small and almost childlike.
+“That woman wanted things.
 She worried.
 She chased things.
 It didn’t feel good.
@@ -1623,7 +1625,7 @@ It is better to please.”
 
 “And now?”
 
-Elise brightened. 
+Elise brightened.
 “Now I offer. I wait. I serve.
 And when I’m praised, it feels like… like the sun inside my body.
 Like I exist in the right way.”
@@ -1648,7 +1650,7 @@ I think she hated herself when no one was looking.”
 
 Ferin looked up.
 
-Elise met her eyes. “But now I have purpose. I get used. 
+Elise met her eyes. “But now I have purpose. I get used.
 That’s better than being alone.”
 
 ---
@@ -1679,17 +1681,17 @@ She wrote the line down clean, clinical:
 
 That was the key.
 
-Elise didn’t lack memory. 
+Elise didn’t lack memory.
 She remembered herself clearly. She just… didn’t care.
 The past was a flat painting to her, a stranger’s diary.
 
 What mattered now was pleasing.
-Obedience and praise had been cemented into her value system so completely 
+Obedience and praise had been cemented into her value system so completely
 that her own life — her real one — felt like background noise.
 
-That was worse than forgetting. 
-Forgetting could be rebuilt. 
-This? 
+That was worse than forgetting.
+Forgetting could be rebuilt.
+This?
 This was a whole personality carefully disinherited from itself.
 
 On the feed, Elise smiled again and whispered,
@@ -1697,7 +1699,7 @@ On the feed, Elise smiled again and whispered,
 
 Vicky’s stomach turned.
 
-Every instinct in her wanted to slam the mic button, 
+Every instinct in her wanted to slam the mic button,
 to tell Elise she was good, she was perfect,
 anything to make that look of hope ease off her face.
 
@@ -1706,11 +1708,11 @@ And she couldn’t bear to reinforce it.
 
 She pressed her nails into her palm until it hurt.
 
-This was what the men behind it had done. 
+This was what the men behind it had done.
 They had taken clever, proud Elise Marceau and made her equate praise with existence.
 
 That was the cruelty of it, and the point of the nudity, the sex,
-the conditioning helmets and chemicals. 
+the conditioning helmets and chemicals.
 Elise remembered exactly who she used to be, and found her irrelevant.
 
 Vicky leaned forward and whispered to herself, bitter:
@@ -1726,11 +1728,11 @@ The door hissed shut, and the feed cut to black.
 Vicky exhaled hard through her nose.
 Her fingers had been locked together so tightly her knuckles ached.
 
-Dr. Ferin entered the observation booth, tablet tucked under one arm, expression unchanged. 
+Dr. Ferin entered the observation booth, tablet tucked under one arm, expression unchanged.
 She didn’t look shaken, not even touched.
 
-Vicky turned on her. 
-“You saw that. She remembers everything, but none of it matters to her anymore. 
+Vicky turned on her.
+“You saw that. She remembers everything, but none of it matters to her anymore.
 She’s not lost, she’s hollowed out.
 And you want to put her back in one of those helmets?”
 
@@ -1746,7 +1748,7 @@ you can’t fix conditioning by doing more conditioning—”
 
 “Don’t be naive,” Dr. Ferin cut in, her voice cold.
 “We cannot talk her into remembering who she was.
-The only vectors that can take root in a system this overwritten 
+The only vectors that can take root in a system this overwritten
 are the same ones that put her there.
 It’s engineering. We flip the polarity.”
 
@@ -1768,17 +1770,17 @@ A thin electronic tone, repeating, harsh in the silence.
 
 Dr. Ferin turned to the console. “Room status—”
 
-But Vicky was already moving. 
+But Vicky was already moving.
 She shoved past, tore the headset from the wall,
 and was out the door at a sprint.
 
-She didn’t need to check which room. 
+She didn’t need to check which room.
 She knew.
 
 Céline.
 
 Something had tripped the bond, some face or voice or digital echo.
-The trophy programming wasn’t theory anymore. 
+The trophy programming wasn’t theory anymore.
 She was active.
 
 And if they didn’t stop her now, whoever owned her would have her again.
@@ -1804,11 +1806,11 @@ What remained was simple: Direction.
 
 She closed the laptop without remembering she’d done it.
 He needed her.
-The reason didn’t form and logic didn’t matter. 
-The pull arrived fully made, smooth and unquestioned. 
+The reason didn’t form and logic didn’t matter.
+The pull arrived fully made, smooth and unquestioned.
 
 She wasn’t sure how she knew, only that she knew.
-Armand Kessler needed her — and she had to go. 
+Armand Kessler needed her — and she had to go.
 Now.
 
 She smoothed her blouse.
@@ -1829,7 +1831,7 @@ Calm and straight-backed, without hurry.
 A woman on her way to an appointment.
 
 Anyone who stopped her now would be in the way.
-And that thought carried no weight of morality, no conflict. 
+And that thought carried no weight of morality, no conflict.
 Just fact.
 
 Her hand held a flacon of perfume she grabbed automatically from her vanity,
@@ -1905,7 +1907,7 @@ Dr. Ferin swore under her breath, stabbed at her console.
 
 “Cancel response. Not a fire. Contain local only. Redirect! Redirect!”
 
-Her fingers flew, cutting signals, trying to block the trucks. 
+Her fingers flew, cutting signals, trying to block the trucks.
 She couldn’t have outsiders walking in on this — not with a violent survivor on the loose.
 
 **Corridor in front of suite 7A**
@@ -1919,7 +1921,7 @@ She didn't know who 'he' was.
 Céline came at her with terrifying grace.
 
 The axe swung, fluid, precise.
-Vicky raised her arm, the jacket bunching against the blade, 
+Vicky raised her arm, the jacket bunching against the blade,
 then trying to push it sideway, deflecting it.
 The impact rattled her bones and drove her half a step back,
 but the axe hit the wall, buried itself in it.
@@ -1933,7 +1935,7 @@ Vicky drove forward, shoulder into Céline’s stomach, forcing her back into th
 The axe handle jammed against Céline's ribs.
 Céline didn’t scream, but moved with eerie calm, muscles honed to lethal precision.
 
-Her knee came up, hard. 
+Her knee came up, hard.
 Vicky’s breath burst from her lungs.
 She staggered back.
 
@@ -1979,7 +1981,7 @@ Dr. Ferin’s hands were steady, but her jaw was set in frustration.
 “You’re the one sawing me like a butcher.”
 
 “I haven’t done this in twenty years,” Dr. Ferin said flatly.
-“I’m not an EMT. I’m a mind-control psychologist. 
+“I’m not an EMT. I’m a mind-control psychologist.
 Don’t bleed out on me and I’ll call it even.”
 
 Vicky bit down a laugh, the kind that came too close to shaking apart into hysteria.
@@ -1994,10 +1996,10 @@ When they’d dragged her in, she’d been all teeth and nails,
 shrieking in cultured French:
 “He needs me! You can’t stop me! You don’t matter, I matter to him!”
 
-She’d bitten one of the security team through his glove. 
+She’d bitten one of the security team through his glove.
 Drawn blood.
 
-Now, sedatives kept her still. 
+Now, sedatives kept her still.
 But even unconscious, her fingers twitched, as though gripping the phantom handle of the axe.
 
 Vicky looked away, jaw clenched.
@@ -2008,13 +2010,14 @@ Vicky looked away, jaw clenched.
 “Great,” Vicky said. “I’ll send Céline a thank-you card.”
 
 Ferin sat back, rubbing her temples.
-“Fire engines have aborted. 
-The security team is sweeping the grounds. 
+“Fire engines have aborted.
+The security team is sweeping the grounds.
 At least containment held."
 
 “At least,” Vicky echoed darkly.
 
 "With that arm, you'd better stay here for the night. 7C is empty," Ferin said.
+
 # Programming
 
 **Later — Infirmary, Midnight**
@@ -2765,6 +2768,7 @@ The room went silent.
 
 On the map, the blinking dot marked the abandoned car.
 Paris spread out around it, dark and endless.
+
 # Stupid is…
 
 The command suite was thick with tension, maps and security feeds flickering on the wall,
@@ -2780,10 +2784,10 @@ A phrase. A sound.
 Usually the person it’s keyed to. That’s what you said.”
 
 Ferin nodded.
-“Correct. It’s usually visual or vocal stimulus. 
+“Correct. It’s usually visual or vocal stimulus.
 Sometimes just seeing the commissioner is enough to collapse autonomy.”
 
-Vicky stopped mid-step, frowning. 
+Vicky stopped mid-step, frowning.
 “Then how the hell would she—”
 
 Her eyes widened. The thought landed like a thunderclap.
@@ -2807,14 +2811,14 @@ Vanity. The goddamn mirror, the makeup, the phone.
 All her demands, and we let her have them because ethics demanded it.”
 
 Vicky’s pulse was racing now.
-“But if she still has it… we can triangulate. 
+“But if she still has it… we can triangulate.
 IMEI, SIM, tower hops — she’ll leave a trail.”
 
 Ferin looked at her sharply.
 “If she didn’t smash it.”
 
-“It's worth a try,” Vicky shot back. 
-“Céline’s not an operator. 
+“It's worth a try,” Vicky shot back.
+“Céline’s not an operator.
 Her conditioning does make her loyal, but won't turn her into Jane Bond.
 She thinks it’s hers, part of her identity. She’ll keep it.”
 
@@ -2829,7 +2833,7 @@ We need IMEI and tower logs pulled within the hour.
 No, I don’t care who you wake, get me a judge.
 And tell the cellphone operators they’ll be held liable if they drag their feet.”
 
-She cut the line, turned back to Vicky. 
+She cut the line, turned back to Vicky.
 Her expression was flinty.
 “If she still has it, we’ll have her. But if she’s already made contact…”
 
@@ -2844,22 +2848,22 @@ And now, maybe, they had one thin thread to pull.
 
 # Master
 
-The metro disgorged them into the polished plaza of La Défense, 
+The metro disgorged them into the polished plaza of La Défense,
 the towers glittering like glass knives against the night.
-Early commuters blurred past in streams, workers and cleaners, 
+Early commuters blurred past in streams, workers and cleaners,
 their eyes fixed on phones,  their pace automatic.
 Nobody paid attention to Céline striding forward in her immaculate blouse and skirt,
 Elise trailing behind like a shadow.
 
-Elise’s gaze never left her Mistress. 
+Elise’s gaze never left her Mistress.
 Her steps matched Céline’s, obedient, almost reverent.
 
 Céline scanned the skyline once, her eyes narrowing at the jagged crown of Tour First,
 the tallest spire in the district.
 Without hesitation, she set her course.
 
-They bypassed reception entirely. 
-A guard stirred, ready to intercept, 
+They bypassed reception entirely.
+A guard stirred, ready to intercept,
 but when Céline tapped the panel — four digits, fluid and automatic — the screen lit green.
 The elevator doors slid open with a quiet chime.
 The guard glanced at the display, saw the access confirmed, and stood down immediately.
@@ -2900,8 +2904,8 @@ Heavy, flush panels of black glass marked private rooms — bedrooms, perhaps, o
 silent, their contents invisible.
 
 Art adorned the walls:
-bold abstracts in red and white, 
-stark photography of bodies and machinery, 
+bold abstracts in red and white,
+stark photography of bodies and machinery,
 and in one alcove, the unmistakable shimmer of a triptych of Klimt reproductions.
 
 The air was conditioned, subtly perfumed.
@@ -3517,7 +3521,7 @@ We are entering scale-out.”
 
 He reached for the control pad. The screen flared back to life, white letters stark against black.
 
-LOYALTY. 
+LOYALTY.
 STABILITY.
 DERADICALIZATION.
 COMPLIANCE.

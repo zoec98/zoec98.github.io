@@ -47,21 +47,6 @@ Read below, or click on the image for the EPUB download:
 
 [![](seraphina-title.jpg)](seraphina.epub)
 
-**Storycodes:** Mf, Ff, BDSM, noncon, coercion, abduction, institutional,
-discipline, humiliation, bondage, corset training, glove bondage, gag,
-hobble skirt, ballet boots, inspection, caning, Victorian, historical, marriage,
-ownership, confinement, hypnosis, prayer machine, poisoning, widowhood,
-
-**A Victorian tale of restraint, revenge, and the perilous seduction of power.**
-
-*In Victorian London and India, Seraphina endures punishment,
-widowhood, and scandal only to turn her enemies’ weapons into her own.
-Once a captive of corsets, boots, and veils, she rises to power as headmistress of Loch Thorne,
-reshaping the notorious reformatory into her vision of discipline and dignity.
-Yet with every corset laced tighter, every girl corrected into silence,
-she risks becoming the very figure she once sought to destroy.
-A darkly elegant story of revenge, control, and the uneasy boundary between survival and corruption.*
-
 # India
 
 The humid air clung to Seraphina’s skin as she sprinted through the tangled jungle,
