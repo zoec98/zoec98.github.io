@@ -119,7 +119,6 @@ Read below, or click on the image for the EPUB download:
 
 [![](locked-title.jpg)](locked.epub)
 
-
 # Locked
 
 The ceiling was white, cracked in one corner. Not her own place.
