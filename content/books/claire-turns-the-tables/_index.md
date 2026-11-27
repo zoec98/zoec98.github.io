@@ -40,7 +40,6 @@ Read below, or click on the image for the EPUB download:
 
 [![](claire-title.jpg)](claire-turns-the-tables.epub)
 
-
 # Claire turns the Tables
 
 November pressed cold fingers against the windows of the university canteen.
