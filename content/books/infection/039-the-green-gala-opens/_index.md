@@ -3,71 +3,35 @@ title: "Chapter 39: The Green Gala opens"
 weight: 39 
 ---
 
-
 # The Green Gala opens
 
-The day of the Green Gala was busy, with Mara working alongside Fleur and her staff to make sure everything was perfect.
-Once the final touches were in place, it was time for Mara to dress.
+Mara spent the afternoon checking the ballroom with Fleur and her staff. A sponsor had objected to the extra stage lights, but Fleur kept them in place while Philippe spoke to him. When the last arrangements were settled, Philippe took Mara upstairs to dress.
 
-Philippe had arranged a hotel suite where she could change, and Liliane, a skilled dresser and makeup artist, was there to help.
-Mara smiled behind her mask when she noticed the floral theme even in the staff names.
-Increasingly, shops and venues were putting their women into matching uniforms, and the hotel had taken that one step further, making the name plates part of the scheme.
+In the suite, Liliane laid out the pieces of Mara's costume. Her name plate bore a small lily. Mara wondered whether the hotel had chosen the woman's name or merely made use of it.
 
-Liliane began with Mara's hair and makeup, enhancing her natural beauty while keeping things simple within the limits of the outfit.
-Philippe made sure everything else was ready.
-Mara undressed down to the iGuardian and slipped into the base layer first: ballet boots and a latex suit that clung to her body.
+Liliane pinned Mara's hair while Philippe checked the base layer. He helped her into the ballet boots and latex suit, then he and Liliane drew a bark-textured hobble skirt over her hips. Mara took a step to test it. The hem allowed barely the length of her foot.
 
-Then came the main part of the ensemble.
-Liliane and Philippe helped her into a stiff hobble skirt designed to resemble the bark of an ancient tree.
-The skirt was so tight that it kept her legs close together and limited her to tiny steps.
-From there the outfit rose upward, covering her torso and face in bark-like material.
-Her face was completely hidden except for a concealed feed port and tiny eyeholes.
-The headdress was a large green crown shaped like a canopy of leaves.
-
-Her arms were covered too, the bark-like material giving them the appearance of moss-covered branches.
-She could still sign, though slowly, even if gripping anything was impossible.
-
-When Mara looked in the mirror, she saw a figure that resembled an ancient moving tree.
-The stiffness of the dress and the bark-like surface made it obvious that she would not be able to sit, and certainly not move quickly.
-She felt a strange mixture of vulnerability and security, silenced and slowed, yet still able to communicate with her hands.
-
-Philippe noticed the intensity with which she was studying her reflection.
+They fitted the torso and branchlike sleeves next. When Liliane lowered the face covering, the suite narrowed to two eyeholes. The feed port was hidden in the bark; above it the green headdress spread like a canopy. Mara turned toward the mirror in several small steps. An ancient tree looked back. She raised her hands. The sleeves slowed her signing, but they did not silence it.
 
 "Are you comfortable, Mara?" he asked gently.
 
 *Yes, Sir. Different, but I will manage,* she signed.
 
-Philippe smiled and rested a reassuring hand on her shoulder.
+Philippe set a hand between the branches at her back. "You look stunning. Tell me before you tire. I will find somewhere you can be secured and rest."
 
-"You look stunning. I know it is a demanding dress. Keep in mind that I am here to help you through the evening."
+*I will, Sir. Please stay close on the stairs.*
 
-Mara took a small step, feeling the stiffness of the dress and the severe restriction of her movement.
+Philippe guided her to the lift. The heavy crown shifted with each short step, and she stayed close to his hand until the doors opened onto the entrance.
 
-*Thank you, Sir. I appreciate your support.*
-
-As they prepared to leave the suite, Philippe guided her with a touch that was firm but caring, making sure she felt secure despite how little movement the dress allowed.
-The hobble skirt, the heavy crown, and the stiff bark covering made every motion slow and deliberate.
-Even so, there was comfort in knowing Philippe would be there to guide her through it.
-
-"Let us make this an evening to remember," Philippe said as he led Mara to the lift that would carry them down to the entrance.
-
-As the guests began to arrive, Mara and Philippe stood at the entrance of the grand ballroom, ready to greet them.
-The guests themselves showed the distinctive blend of elegance and restriction that defined Changed society.
-
-Some came in ballgowns with floral Victorian skirts or hair adorned with green vines, embodying the theme of Nature's Elegance.
-They curtsied politely to Mara and Philippe and exchanged formal pleasantries.
+The first guests arrived beneath an arch of living vines. Mara returned each curtsy, careful not to let the crown strike Philippe's shoulder. By the time Lord Hargreaves' limousine stopped, she had learned to turn before greeting anyone.
 
 ![](white-flower.jpg)
 
 *Lord Hargreaves' Caroline emerged from the limousine, the back of her dress rising and engulfing her in a protective shell.*
 
-Then came Lord Hargreaves, the well-known British philanthropist.
-He helped his ward Caroline out of the limousine.
-She emerged in a complicated white gown reminiscent of lotus petals, scandalously leaving her shoulders, head, face, and hair uncovered.
+Lord Hargreaves helped Caroline out of the limousine. Her white dress opened like lotus petals, leaving her shoulders and face bare for the cameras.
 
-But Mara barely caught more than a glimpse of Caroline's slender body and platinum-blonde hair before the back of the dress came alive.
-It rose over her head, caught hold of her, and engulfed her in a pearlescent protective shell, leaving only a narrow slit through which she could see.
-Lord Hargreaves guided her with a hand that was gentle and firm at once.
+Mara had only a glimpse of Caroline's platinum-blonde hair before the back of the dress rose and closed around her. A narrow slit remained at eye level. Hargreaves put a hand to the shell and guided her forward while the photographers called for another turn.
 
 ![](white-flower-closed.jpg)
 
@@ -75,130 +39,78 @@ Lord Hargreaves guided her with a hand that was gentle and firm at once.
 
 "Good evening, Lord Hargreaves," Philippe said politely. "Caroline, your outfit is exquisite."
 
-"Thank you, Philippe," Lord Hargreaves replied with obvious pride. "Bioengineering is making remarkable progress these days. It helps keep us alive, and it creates art and fashion."
-
-Mara was deeply impressed by Caroline's living breathing work of art.
+"Thank you, Philippe," Hargreaves said. "She wanted them to see it open once before it closed."
 
 *You look beautiful, Caroline,* she signed.
 
-Caroline's enclosed form curtsied, and Mara heard a faint murmur from within the shell.
+Caroline's enclosed form curtsied. A small speaker in the shell carried her reply: "Thank you, Madam Mara."
 
-"Thank you, Madam Mara."
+Sonia and Henry stepped out of the next limousine. Mara wanted to lift both hands in greeting, but the branch sleeves made her choose a slower sign.
 
-The next limousine arrived, and Henry and Sonia stepped out.
-Philippe smiled warmly at their elegant matching ensembles.
-
-Sonia's dress was a striking combination of latex and silk in layered shades of green, decorated with real pieces of bamboo.
-The bodice was a high-necked corset with intricate patterns imitating bamboo stalks, tightly laced to enforce impeccable posture.
-The skirt, layered in latex leaves, created the illusion of a flowing bamboo forest, though it narrowed sharply toward the hem into a restrictive hobble line.
-
-The sleeves were long and fitted, ending in delicate mittens attached to the dress by thin decorative chains that kept her hands near her sides.
-A high stiff collar framed her neck, rising into a beautifully crafted mask shaped like overlapping bamboo leaves, set with small sparkling emeralds.
-The mask covered her face but left her mouth free.
-Her hair had been arranged in an elegant updo and pinned with bamboo-shaped ornaments.
-
-Henry wore a classic suit in shades of green and gold to complement Sonia's dress, cut with the easy authority that always suited him.
-He helped her from the car and guided her with a gentle but firm hand at the small of her back.
+Latex leaves layered over Sonia's skirt, which narrowed to a hobble at the hem. A high-necked corset, laced to keep her back straight, carried the pattern of bamboo stalks up to her collar. Thin chains held her mittened hands near her sides. Bamboo ornaments rose from her hair above a leaf-shaped mask that left her mouth free. Henry's green and gold suit matched her. He offered his arm while she found her footing at the curb.
 
 "Good evening, Henry," Philippe said warmly. "Sonia, you look absolutely enchanting."
 
 Sonia curtsied with Henry's assistance.
 
-"Good evening, Sir. Thank you for your kind words. The theme of Nature's Elegance truly inspired us."
+"Good evening, Sir. Thank you. Henry helped me choose it."
 
 Mara admired the dress.
 
-*Your outfit masterpiece, Sonia. Bamboo elements striking.*
+*Beautiful, Sonia. Can you move your hands?*
 
-"Thank you, Mara," Sonia replied gently. "We wanted to embrace the theme as fully as possible."
+"Enough for tonight," Sonia said. She lifted the chained mittens, smiling at Mara's stiff branches. "You may have to speak for both of us with those sleeves."
 
 Henry nodded, pride bright in his eyes.
 
-"Maylee Shufoo outdid themselves with Enchanted Bamboo. It is beautiful and symbolic of our commitment to sustainability."
+"Maylee Shufoo called it Enchanted Bamboo," Henry said. "I think she has made it hers."
 
-Philippe nodded appreciatively.
+Philippe smiled. "Go in. We will join you soon."
 
-"Indeed. The craftsmanship is remarkable. I am pleased to see such dedication to the theme."
+Sir William Lemieux arrived with Helena, whose thick black latex suit covered her from head to toe, even over her eyes. A feed port sat discreetly below her left ear. Transparent white gauze floated from her skirt and loose blouse, showing the glossy suit beneath. She found the threshold by touch, her hand resting on William's wrist.
 
-As Henry guided Sonia deeper into the ballroom, William Lemieux and his ward Helena arrived.
-Helena was encased in a thick black latex catsuit covering her from head to toe, with matching eye covers.
-The only visible openings were the breathing holes at the nose and a cleverly concealed feed port below her left ear.
-Over the latex she wore a wide skirt of layered transparent white gauze and a flowing harem blouse that revealed the glossy black beneath.
+"Helena chose the gauze," William told Philippe. "She wanted the suit visible beneath it."
 
-"Sir William," Philippe greeted him warmly. "Your ward's ensemble is truly remarkable."
+Mara signed toward Helena, then saw that the eye covers hid her hands too. She touched Helena's gloved fingers instead. Helena squeezed once before William guided her inside.
 
-"Thank you, Philippe," William replied with pride. "Helena put a great deal of effort into this."
-
-Mara looked at Helena and signed gently.
-
-*Helena, you look stunning. Combination of textures beautiful.*
-
-Helena nodded, the faint shape of a smile visible through the latex.
-She glanced to William, and when he nodded his assent, she signed back.
-
-*Thank you, Mara. You look enchanting as well.*
-
-Excitement grew as the celebrity guests arrived.
-Photographers and reporters buzzed with anticipation, cameras ready.
-Harry Styles was the first to emerge from an electric limousine.
-
-His outfit caught everyone's attention immediately.
-He wore a formal Victorian tailcoat made entirely from living green leaves.
-Reporters flocked toward him, admiring and curious.
+Photographers broke away when Harry Styles emerged from an electric limousine. Living leaves covered his Victorian tailcoat. One reporter stepped close enough to touch a sleeve; Harry withdrew his arm with a smile.
 
 "Harry, can you tell us about your outfit?" one of them called.
 
-Harry smiled and turned slightly so the cameras could catch the effect.
+He turned so the cameras could catch the effect.
 
-"This dress is a creation of BioGreen Innovations," he explained. "It was grown on me using the latest British biotech. The leaves are alive and will keep growing throughout the evening. It is all about celebrating nature and sustainability."
+"BioGreen Innovations grew it on me," he said. "It should be thicker by the end of the night. Please let it grow in peace."
 
-The name BioGreen Innovations immediately turned into a buzzword among the reporters, who marveled at the living breathing masterpiece.
-The outfit fit the Green Gala's theme perfectly.
+Reporters called out the name BioGreen Innovations as they photographed the leaves.
 
-Then the crowd's attention shifted as a loud whirring announced Zendaya's arrival in an electric hexacopter.
-She stepped out to a wave of gasps.
+The answer drew a laugh. A louder sound swallowed it: the whir of Zendaya's hexacopter settling beyond the drive. She stepped out, and the reporters stopped calling Harry's name.
 
 ![](zendaya-suit.jpg)
 
 *Zendaya stepped before the crowd with her head and face uncovered.*
 
-Zendaya wore a metallic red full-body suit that showed every curve of her body.
-Flowers and leaves sprouted from the joints, suggesting nature reclaiming the machinery.
-A crown of thorns and flowers rested on her head, barely covering her hair.
-The outfit represented a fusion of technology and nature.
+Flowers sprouted from the joints of Zendaya's metallic red suit. A crown of thorns and leaves sat above her uncovered hair. Her bare face caught every camera flash.
 
 Reporters immediately seized on the most shocking detail.
 
-"Zendaya, you are not wearing a mask or head covering. This is unprecedented!"
+"Zendaya, where is your mask?"
 
-Her bare face and uncovered hair stood out violently against the strict norms of Changed society.
-Zendaya smiled with confidence.
+Zendaya smiled at the reporter. "The suit changes during the evening. You'll see."
 
-"Tonight is about celebrating harmony between nature and technology. My outfit represents the decay of old technologies and the resurgence of nature. It is about balance."
+Mara saw a woman near the door turn her own masked face away. Two hotel staff reached for spare veils. Mara tried to move toward Zendaya and felt the bark skirt stop her after one short step. She caught Philippe's sleeve.
 
-Mara stood beside Philippe, suddenly uneasy.
+*Sir. Please stop staff. Tom may have rest of costume.*
 
-*Her outfit fantastic, but Zendaya's face-immodesty worries me deeply. Quick, what can we do?*
+Philippe raised a hand, and the staff paused. Tom Holland emerged from the hexacopter carrying a robotic headpiece.
 
-Bound and restricted as she was, she could not intervene herself.
+"Zendaya, wait!" he called, hurrying after her.
 
-Disapproval spread through the crowd.
-Reporters and more traditional guests were visibly taken aback.
-Whispers of scandal moved through the entrance, and photographers captured every moment of growing outrage.
-
-Event staff, acting as a kind of informal fashion police, hurried toward Zendaya carrying veils and masks.
-Before they reached her, Tom Holland emerged from the hexacopter looking alarmed.
-
-"Zendaya, wait!" he called, hurrying after her with the missing part of her ensemble: a robotic headpiece.
-
-The staff stopped and allowed Tom to reach her first.
-
-"I told you to wait and dress properly. This is unacceptable," he said, quiet but stern.
+"I asked you to wait for me," he said, quiet but stern.
 
 He took the headpiece and, with help from the staff, carefully locked it into place.
 The addition completed her outfit, rendering her modestly covered, gagged, and unable to speak.
 
-"Zendaya, you know the expectations," Tom scolded. "You will always be dressed properly, especially at an event like this."
+"You know the expectations," Tom said. "Stay with me now."
 
 Mara watched Zendaya hand-dance an apology, her fingers moving in clear contrition.
 
@@ -208,32 +120,14 @@ Tom's expression softened slightly, but he remained firm.
 
 "You will always be properly covered. Now let us proceed with the evening as planned."
 
-Once her head was covered, Zendaya became less of a public focal point.
-Tom's decisive intervention calmed the crowd, which began to settle and turn its attention back to the event itself.
-
-Throughout the evening, Tom stayed close to her, ensuring she adhered to social expectations.
-He guided her through the ballroom with calm authority, and the more traditional guests seemed reassured by the sight.
+The guests turned toward the ballroom, but reporters still watched Zendaya. Tom stayed close as he guided her inside.
 
 Mara sensed an opportunity in it at once and turned to Philippe.
 
-*Sir, perhaps we could frame this as bold statement aligned with theme. Would help manage public perception and highlight event's focus on harmony between nature and technology. Zendaya's outfit could become more restrictive as evening advances...*
+*Her suit changes through evening,* Mara signed. *Tell press they saw first stage. Tom can show later changes at auction, if he agrees.*
 
-Philippe nodded thoughtfully.
+"Stay here," Philippe said. "I will ask him."
 
-"An excellent idea, Mara. Here is how we will handle it."
+He crossed to Tom. Mara could see the two men speak but could not hear them over the crowd. Tom looked back at Zendaya, then nodded. Philippe brought a reporter to them and called the uncovered face the beginning of an evolving costume. He promised another stage at the auction.
 
-He turned fully toward her, eyes serious.
-
-"We will present Zendaya's initial appearance as a deliberate artistic choice, symbolizing the balance between freedom and restraint, technology and nature. I will speak to the press and explain that the outfit was designed to evolve throughout the evening, representing the dynamic relationship between the natural world and the technologies we create."
-
-He continued, calm and authoritative.
-
-"I will emphasize the thematic relevance and make it clear that the transformation of her outfit was part of the evening's narrative. We need restraint and discipline if we are to live in harmony with nature. That framing will turn the situation to our advantage and underline the event's innovative spirit and commitment to sustainability."
-
-Mara's eyes brightened with admiration.
-
-*Thank you, Sir. Your approach will help control narrative. Perhaps you want inform Tom Holland and suggest he plays along, making Zendaya more restricted as evening advances?*
-
-Philippe smiled and rested a gentle hand on her shoulder.
-
-"Excellent suggestion. You have a keen eye for strategy, Mara. Together we will ensure this evening is remembered for all the right reasons."
+The reporter asked for a photograph of Mara beside Zendaya. Mara could not cross the drive alone. Philippe came back, took her by the arm, and helped her into place. Through the narrow eyeholes she saw Zendaya's covered head turn toward her. Mara offered a slow sign of greeting. Zendaya answered with a quick, grateful movement before the cameras flashed again.

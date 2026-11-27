@@ -3,14 +3,9 @@ title: "Chapter 21: Living in a Changed Society"
 weight: 21
 ---
 
-
 # Living In A Changed Society
 
-Several weeks into her effort to blend in, Sonia discovered that blending in was not the same thing as pretending.
-
-Pretending had edges. It required attention.
-
-This was becoming easier than attention.
+Several weeks into her effort to blend in, Sonia realized she no longer had to think through every gesture.
 
 She noticed it first at night.
 
@@ -40,15 +35,13 @@ That was the thing.
 
 The city kept offering her these tiny arrangements of dependence, each one too minor to protest without sounding absurd. Men moved chairs before she sat. Held doors while her skirt and heels made speed unattractive. Reached the top shelf in a bookshop without asking whether she needed help because the answer, in her clothes, was already visible. Once, in the square outside GAIA, a young man she had never seen before caught her elbow as she stepped off a curb slick with rain and steadied her so neatly that she barely had time to be startled before she was thanking him.
 
-Every single thing could be dismissed on its own.
+Together, those small favors changed the feel of the city.
 
-Taken together, they formed an atmosphere.
-
-At work that atmosphere had become institutional.
+At work, that social ease had become institutional.
 
 GAIA had not turned into Shanghai. It had turned into a place that assumed women like Sonia would be corseted, masked some of the time, gloved most of the time, and not especially well served by ordinary office furniture or casual meeting etiquette. Chairs with higher backs had appeared in conference spaces. Walkways for summer events had been laid with heel-friendly surfaces. Meetings ran more slowly and more deliberately when women were masked, less because anyone claimed to be accommodating than because the men chairing them had quietly started building women’s altered presentation into the structure of professional life.
 
-The first time Sonia admitted that some of it worked better this way, she nearly walked the thought back out of her own head.
+Sonia nearly rejected the thought when she first admitted that some of it worked better.
 
 It happened during a strategy meeting.
 
@@ -92,7 +85,7 @@ She left the cabin annoyed by how pleasant it had been.
 
 The city had also become startlingly skilled at smoothing over the practical humiliations of feminine restriction. At a summer reception in the GAIA courtyard, wooden planks had been laid across the grass so that heels would not sink. High-backed chairs stood in clusters where women in narrow skirts could perch without struggling. Men moved around the edges of those arrangements adjusting, assisting, anticipating, never quite making a performance of it. Sonia watched one young intern in a severe dark dress step toward a chair after an hour on her feet, only for a man from legal to appear, set the chair exactly where she needed it, and disappear again before thanks could become a scene.
 
-The intern sat with a look of relieved dignity Sonia understood too well.
+The intern sat with relief Sonia understood too well.
 
 Convenience was becoming inseparable from submission.
 
@@ -134,7 +127,7 @@ It was also true enough to leave her without an immediate answer.
 
 He opened the shop door for her on the way out. She passed through it with a quiet thank-you and spent the next block angry at herself for feeling accompanied rather than diminished.
 
-That was the real problem taking shape under all the smaller ones.
+Beneath the daily adjustments, a larger question took shape.
 
 She had spent years understanding autonomy as the absence of dependence. The ability to move, speak, choose, and act without waiting on anyone else's permission, timing, or body. Changed society was making a competing offer, not in slogans but in daily life. What if dependence, arranged correctly, did not feel like weakness from the inside? What if it felt like being anticipated, supported, carried, absorbed into a choreography that prevented the little abrasions of ordinary life before they happened?
 
@@ -150,7 +143,7 @@ She did see it.
 
 She also saw coherence.
 
-The second recognition was the one that frightened her.
+Seeing coherence frightened her more.
 
 By then she had started asking Anna more pointed questions about daily life. Not ideology. Not whether the system was just. Anna answered those too, with all the sincerity Sonia had come to expect, but that was not what Sonia wanted most. She wanted logistics. Sensation. What it felt like never to move through the world alone, what correction did to the body, what praise did, what happened when a woman stopped fighting the support structures built around her and let them hold.
 

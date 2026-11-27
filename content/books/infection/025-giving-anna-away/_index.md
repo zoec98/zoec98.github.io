@@ -3,12 +3,11 @@ title: "Chapter 25: Giving Anna Away"
 weight: 25
 ---
 
-
 # Giving Anna Away
 
 By noon the Jade Garden had filled with the kind of quiet company Anna had wanted from the beginning.
 
-No crowd. No spectacle for its own sake. Only a small assembly of family, close friends, and the people whose presence mattered to the shape of the vow. The pond reflected pale light through the carved screens. Gravel paths curved between clipped pines and dark wood. Everywhere the garden offered calm, and everywhere the calm sharpened the fact that something irreversible was about to happen.
+Only family, close friends, and a few others whose presence mattered to the vow had gathered. The pond reflected pale light through the carved screens. Gravel paths curved between clipped pines and dark wood. Everywhere the garden offered calm, and everywhere the calm sharpened the fact that something irreversible was about to happen.
 
 Sonia stood among the guests in proper dress and mask and watched the place take on ceremony.
 
@@ -38,7 +37,7 @@ Because the beauty made the patriarchy feel emotionally legible from the inside.
 
 Marc brought Anna to the center of the platform and turned to face her first, before facing Julien.
 
-That detail mattered. Sonia saw it at once. The ceremony was not only transfer. It was release.
+That detail mattered. Sonia saw it at once. Marc was releasing Anna as well as giving her to Julien.
 
 Julien stepped forward and stopped at the appropriate distance. The guests fell into complete silence. Even the water at the pond edge seemed to lower its voice.
 
@@ -60,9 +59,7 @@ Marc watched every sign.
 
 "You have honored my house well," he said. "I release you freely and with pride."
 
-That was the first severing.
-
-Sonia felt it like a thread cut in public.
+Sonia felt the separation take place in front of everyone.
 
 Marc stepped aside half a pace then, not abandoning Anna but no longer standing as the man who defined her. He turned toward Julien.
 
@@ -78,7 +75,7 @@ Marc looked back to Anna.
 
 Anna moved.
 
-The dress made it a glide rather than a walk. Short steps, composed balance, hands gathered before her until she reached Julien and lowered herself into a kneel that the clothing turned into something difficult enough to be meaningful. Sonia saw one of the older women in the guest row lower her eyes at the sight, moved almost to tears.
+The dress turned her walk into a glide. Short steps, composed balance, hands gathered before her until she reached Julien and lowered herself into a kneel that the clothing turned into something difficult enough to be meaningful. Sonia saw one of the older women in the guest row lower her eyes at the sight, moved almost to tears.
 
 Anna lifted her hands.
 
@@ -120,7 +117,7 @@ The guests bowed their heads or murmured polite assent. A few of the women signe
 
 Julien and Anna turned together toward the tea table.
 
-This was where the ritual became domestic, and therefore more intimate.
+At the tea table, the ritual became intimate through ordinary service.
 
 They took their places on opposite sides of the low table. Anna had to lower herself carefully again, the dress and underskirt making even that one act a small public display of constraint. Julien watched without helping because the ceremony required the effort to be visible. Only once she was settled did he sit opposite her.
 
@@ -130,9 +127,7 @@ Anna began with the cleansing.
 
 She lifted the pot and cups, rinsed them, poured out the first water, then warmed the porcelain with steady gloved hands. Nothing in the sequence was rushed. Sonia had expected more abstraction from a public tea ritual. Instead it was bodily and exact. The turn of Anna's wrist. The drag of the sleeve. The slight pause required when the corset limited her lean and forced her to redistribute effort through shoulders and forearms.
 
-Constraint made the ritual more visible.
-
-Not less.
+The constraint drew attention to every movement.
 
 When she measured the leaves, Anna's hands were so steady they looked serene.
 

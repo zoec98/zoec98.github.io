@@ -3,18 +3,17 @@ title: "Chapter 12: Lakeside Proposal"
 weight: 12
 ---
 
-
 # Lakeside Proposal
 
 Julien chose the Lakeside Cafe for Saturday dinner.
 
-Anna understood the choice at once and did not ask about it. The place carried several meanings now. It was where Sonia had tried to drag her backward by force and failed. It was where Changed Geneva liked to display itself in polished glass and careful posture. It was also simply beautiful at dusk, which made everything worse.
+Anna understood the choice at once and did not ask about it. The place carried several meanings now. It was where Sonia had tried to drag her backward by force and failed. It was where Changed Geneva liked to display itself in polished glass and careful posture. It was beautiful at dusk, and she wanted to be there with Julien.
 
 She dressed with unusual care.
 
 The corset first, because it now had to go on before the rest and because she still felt a strange thrill each time she chose it willingly. It tightened her into the line Lily had promised, waist drawn in, shoulders encouraged back, lower spine curved. Over that came the Gowbao Yoohoo blouse, all pale silk and patient cruelty. The collar fixed her head in its flattering compromise: chin lifted enough for dignity, gaze lowered enough for obedience. Her skirt followed, with the hidden underlayer that kept her steps short and exact. Gloves. Shoes. Hijab pinned smooth.
 
-By the time she was ready, her body had become an elegant request for assistance.
+When she was ready, she looked elegant and knew she would need his help.
 
 Julien met her outside. His eyes moved over her once, carefully, and then returned to her face.
 
@@ -26,7 +25,7 @@ The words sank into her at once.
 
 He offered his arm. She took it and enjoyed the contact through the cloth of her gloves.
 
-The walk from the tram stop to the cafe was short, but the clothes made her work even for short distances. She had to watch the pavement, manage the steps, keep her posture, accept his steadying hand when the curb came too quickly. None of it was theatrical. That was what made it intimate. Her dependence no longer lived in theory. It lived in curbs, chair backs, doorframes, and the pressure of a hand at her elbow.
+The walk from the tram stop to the cafe was short, but the clothes made her work even for short distances. She had to watch the pavement, manage the steps, keep her posture, accept his steadying hand when the curb came too quickly. His help felt intimate because she needed it for ordinary things: curbs, chair backs, doorframes, and the pressure of a hand at her elbow.
 
 Inside, the room was all low light, lake reflections, glass, and soft conversation. People noticed them properly rather than rudely: a well-dressed pair, a woman arranged with obvious care and a man attentive enough to deserve her polish.
 
@@ -52,7 +51,7 @@ Dinner unfolded slowly. Julien spoke more than she did, but not to dominate the 
 
 More than once she caught him watching not just her face, but the effects of the outfit on the rest of her: the way she had to lift a gloved hand carefully to drink, the way the blouse guided her chin, the way every movement had become measured by design.
 
-She wanted him to watch. By now she was able to admit that to herself, was comfortable with her new look and her new role.
+She wanted him to watch and could admit how much she liked her new look and role.
 
 By dessert the lake beyond the windows had gone silver-blue. Candlelight reflected in the glass. The room had not emptied, but it seemed to recede. Anna felt exposed and private at once, a sensation the outfit seemed built to produce.
 
@@ -114,13 +113,9 @@ She had to make a choice, and she welcomed it.
 
 "Yes."
 
-She wanted him.\
-She liked being cared for by him.\
-She liked belonging somewhere.\
-She liked what his approval did to her.\
-She liked the future he was naming.
+She wanted Julien, his care, and the future he was naming. She liked what his approval did to her and how firmly she belonged beside him.
 
-She answered, and it was not even a decision, but simple alignment.
+Her answer came easily.
 
 "Yes, Sir."
 

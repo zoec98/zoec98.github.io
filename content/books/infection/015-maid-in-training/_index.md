@@ -3,7 +3,6 @@ title: "Chapter 15: Maid in Training"
 weight: 15
 ---
 
-
 # Maid in Training
 
 Harmony Household Staffing occupied two upper floors over a quiet commercial street, respectable enough from the outside that Sonia might have walked past it if Jiang Han had not sent the address to her phone.
@@ -26,7 +25,7 @@ Mei Lin let her eyes travel once over Sonia in her fitted Shanghai business dres
 
 That seemed to be her answer to everything.
 
-The cover identity came together by evening. Prior placements in homes Sonia had never seen. Skills she could already perform badly enough to need instruction and well enough to pass after two weeks of it. A narrowed life on paper. Domestic work. Service standards. Discretion. Obedience.
+By evening Jiang had built her cover identity. Prior placements in homes Sonia had never seen. Skills she could already perform badly enough to need instruction and well enough to pass after two weeks of it. A narrowed life on paper. Domestic work. Service standards. Discretion. Obedience.
 
 When Jiang finished explaining how the butler at Cheng's house would be nudged toward the right file, Mei Lin took over without transition.
 
@@ -62,7 +61,7 @@ It was not praise.
 
 Sonia took it like praise anyway.
 
-The days turned into drill so quickly she could not point to the hour it happened.
+The training became a drill before she noticed the change.
 
 A maid either worked or stood ready to work. There was no third state. If Sonia finished polishing silver, there was floor wax to check. If the floor was right, flowers needed cutting. If flowers were done, laundry folds could still be improved. If no task presented itself at once, she stood at attention with her hands arranged properly, posture exact, listening for the next instruction.
 
@@ -94,9 +93,7 @@ Only method.
 
 On the fifth day Sonia dropped a spoon from the tray because her fingers had started shaking from exhaustion.
 
-The sound on the floor was small.
-
-The shame was not.
+The spoon struck the floor with a small sound that left Sonia burning with shame.
 
 Mei Lin looked at the spoon, then at Sonia.
 
@@ -116,9 +113,7 @@ Something in that choice stayed with her.
 
 By the end of the first week, the uniform no longer felt like a disguise she put on for a job. It felt like a narrowing passage she entered every morning and only partly emerged from at night.
 
-She did not notice the danger at first because it did not arrive as panic.
-
-It arrived as ease.
+The danger arrived as ease, and Sonia nearly missed it.
 
 Mei Lin never explained what she was doing. She did not have the language Sonia would have used, and probably would not have wanted it. She was producing a service personality the only way she knew how: repetition, fatigue, posture, correction, approval withheld until it mattered, and a schedule that left no room for interior rebellion.
 
@@ -148,7 +143,7 @@ The single word went into Sonia so deeply she almost swayed.
 
 Pride flared, but not the kind she knew from publications, fieldwork, or being right in public. This one sat lower. Stranger. Quieter. It made her want to kneel and stay useful.
 
-The response did not pass through thought first. It landed in her body and spread from there.
+Her body answered before she could think.
 
 Late that afternoon Mei Lin sent her to the small maid room off the kitchen that had become her home during training.
 
@@ -200,8 +195,6 @@ Sonia kept her eyes lowered.
 
 "For service."
 
-The distinction stayed with her long after the lesson ended.
-
-She lay awake that night in the little room off the kitchen, sore, corseted, and unable to think her way cleanly out of what was happening to her. She told herself it was cover, adaptation, necessity. She told herself the comfort meant nothing. She told herself the strange peace she found in being corrected into usefulness was only another danger to manage.
+She lay awake that night in the little room off the kitchen, turning Mei Lin's distinction over in her mind. Sore and corseted, she could not think her way cleanly out of what was happening to her. She told herself it was cover, adaptation, necessity. She told herself the comfort meant nothing. She told herself the strange peace she found in being corrected into usefulness was only another danger to manage.
 
 None of those explanations changed what she felt the next morning when the uniform closed around her body and the day narrowed down to tasks, posture, and the relief of being told what came next.

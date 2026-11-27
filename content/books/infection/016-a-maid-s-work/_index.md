@@ -3,12 +3,9 @@ title: "Chapter 16: A Maid's work"
 weight: 16
 ---
 
-
 # A Maid's Work
 
-Sonia's placement into Cheng's household happened faster than it should have.
-
-That was what frightened her.
+Sonia's placement in Cheng's household happened so fast it frightened her.
 
 The interview lasted less than twenty minutes. Mrs. Huang looked over her papers, asked practical questions about tray service, laundering delicate fabrics, flower care, discretion, and family background, then watched her kneel to present tea without spilling a drop. Sonia kept her eyes lowered, her answers short, her accent softened where Mei Lin had coached it. The corset held her shoulders back. The narrow line of the skirt kept her steps modest. Even her fear helped. It made her careful.
 
@@ -52,7 +49,7 @@ In the morning the house dressed her properly.
 
 The uniform was stricter than what Mei Lin had used in training and more anonymous. Gray from throat to hem. High collar. Long sleeves. White apron. Gloves for service. The corset underneath came with shoulder braces that discouraged softness in the spine. Beneath the dress, a narrow underskirt shortened her stride and kept her knees honest. There was no decorative charm to any of it. This was not the flirtation of boutique restraint. This was livery. A woman made orderly, serviceable, and interchangeable.
 
-The maid in the mirror had no edges anyone needed to remember.
+The maid in the mirror gave no one a reason to remember her.
 
 At roll call the women stood in a line outside the service pantry while Mrs. Huang inspected them one by one. Powder even. Hair controlled. Shoes clean. Aprons straight. Sonia held herself still and let her face go blank. Around her the other maids smelled faintly of starch, soap, and the warm press of bodies already laced and fastened for the day.
 
@@ -68,11 +65,11 @@ Mrs. Huang moved on.
 
 Nothing in her voice rose. Nothing needed to. The household did not run on shouting. It ran on certainty.
 
-That was worse.
+The calm authority left Sonia no one to push against.
 
 Sonia learned the rhythm fast because she had been trained for it and because the house left no room for failure to become personal. A maid either worked or waited to work. There was no third state. She laid breakfast trays, polished silver, dusted carved screens, carried pressed linen, refreshed flowers, and stood by doors with her hands placed correctly while conversations happened past her as if she were a useful furnishing.
 
-The anonymity had weight.
+The anonymity settled on her.
 
 In Mei Lin's flat Sonia had still felt watched as Sonia. Here she disappeared into function. The women beside her moved with the same small steps, the same lowered gaze, the same quick economy at the wrists. The house swallowed individuality and returned efficiency.
 
@@ -122,11 +119,7 @@ Sonia swallowed her resentment and curtsied.
 
 The dress rustled softly as she bent. The corset pressed at her ribs. She could feel sweat collecting at the base of her spine under the braces while she worked back through the room she had already done once. By the second pass she hated Mrs. Huang. By the end of the third, when the woman finally said, "acceptable," Sonia felt the ugly little pulse of relief approval always gave her now.
 
-That was the most dangerous part.
-
-Not the discipline.
-
-The way her body answered it.
+Her response to the discipline frightened her most.
 
 Days passed. The house opened itself to her in fragments: servant corridors hidden behind carved panels, dumbwaiters, polished staircases for guests and narrow service stairs for women carrying trays, the quiet wing where Cheng took private meetings, the laboratory suite accessible only to trusted staff and technical personnel. Sonia learned where not to look, which doors mattered, which guards nodded to house servants and which ones checked credentials every time.
 
@@ -190,9 +183,7 @@ Mrs. Huang's instructions had not included standing there listening, and the roo
 
 That night she lay awake in her attic room listening to the house settle around her and understanding that she could not leave without something real.
 
-Suspicion was nothing.
-
-She needed proof.
+She needed proof; suspicion would not be enough.
 
 The chance came three days later.
 
@@ -204,11 +195,7 @@ A senior technician spilled solvent in one of the smaller lab spaces and the flo
 
 The air in the lab carried the smell of alcohol and metal. White counters. Locked cabinets. Diagnostic equipment. Sonia wheeled in her cart, gloves already on, and felt her pulse begin to climb.
 
-She cleaned what she had been told to clean first.
-
-That mattered.
-
-The camera in the corner would show a maid at work, not a thief lunging for secrets the second she crossed the threshold.
+She cleaned what she had been told to clean first. The camera in the corner needed to show a maid at work, not a thief lunging for secrets.
 
 Only when the obvious tasks were done did she let herself drift closer to the side station where portable drives sat in a docking tray beside a terminal gone dark. Two USB sticks. One encrypted tablet. A paper folder clipped shut and marked with project initials she recognized from Mara's notes.
 
@@ -386,7 +373,7 @@ Sonia moved away before they could see her expression.
 
 She had spent days in a house where women were made invisible through service, posture, and obedience. Now she was looking at the next turn of the screw. Not only disciplined women. Silent women. Women rendered beautiful, useful, and unreadable from the mouth down.
 
-The knowledge sat in her phone like heat.
+Her phone felt hot with what she had taken.
 
 By the time she reached her gate, relief had curdled into urgency.
 

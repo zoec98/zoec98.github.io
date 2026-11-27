@@ -3,25 +3,20 @@ title: "Chapter 38: Two years earlier: Fitting"
 weight: 38
 ---
 
-
 # Two years earlier: Fitting
 
 Mara had "earned" herself the iGuardian two years earlier and had lived in its unyielding titanium shell ever since.
 
-As she drove back to the villa, her gloved hands gripped the steering wheel tightly.
-The meeting had gone well, or at least that was what she told herself.
-She had made her points, cut through the indecision, and ensured that things moved forward.
-But as the villa came into view, a knot of anxiety twisted in her stomach.
+Mara gripped the wheel as she drove back to the villa. She had cut through the meeting's indecision and got things moving. At the sight of Philippe's house, her stomach tightened.
 She knew Philippe would not see it that way.
 She had not asked permission to attend the meeting, and she had not informed him at all.
 She had simply acted, driven by the same instinct that had always made her take control and make things happen.
 
-Mara parked the car and took a deep breath, trying to calm herself before entering the house.
+Mara parked and took a breath before entering the house.
 Before getting out, she carefully worked the gag into her mouth and secured the porcelain mask over her face, slipping back into the role she was supposed to play.
 During the meeting, she had felt the need to speak, using both voice and hand-dancing together, something young girls often did before they received their first mask.
 
-As soon as she stepped inside, she knew something was wrong.
-The house was too quiet.
+The house was quiet when she stepped inside.
 Philippe was waiting for her in the study, standing by the window with his back to the door.
 He knew, of course.
 He always did.
@@ -30,28 +25,25 @@ As she entered the room, he turned to face her, his expression stern.
 
 Without a word, Philippe gestured for her to stand in front of him.
 She complied, her posture as straight as she could make it.
-He did not speak at first. He simply watched her with those intense eyes that always seemed to see straight through her.
+He watched her without speaking.
 
 At last he broke the silence.
 
 "You went to the meeting," he said, his voice calm and cold.
 
-Mara nodded, her hands moving quickly as she began to explain herself in hand-dancing.
-She tried to show that it had been necessary, that the situation had called for quick action, and that she had only been trying to help.
-Even while she signed, she knew it would not be enough.
+Mara signed, *Renard was about to concede indemnity. I stopped him. We kept the client.*
 
-Philippe watched her hands, then shook his head.
+"I heard. I also heard you took off your mask to argue with him in front of the partners."
 
-"You did not ask permission. You acted on your own. You removed your mask and used your voice, knowing perfectly well how unacceptable that is."
+She lifted her hands again. *He would not understand the risk.*
 
-Mara's heart sank.
-She knew what was coming.
-She had crossed the line, and there would be no talking her way out of it.
-Not with him.
-She had broken the rules she had promised to follow.
-Again.
-And now she would face the consequences.
-Again.
+"He understands it now. That was your work, and it was good work." Philippe waited until her hands stilled. "Why did I hear about it from him?"
+
+Mara looked toward the window. She had known the question was coming and still had no answer she could sign without exposing how readily she had forgotten him once the negotiation began.
+
+Philippe shook his head. "You kept the client. You also broke three rules you gave me your word to follow."
+
+Mara's stomach sank. She had broken the rules she had promised to follow, and she could see that he would hold her to them.
 
 Philippe stepped closer, his gaze fixed on hers.
 
@@ -68,7 +60,7 @@ Philippe's expression softened, but only slightly.
 
 He moved to the desk and retrieved an armbinder, the leather gleaming darkly in the soft light.
 Mara's breath caught in her throat as she realized what he intended.
-This was meant to remind her of her place, to keep her from acting out of turn again, to reinforce the boundaries she kept trying to push.
+She knew why he had brought it.
 
 Philippe approached her, the armbinder in one hand.
 
@@ -86,14 +78,10 @@ He sat down and gestured.
 Mara lowered herself over his knees, the position awkward with her arms bound.
 Philippe pulled up on her arms with one hand, and she tensed when she felt his other hand settle on her back, pressing her forward slightly.
 The spanking that followed was firm and controlled, but not gentle.
-Each strike carried the same clear message: she had gone too far.
+She tried to count each strike as she once counted a difficult stretch, giving herself a number she could bear.
 
 Mara bit down on the gag, trying to hold back the sounds of pain and frustration that threatened to escape.
-She felt shame, anger, and also a strange sense of relief.
-She had known this would happen.
-She had known she would be corrected.
-In some twisted way, it felt right.
-She had disobeyed, and this was the price.
+Shame and anger rose together. She had expected a correction, and now she knew she could endure it.
 
 When it was over, Philippe stepped back and allowed her to straighten.
 He moved in front of her, his expression unreadable.
@@ -110,178 +98,81 @@ Mara rose slowly, the discomfort of the armbinder making every movement difficul
 She made her way to her room, her burning cheeks still carrying the correction she had just received.
 When she finally reached the bed, she sank onto the mattress, her mind racing.
 
-She knew why it had happened.
-She knew she had been wrong to act without consulting Philippe, to remove her mask, to interrupt.
-But knowing it did not make acceptance any easier.
-She had always been someone who took the lead, someone who made things happen.
-Now she was being trained to submit, to follow instead of lead.
-
-And the worst part was that she knew she would do it again.
-She could not seem to help it.
-It was who she was.
-
-She was also a ballet dancer, and pain to her had always been part of the process, a necessary obstacle to overcome in the pursuit of perfection.
-It was temporary discomfort, something to work through the way she had worked through stretches and rehearsals.
-
-But she also knew that Philippe was right. She could not keep acting like this, not if she wanted to stay with him, not if she wanted to avoid constant correction.
-The tension between her instincts and the rules was tearing her apart, and she did not know how much longer she could keep fighting it.
-
-As she lay there with the armbinder tight against her skin, Mara realized that she needed to find some way to balance her old self with the new rules she was living under.
-If she did not, there would be more corrections, more pain, and more frustration.
+The armbinder pulled at her shoulders when she tried to turn. She lay still and rehearsed the words she should have signed before going to Renard's office. *May I speak to them, Sir?* They sounded simple. She could already picture another document on a desk and her hands reaching for it before she had asked.
 
 A few days later, the villa fell into the kind of quiet morning that usually made Mara restless.
 Philippe had left early to attend to personal matters, leaving her alone with her thoughts and a household that seemed to move at a maddeningly slow pace.
-As she wandered through the rooms, she noticed small inefficiencies everywhere: disorganized files in Philippe's office, staff moving about without clear direction, even a missed chance to secure a better deal with a supplier who had called earlier.
+She found a supplier's revised quote on the hall table. The price had risen despite a promise to hold it. In Philippe's office, the supporting letters sat in three different files.
 
-Mara's instinct to take control rose before she could stop it.
-She had always been someone who saw what needed doing and did it, and today was no different.
-She began in Philippe's office, rearranging the files and documents into a system that made more sense to her.
-Each folder found its place according to her own logic, a structure she believed would make it easier for Philippe to find what he needed.
-She worked quickly, focused on efficiency rather than the rules she was breaking.
+Mara went into Philippe's office and rearranged the files into a system that made more sense to her.
+She put the letters beside the quote, then began arranging the other folders. By noon she had a system she could explain in five minutes.
 
 Satisfied with the office, Mara turned to the household staff.
-Their routines looked disorganized, tasks scattered and badly sequenced.
-She started giving new instructions, reorganizing duties to create a smoother flow.
-The staff hesitated at first, clearly uncomfortable, but eventually followed her lead.
-They were used to taking orders from Philippe, but with him away, they obeyed Mara instead, uncertain what else to do.
+Claire was sending two maids across town separately. Mara signed a new schedule. Claire held it at arm's length.
 
-The final breach came when the phone rang and Mara answered it.
+*Did Sir approve this?* Claire asked.
+
+Mara looked at the wasteful routes marked in pencil. *He will see why it helps.*
+
+Claire waited, then went to tell the others. Mara heard the hesitation in her footsteps.
+
+Then the phone rang, and Mara answered it.
 She removed her mask again, even though she knew she was not supposed to.
-It was only a supplier calling about a routine matter, but Mara heard an opportunity to negotiate a better deal.
-Confident in her own abilities, she handled it herself, believing Philippe would appreciate her initiative even while she knew she was breaking his explicit rule to keep mask and gag on.
+The supplier insisted Philippe had agreed to the higher price. Mara knew he had not. She set her mask on the desk and made the man read the date on his own letter aloud. By the time she hung up, he had restored the price and offered a credit. The mask was still beside the phone when she heard the front door.
 
-When Philippe returned later that day, the first sign that something was wrong came the moment he stepped into his office.
-The files, now reorganized according to Mara's system, were not where he expected them to be.
-He opened drawers and found nothing where it belonged, frustration building with each misplaced document.
-It did not take long for him to understand who was responsible.
+Philippe stood in his office doorway with Mara's mask in his hand. He had taken it from beside the phone before she could put it back on.
 
-His anger simmered as he moved through the house, noticing the changes in staff routine and the uneasy looks they gave him as he passed.
-By the time he reached the study, his patience had worn thin.
+"Claire showed me her new schedule," he said. "The supplier called to thank me for the revised terms. I came in to find my files somewhere else."
 
-"Mara, come here," he called, his voice colder than she had ever heard it.
+Mara signed, *I saved the household money. The schedule gives staff more time. May I show you?*
 
-Mara, who had been in her room arranging papers of her own, felt a chill run down her spine at the tone.
-She hurried to the study, where Philippe stood by his desk, his expression hard and unforgiving.
+"You may tell me why you decided for me."
 
-*Yes, Sir?* she signed calmly, though her heart was racing.
+She had the quote ready. She had marked the clause the supplier had ignored. Her hands rose to explain it, then stopped. Philippe was asking about the choice she had made before any of that work began.
 
-Philippe wasted no time.
+*I saw what needed doing,* she signed.
 
-"What have you done?"
+"And you knew I had told you to ask first."
 
-Mara blinked, startled by the directness of it.
-Her hands moved.
+*You were away. The price would not wait.*
 
-*I thought helping. Files disordered, so I...*
+"The files could have. The staff could have. You took off your mask again." He laid it on the desk between them. "I can see why you made the call. I cannot leave you to decide which of my rules matter each time you find a better method."
 
-"Without asking me?" Philippe interrupted, his eyes narrowing. "You went through my office, rearranged my things, and gave orders to my staff, all without consulting me."
+Mara's face burned. The quote still lay open behind him, proof that she had been right about the money. She wanted him to acknowledge it. She wanted him to pick up the mask and give it back.
 
-Mara felt shame rising into her face.
-Her hands moved again.
+"Come here," he said.
 
-*Only trying make things smoother. I thought...*
+She crossed the room. Philippe did not reach for the armbinder. That frightened her more than if he had.
 
-"That is the problem, Mara. You did not stop at thinking. You did." His voice cut cleanly through her explanation. "I have told you repeatedly that you are not to make decisions on behalf of this household or my business without my express permission. You may make suggestions. I decide."
+"I have relied on you to remember the rules when I am absent," he said. "You remember them perfectly. You set them aside."
 
-Mara tried once more.
+*I do not mean to disappoint you, Sir.*
 
-*But I was only...*
+"I know." He touched the edge of her mask. "I have been looking for a way to give you more support than an occasional correction. I think we must consider something you wear every day."
 
-Philippe raised a hand and stopped her.
+Mara looked at the files she had reordered. She had expected anger, perhaps another punishment she could endure and put behind her. The word *every* left her without a reply.
 
-"Enough. Your actions today have shown me that the last correction was not effective. You still believe you can act as you please, regardless of the rules I have set."
+That evening Philippe asked her to kneel beside him while a product launch played on the living room screen. The presenter from Cupertino announced the iGuardian beneath the slogan `Make her think different`. Mara watched a polished metal panty turn slowly under studio lights. An app on the screen marked a ward's position on a map, then showed a row of controls for routine care, reward, and discipline.
 
-Mara's heart sank.
-She knew she had overstepped, but the realization that she had pushed Philippe too far struck harder than she expected.
-She had been so focused on fixing what looked inefficient that she had ignored the boundaries he had set.
-The worst part was that she had done it knowingly. She had wanted to prove that she could still be useful, still take charge.
-Standing before him now, she saw how wrong she had been.
+When the presenter unveiled the Pro Secure, its collar and corset came into view. The shell enclosed far more than the first model. Mara could see how little of herself she would be able to remove without help.
 
-Philippe took a breath, his anger still visible in the tightness of his jaw.
+Philippe paused the presentation. "Tell me what you think."
 
-"You have shown me that you are not ready to accept your role fully, Mara. The corrections I have given you so far have not worked. It is clear that something more permanent is needed."
+Her hands hovered above her knees. She wanted to say that a device could not tell whether she had saved his money or betrayed his trust. She wanted to tell him she would ask next time. The quote on his desk made that promise feel thin.
 
-Mara's eyes widened.
+*It would stay on,* she signed.
 
-"Permanent?"
+"Yes."
 
-"Yes," Philippe said. "You need a reminder that will help you understand the importance of the rules, proper behavior, and your role in this household. At all times. Every second."
+*Even when you are away.*
 
-Regret, failure, and fear moved through her together.
-She had tried so hard to balance who she used to be with the new expectations placed on her, and it seemed she had only made things worse.
-She searched his face for some sign of leniency and found none.
+"Especially then."
 
-"Please," she began, then stopped, because she did not know how to finish. What could she say that would change his mind?
+He resumed the video. Mara watched the model stand inside the shell while a technician closed the last lock at her throat. She leaned into the steady pressure of Philippe's hand on her shoulder and tried to imagine waking with that pressure still there.
 
-Philippe shook his head, his expression softening only slightly.
+The store's new floor still smelled of fresh paint. In a row of private cabins, scanners measured each ward for her iGuardian.
 
-"Mara, this is not meant as punishment. You need help to find your place, the place this world wants to see you in. Your independence, while admirable, does not fit with the role you have chosen. I will help you learn, but you must understand that learning will come with discomfort."
-
-Mara nodded, throat tight.
-She had no choice but to accept what was coming.
-She had chosen this path when she asked to become Philippe's ward, fully aware of the responsibilities and rules it carried.
-She had repeated those rules back to him, understanding that his role as guardian meant keeping her from acting in ways that would be socially unacceptable.
-Now she saw that Philippe was simply fulfilling that duty.
-
-The thought of something more permanent terrified her, but there was no going back.
-She had to trust Philippe, even if that trust meant surrendering more of herself than she had imagined.
-
-*I understand,* she signed slowly.
-
-Later that same day, Philippe sat comfortably on the couch, watching the latest product presentation from Cupertino on the living room TV.
-Mara knelt at his feet, posture perfect, eyes fixed on the screen.
-The event seemed to be wrapping up when the presenter paused and announced, "One more thing."
-Philippe leaned forward slightly, intent.
-
-"Today, we are proud to introduce our venture into the domestic chastity and discipline market: the iGuardian," the presenter said.
-
-An image of sleek, high-tech metal panties appeared on the screen under the slogan `Make her think different`.
-Mara felt a chill run down her spine.
-
-The original iGuardian device was presented as a marvel of restraint technology: a steel or titanium panty fitted with electrodes and attachments for long-term wear.
-It had a catheter, an anal cleanser, and flexible vaginal stimulators, all controllable by Bluetooth.
-Guardians could monitor bodily functions, set geofences, schedule cleansing cycles, dispense rewards or discipline, log GPS data, authorize pre-approved purchases and transport passes, and even guide a ward with steering impulses.
-
-Then the presenter revealed the iGuardian Pro Secure.
-
-A full-body corset with built-in components: an integrated collar and neck corset, overbust covers, and chastity panties.
-Designed for long-term wear, it offered more sensors, better electrodes, longer battery life.
-The Guardian Pro App promised extensive oversight, detailed metrics, and an extraordinary degree of control.
-
-Mara's breath caught as the meaning settled over her.
-The clean design. The control. The discipline. It was obvious.
-This was her future.
-Philippe had been patient, but she had pushed too far, and the iGuardian Pro Secure would be her consequence.
-
-She could feel his gaze on her.
-She had overplayed her hand, and now she faced the ultimate correction.
-The idea of being so completely controlled, of having every movement and function monitored, filled her with dread and a reluctant sense of acceptance.
-
-Philippe rested a hand on her shoulder.
-
-"Mara," he said softly, "this is what happens when you overstep your bounds."
-
-Mara nodded slowly.
-
-*Yes, Sir.*
-
-His grip tightened just a little.
-
-"You need this, Mara. For your own good."
-
-She closed her eyes for a moment, trying to steady herself.
-
-*I understand, Sir.*
-
-The presentation went on, but Mara hardly saw it anymore.
-The iGuardian Pro Secure would ensure her obedience, her submission, and her place at Philippe's feet, exactly where the new world said she belonged.
-
-The store was buzzing with activity, the last touches of construction barely finished in time for the opening.
-The newly added floor held a state-of-the-art fitting center for iGuardian devices.
-Everything about it was designed for precision.
-Each ward would be 3D scanned in a private cabin so the fit could be exact.
-
-A shop assistant called Audrey approached them, her uniform immaculate, her face concealed by a company-issued mask.
+A shop assistant approached them, her uniform immaculate, her face concealed by a company-issued mask, the name tag read "Audrey".
 She curtsied to Philippe, and he introduced himself without acknowledging Mara.
 He confirmed the appointment for "a fitting of an iGuardian Pro Secure for my ward," while Mara stood motionless at attention.
 
@@ -290,23 +181,18 @@ Philippe did exactly as she asked, calm and dispassionate.
 Mara complied without hesitation, anxious but silent.
 She stood still while Philippe undressed her and felt the cold air against her skin as she stepped completely bare into the scanner.
 
-The booth offered only a brief illusion of privacy.
+The booth closed around her.
 The machine hummed softly while laser grids moved over her skin, capturing every contour of her body with exact precision.
 A synthesized female voice instructed her into pose after pose, each one exposing her body to the scanner's eye.
 When it was done, the booth opened, and Philippe dressed her in the hooded robe provided by the store.
 
-Audrey explained the options available in the iGuardian line.
-
-"Good afternoon, Sir," she signed. "The iGuardian offers a range of customization options to suit your needs. Given your interest in control and discipline, I will outline the advanced features."
-
-She explained that the Pro Secure was designed for long-term wear and incorporated advanced monitoring, hygiene management, and both reward and correction systems.
-The control app, she added, allowed complete behavioral oversight through customizable programs and precise stimulation.
+Audrey showed Philippe the available finishes and controls. Mara watched his thumb move over the app. He had already chosen the model; she was waiting to learn which small choice he would leave to her.
 
 For the first time since entering the store, Philippe turned his attention to Mara.
 
 "You may choose the color."
 
-It was the only decision she would be permitted to make.
+The offer startled her.
 
 Mara looked over the options Audrey displayed: feminine Rose Gold, timeless Pearl White, rich Midnight Blue, vibrant Emerald Green.
 After a moment she signed her choice.
@@ -369,11 +255,7 @@ The pressure was immediate, forcing her to stand taller, straighter.
 
 Then Audrey fitted the breast covers, locking Mara's chest into unyielding metal domes.
 
-"These provide coverage and lift," she signed to Philippe. "This is the classic shape, but there are other options, including a 1950s cone profile and a reduction variant. The covers are easily interchangeable, so different dress silhouettes can be achieved without much effort."
-
-Philippe only nodded.
-
-"These are fine for now. Please continue."
+Audrey showed him the other shapes: a pointed cone and a flatter reduction profile. Philippe chose the classic domes for now. Mara had not realized that even the shape of her chest beneath a dress would be his decision.
 
 Next came the optional shoulder braces and the discipline neck corset.
 Together they connected to the top of the corset front and back, covering her upper body and giving the whole device the look of a high-cut metallic racerback suit.
@@ -387,7 +269,7 @@ Nothing about this felt normal.
 Then again, perhaps that was exactly the point.
 
 She tried to nod and could not, then signed that she understood.
-Her mind struggled to grasp the permanence of her new state.
+She looked toward Philippe, who still held the control phone.
 
 Audrey continued explaining the device during short pauses.
 
@@ -414,7 +296,7 @@ Long gloves followed, each carefully attached to holders at the shoulders.
 Next came the Gobao Yoohoo blouse, its high collar fitting neatly over the neck corset, then a walking skirt.
 Finally Philippe secured a new mask over her face.
 
-"This will take care of your modesty problems," he said.
+"You will not have to decide when to remove this one," he said.
 
 The new mask differed from the previous ones.
 Its feed gag reached deeper into her mouth and forced Mara to concentrate to keep her reflexes under control.
@@ -422,10 +304,7 @@ At the side sat a covered feed port.
 
 The mask locked onto the neck corset at a hardpoint, covering her face completely.
 Once attached, mask and neck corset became a single unit, and the large gag made any movement of her head nearly impossible.
-Last of all he placed a bonnet over her hair and fixed it to the edge of the mask.
-Together the two parts worked almost like a helmet, closing her in and fixing her head in place.
-Each piece locked on with a click that sounded final.
-She would not dress or undress herself in the iGuardian. Not without help. Not without permission.
+Last of all he fixed a bonnet to the edge of the mask. Mara tried to turn toward the mirror and had to move her whole body. Every fastening lay where only Philippe or a dresser could reach it.
 
 Mara felt more restricted than ever.
 The device forced her into its pose, and any attempt to relax made the inserts at front and back press sharply into her awareness.
@@ -457,7 +336,4 @@ The correction continued long enough to feel endless before he finally turned it
 Mara sagged in relief, trembling with the aftershocks.
 She understood then with terrible clarity that she would do everything in her power to avoid triggering that response again.
 
-When the pain eased enough for thought to return, Mara straightened herself as well as she could.
-She would learn to navigate this new reality.
-She would use all the discipline she had ever possessed to keep her composure.
-And above all, she would do everything she could to avoid giving the iGuardian another reason to enforce its discipline.
+When the pain eased enough for thought to return, Mara gripped the desk until her hands steadied. Philippe waited while she straightened, and she made herself release the edge one finger at a time.

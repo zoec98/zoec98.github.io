@@ -3,98 +3,40 @@ title: "Chapter 50: Intermission"
 weight: 50
 ---
 
-
 # Intermission
 
-When Mara said,
-"Love is shown through the discipline that shapes us into our true selves,"
-Sonia’s thoughts drifted back to her early days with Henry.
-She remembered how his guidance had helped her become the person she wanted to be.
-She had given herself to him completely, and he had fully embraced her in return.
-Sonia smiled under her veil,
-recalling how the chastity belt no longer stayed locked once they fully embraced their unequal relationship.
-As Mara had once said, "A ward silently enjoys what her guardian offers."
+Before Sonia could answer Mara’s last sign, Philippe checked the corridor and opened the box door. She remembered the first months in Henry’s care, when the chastity belt had remained locked each night. It no longer did, but the memory of waiting for his permission stayed close.
 
-As the chaos subsided, Philippe checked outside.
-When it seemed safe, they cautiously returned to the foyer where they met with Henry.
-As quickly as her chained legs allowed, Sonia glided over to him and leaned into his embrace.
-The only evidence of the disturbance was broken glass, as Directeur Perroux addressed the guests,
-assuring them that everything was under control and the show would go on.
+The foyer smelled of spilled wine. Glass glittered near the bar where they had left Sonia tethered. A grenadier stood beside the door, speaking into a radio, while Directeur Perroux assured the guests that the performance would continue. Sonia searched the crowd until she saw Henry.
 
-Mara processed the events, realizing how quickly Philippe and Henry had prioritized their wards' safety.
-She felt a deep sense of gratitude and admiration for Philippe's protective instincts.
-Glancing at Sonia, who seemed equally affected, their eyes met,
-sharing a mutual sense of relief and thankfulness for their guardians' quick actions.
+Her chained steps were too short to hurry properly. Henry met her halfway, took her by the shoulders, and drew her close. She leaned against him long enough to hear his breath steady.
 
-"Are you alright, Sonia?" Henry asked gently.
+“Are you all right?” he asked.
 
-Sonia curtsied and answered, "Yes, Sir. Thank you for protecting us."
+“Yes, Sir.” She curtsied when he released her. “Thank you for protecting us.”
 
-Philippe reassured Mara, and they all returned to their seats.
-As the second act began, Mara leaned closer to Philippe, feeling an even deeper connection.
-She was his ward, and he was her guardian—her anchor in a world of uncertainty.
+He checked the chain at her collar and the cuffs at her wrists before offering his arm. She took it, grateful for his care and embarrassed by how much she had needed to see him.
 
-Meanwhile, on stage, Blondchen began to reject Osmin's rude advances in her aria "Durch Zärtlichkeit und Schmeicheln."
-Mara smiled behind her mask, thinking, "If Blondchen only knew…"
+Philippe guided Mara past the broken glass. She watched the grenadier escort a shaken woman back to her guardian and moved closer to Philippe. He noticed and rested a hand at her back. When the second act began, she knelt beside him in the box, her chains settled across her skirt. Onstage, Blondchen rejected Osmin’s advances in “Durch Zärtlichkeit und Schmeicheln.” Mara listened through her mask and kept one gloved hand near Philippe’s knee.
 
-After the finale, Philippe secured a private VIP box at the Carré d’Or.
-He ordered red wine and Turkish delight for Henry, Sonia, and himself,
-while the women, securely locked to their seats, were unchained.
-As they were being served, Sonia noticed something unusual.
-The waitress, named-tagged as Janice on her uniform, wore a discreet "S" pin pinned to her dress.
-Sonia knew what that meant—Janice was really a man,
-an abusive guardian serving a year and a day–a Shadow year,
-hence the S–as a ward to learn proper restraint and gain a new perspective.
+After the finale, Philippe took them to a private box at the Carré d’Or. He secured Mara and attached a feed bag while Henry ordered wine and Turkish delight for the others. Sonia, locked to her seat, watched the waitress set down the tray. Her name tag read Janice. A small S pin sat beneath it.
 
-Sonia discreetly signed to Mara. *Did Mara notice the pin?*
-Before Mara could respond, Henry caught sight of Sonia’s gossiping.
-His expression hardened.
-This was the second time he caught Sonia signing about other wards corrections behind his back.
-He did not know why she was obsessed with that, but he could certainly oblige once they were back at home.
+Sonia knew the mark: a guardian who had abused his authority served a year and a day as a ward in a Shadow year. She glanced at Mara and signed, *Did Mara see the pin?*
 
-"Sonia," Henry said firmly, in a low but clear voice, "stop that.
-I thought I had made myself clear. 
-Gossiping about corrections is unacceptable.
-Corrections are private matters, meant to guide and help you grow.
-Once they’re done, they are not spoken of again, especially not in public.
-For all practical purposes, Janice is a ward,
-and she is subject to exactly the same expectations and standards as any other ward."
+“Sonia.” Henry’s voice stayed low. She stopped at once. “We discussed gossip after the races. Janice’s correction is private.”
 
-Sonia immediately lowered her gaze and signed with full formality. *This one apologizes, Sir. Thank you for keeping her aligned.*
+Sonia lowered her gaze. This was the second time he had caught her discussing another ward’s discipline. *I apologize, Sir.*
 
-Henry nodded, his expression softening slightly.
-"See that you remember this, Sonia.
-We will discuss it further at home."
-Sonia turned her attention to the Turkish delight and the wine,
-wondering what, exactly, that "discussion" at home would involve.
-Meanwhile, Janice returned with a feed bag for Mara, which Philippe attached to her feed port himself.
+“Look at me.” She obeyed. “Janice serves here under the same standards as any other ward. You will treat her with the same courtesy. We’ll speak about this at home.”
 
-The conversation between the men turned to the Freeborn attack, leaving the women to themselves.
+*Yes, Sir. Thank you for correcting me.*
 
-"It seems too convenient
-that this attack happened just as the new Swiss banking transparency laws are coming into effect,"
-Philippe remarked.
-"These laws will expose many hidden fortunes in previously anonymous Swiss accounts and vaults,
-subjecting them to proper wealth taxes.
-The timing is suspicious."
+Henry’s hand rested on the back of her chair before he turned to Philippe. Sonia watched Janice bring Mara another feed bag and felt the hot shame of having made a person’s correction into a curiosity. She accepted a piece of Turkish delight when Henry offered it, though she wondered what their conversation at home would require of her.
 
-Henry nodded but offered a different perspective.
-"I see your point, Philippe, but we must consider all possibilities.
-It's possible that Chinese-sponsored terror groups could be fueling these masked attacks.
-They have their own reasons for destabilizing the region, especially with their increasing influence in global affairs."
+“The timing troubles me,” Philippe said as Janice left. “Those banking transparency laws take effect soon. Hidden fortunes will be exposed to wealth taxes. The Freeborn may have backers with a reason to resist.”
 
-Sonia wisely remained silent.
-She was cautious, understanding the delicate balance of their roles,
-and refrained from interrupting her already upset guardian.
-Besides,
-her knowledge of the true origin of the LASS-VASH-2024 was secret and maybe not even relevant in their men's discussion.
+Henry rolled his glass between his fingers. “Perhaps. Chinese-sponsored groups could also want the region unsettled.”
 
-The men debated various motivations behind the attack, and eventually, it was time to leave.
-The men re-secured their wards and led them to the waiting limousine.
+Sonia kept her hands folded. She knew more about the origin of LASS-VASH-2024 than either man, and the knowledge was secret. Henry was already displeased with her. She listened while the men tested one possibility against another, the collar chain lying cool across her lap.
 
-At home, Mara thanked Philippe for the wonderful evening and the opera. She signed with genuine gratitude. *Thank you, Sir. It was a wonderful experience.*
-
-Philippe smiled, pleased, and helped her prepare for the night, locking her to the bed in her usual attire.
-Mara felt a sense of peace and safety as Philippe ensured every detail was just right.
-As she lay down, feeling the familiar constraints of her night setup, she felt happy and protected.
-With a contented sigh, she closed her eyes and drifted into a deep, restful sleep.
+At home, Mara signed her thanks for the evening. Philippe helped her out of the opera dress, unfastening the heavy layers before securing her for bed in her usual attire. Each familiar lock settled into place under his hands. She watched him check the last fastening, then closed her eyes when he turned out the light.

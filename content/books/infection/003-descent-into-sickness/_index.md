@@ -3,17 +3,16 @@ title: "Chapter 3: Descent into Sickness"
 weight: 3
 ---
 
-
 # Descent into Sickness
 
 Back home, Anna checked the sequencers again through the lab VPN and wished she had not.
 
 The data had sharpened overnight.
-Too much of the genome looked manufactured for her to pretend otherwise now. Whole sections behaved less like viral code than stored information, packed densely and protected against replication damage with a level of correction no natural virus bothered with. It was ugly only in scale, the design was clean. Professional. Whoever had built it had known exactly what they were doing.
+Too much of the genome looked manufactured for her to pretend otherwise now. Whole sections behaved less like viral code than stored information, packed densely and protected against replication damage with a level of correction no natural virus bothered with. Only the scale was ugly. The design was clean, professional. Whoever had built it had known exactly what they were doing.
 
-She then zoomed with Sonia, who was staying at home.
+She called Sonia, who was staying home.
 
-Sonia answered from bed, not looking good at all.
+Sonia answered from bed, pale and exhausted.
 "Chere," Anna said, "tu te sens mieux?"
 
 "Comme de la merde," Sonia said at once. "And more so than can be blamed on jet lag. I am staying home. I have groceries. I am still deeply offended by the concept of food."
@@ -33,13 +32,9 @@ Anna shared her screen and walked her through the latest structures, the synthet
 
 "No."
 
-"Then no panic yet. Not until we have something solid enough to wave in front of people.
-We need some solid data first.
-You know how it goes otherwise."
+"Then no panic until we have something solid enough to show people. You know how it goes otherwise."
 
-Anna knew she was right.
-She had first hand experience, so to speak, just after her morning run.
-She still hated it.
+Anna knew Sonia was right. The breakfast argument had reminded her how easily people dismissed an untested claim. She still hated waiting.
 
 "We'll write it properly once the sequencing is further along," she said.
 
@@ -86,7 +81,7 @@ Her hair had become visibly longer.
 That was scary.
 
 The soft hair on her forearms seemed thinner. Her underarms burned. Between her thighs the itching had turned sharp and insistent, intimate in a way that made panic and embarrassment arrive together.
-She scratched and has her hand full of lose pubic hair.
+She scratched and came away with loose hair in her hand.
 
 Fever, she told herself.
 Neurological involvement.
@@ -159,7 +154,7 @@ I know."
 
 The moment she gave in the first time, the second layer of assault became apparent and it made her sick in a different way.
 
-Every time cooperated, even for a second, the punishment stopped.
+Every time she cooperated, even for a second, the punishment stopped.
 Pressure eased and voices gentled.
 Hands that had been restraining became soothing. Praise entered where correction had been. She would feel the release first in her chest, then lower, until relief tipped into unmistakable pleasure.
 
@@ -191,7 +186,7 @@ Knowing it did nothing.
 That was part of the horror too.
 Her scientific mind stayed online just enough to narrate the mechanism while the rest of her was being worked over by it.
 
-By Monday she no longer trusted the edges of waking.
+By Monday she could hardly tell waking from dreams.
 
 The apartment smelled of sweat, damp sheets, stomach acid, and sour medicinal taste of things she swallowed, but that didn't help. Her body had become an unreliable object she dragged from one surface to another. Hair collected in the shower drain. The skin between her legs stayed oversensitive and inflamed. Her breasts ached. The fuzz on her arms was gone completely by now.
 
@@ -224,4 +219,4 @@ That was the true obscenity of it.
 Not that she was ill.
 Not even that her body was changing in ways she could feel without yet fully seeing.
 
-There was that something inside her that had started playing to her surrender.
+Something inside her had begun to reward her surrender.

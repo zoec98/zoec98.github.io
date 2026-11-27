@@ -3,7 +3,6 @@ title: "Chapter 7: Sonia meets the Changed Anna"
 weight: 7
 ---
 
-
 # Sonia Meets the Changed Anna
 
 The Lakeside Cafe had changed faster than Sonia was ready for.
@@ -11,7 +10,7 @@ The Lakeside Cafe had changed faster than Sonia was ready for.
 She saw it before she even reached the terrace.
 Men in neat suits and ties.
 Women in skirts, dresses, gloves, hats, headscarves, all of them arranged with the same sharp precision she had started noticing on the street that morning.
-Worse than identical. Coordinated by taste, rules, and some underlying agreement about what people should look like now.
+Their different outfits followed the same rules, the same agreement about how people should look now.
 
 Sonia slowed at the entrance.
 
@@ -42,8 +41,7 @@ She looked beautiful.
 
 *Sonia saw Anna at her table at the lakeside café.*
 
-The thought hit first and sickened Sonia immediately after.
-It was exactly the kind of thought the virus wanted people to have.
+Sonia hated herself for noticing. It was exactly the kind of thought the virus wanted people to have.
 
 "Anna?"
 
@@ -54,8 +52,7 @@ For one second the face was almost ordinary with simple recognition and pleasure
 Then the rest of the new manner settled over it.
 "It is wonderful to see you."
 
-The words were warm.
-The structure of them was not.
+The words were warm, though their formality put Sonia on edge.
 
 Sonia came closer and let Anna stand for the awkward little embrace, though she almost wished she had not. Anna hugged her carefully, as if there were already a correct way to do even that.
 
@@ -180,8 +177,7 @@ Anna's face colored again.
 Another pause. Longer.
 "Pleasure."
 
-There it was.
-No manifesto. No philosophy. Just the obscene mechanism in one word.
+One word laid bare the mechanism.
 
 Sonia sat back.
 "Jesus."
@@ -221,7 +217,7 @@ Sonia waited.
 
 "It feels structured," Anna said. "And calm. And much closer to the woman I ought to have been all along."
 
-That answer landed harder than any ideological speech would have.
+Anna spoke without a trace of doubt, and Sonia had no ready answer.
 
 Sonia rubbed at her forehead.
 "No, that is you liking the cage."
@@ -339,7 +335,7 @@ Sonia asked again, more gently. "Which is it?"
 Anna's eyes dropped to her lap.
 "If I can choose at all, then I am choosing this."
 
-That was worse than uncertainty.
+The certainty frightened Sonia.
 
 They were both quiet after that.
 The terrace noise returned around them in little pieces. Cups. Chairs. Water against the edge of the promenade. Someone laughing too loudly at something several tables away.

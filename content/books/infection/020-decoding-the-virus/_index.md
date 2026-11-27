@@ -3,10 +3,9 @@ title: "Chapter 20: Decoding the Virus"
 weight: 20
 ---
 
-
 # Decoding The Virus
 
-Anna sent for Sonia late in the evening with a message so brief it made her hurry.
+Anna sent Sonia a brief message late that evening, and Sonia hurried over.
 
 > Come tonight. I have enough to show you.
 
@@ -36,7 +35,7 @@ Sonia looked from the screen to Anna.
 
 "For people."
 
-The answer came without hesitation.
+Anna answered at once.
 
 Anna clicked to the next view, where colored regions spread across the display in dense bands and nested annotations.
 
@@ -54,7 +53,7 @@ Anna stopped.
 
 "I know," she said quietly. "I'm not forgetting what it is. Let me finish."
 
-That took some of the edge out of Sonia's anger. Not much. Enough.
+Sonia's anger eased enough for her to listen.
 
 Anna turned back to the screen.
 
@@ -70,7 +69,7 @@ Sonia leaned both hands on the edge of the bench.
 
 "That may be an implanted maternal memory. Or an edited one. Or a genuine memory reweighted until it becomes foundational." Anna met her eyes. "The point is that the brain no longer experiences it as foreign."
 
-That landed hard enough that Sonia had to look away for a moment.
+Sonia looked away.
 
 The fluorescent light reflected faintly in the metal surface of the sink. Somewhere behind the walls a pump clicked on and off.
 
@@ -96,7 +95,7 @@ Anna did not flinch.
 
 "It is. That doesn't make the design less remarkable."
 
-There it was again. The split. The thing Sonia kept coming up against whenever Anna worked on the data too long: moral clarity in one room of her mind, aesthetic and scientific rapture in the next, both real, neither strong enough to cancel the other.
+Sonia heard the division in Anna again: moral clarity in one room of her mind, aesthetic and scientific rapture in the next, both real, neither strong enough to cancel the other.
 
 "You admire it."
 
@@ -236,7 +235,7 @@ Anna picked up her cup, remembered only after lifting it that the coffee would b
 
 Then, more softly: "I'm glad you brought this to me."
 
-That was the danger too. Anna meant it in every register at once. As a scientist. As a friend. As a Changed woman to whom service had become an avenue toward joy.
+Anna meant it as a scientist, a friend, and a Changed woman who found joy in service.
 
 Sonia looked at her and felt the same complicated gratitude and grief she always felt now.
 

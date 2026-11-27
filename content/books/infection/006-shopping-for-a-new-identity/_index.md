@@ -3,7 +3,6 @@ title: "Chapter 6: Shopping for a new Identity"
 weight: 6
 ---
 
-
 # Shopping for a New Identity
 
 The boutique had not been there before she got sick.
@@ -33,7 +32,7 @@ Instead, it looked expensive, intentional, and correct.
 
 Anna went in.
 
-The air was filled with smells of starch, leather, silk, and some restrained floral note. Light fell softly across the racks. The garments stood in enough space to imply status.
+The air was filled with smells of starch, leather, silk, and some restrained floral note. Light fell softly across the racks. Each garment had room to be admired.
 
 A small woman in jade silk looked up from behind a counter and smiled.
 She was young, Chinese, fully composed in the same altered mode Anna had started seeing everywhere in Changed women: gloved hands, straight back, small contained movements, face finished with practiced care.
@@ -118,9 +117,7 @@ Lily was watching in the mirror.
 
 "Some things suit a woman before she closes them."
 
-That was the first moment Anna understood that Lily was not merely selling clothes.
-She was normalizing submission one calm sentence at a time.
-Helping Anna admit her new preferences and offering acceptance.
+Anna understood then that Lily was teaching her to accept submission one calm sentence at a time.
 
 The dresses and skirts worked more directly.
 A charcoal sheath dress for work.
@@ -161,12 +158,12 @@ Anna met her eyes in the mirror.
 The answer slid under her guard because it was not exactly false.
 
 Anna took it into the fitting room with a blouse, a skirt, and the ankle boots.
-Once she had it on, she understood immediately why the shop sold so many heels. The narrow underlayer changed the entire grammar of the body. Without heels it simply felt awkward. With them it became coherent: short steps, knees close, weight controlled, hips persuaded into a measured glide.
+Once she had it on, she understood immediately why the shop sold so many heels. The narrow underlayer changed how she walked. Without heels it simply felt awkward. With them it became coherent: short steps, knees close, weight controlled, hips persuaded into a measured glide.
 
 She emerged from the fitting room and caught her own reflection full on.
 
 The blouse held her shoulders back.
-The collar pressed lightly against her throat, reminding it what to do. 
+The collar pressed lightly against her throat, reminding it what to do.
 And the underlayer... that one disciplined her stride completely.
 Finally, the boots gave the whole thing enough elegance that the restriction looked chosen.
 
@@ -177,10 +174,7 @@ Then the pressure shifted.
 The room seemed to settle.
 The mirror version of her sharpened.
 
-No.
-Or maybe not ridiculous.
-Just unfamiliar.
-But it is composed, and you can feel how much better you fit inside it.
+It is unfamiliar, the new voice insisted, but composed. You can feel how well you fit inside it.
 
 A wave of warmth moved through her so quickly it made her fingers twitch.
 When she had first fallen ill, the rewards had hit like interruptions. Now they were arriving with more confidence, less force needed each time.
@@ -206,8 +200,7 @@ Worth protecting.
 
 The new Anna kept winning these little internal arguments because the reward kept arriving on her side.
 
-By the time she stood in the mirror again wearing the green silk blouse, the Yoyah Sheengzoh, a 
-skirt with a petticoat, and the ankle boots, the shift reached deeper than clothing.
+By the time she stood in the mirror again wearing the green silk blouse, the Yoyah Sheengzoh, a skirt with a petticoat, and the ankle boots, the shift reached deeper than clothing.
 
 She did not only look proper.
 She understood propriety.
@@ -258,7 +251,7 @@ And of course the Yoyah Sheengzoh.
 
 *Anna buys a Yoyah Sheengzoh underskirt.*
 
-By the time Lily packed everything, Anna no longer felt as if she were shopping. She felt as if she were gathering the missing hardware for a body and role that had already begun assembling themselves around her.
+By the time Lily packed everything, Anna no longer felt as if she were shopping. She was gathering clothes for a body and role already taking shape around her.
 
 Outside the boutique, she walked in one of the new combinations long enough to feel the rules settle.
 The underlayer shortened her step.
@@ -352,9 +345,7 @@ Not because it had erased the first.
 Because it had absorbed it, corrected it, and made it usable.
 
 Anna looked at her purchases and understood that this was no temporary costume stage on the way back to normal.
-These clothes were not only clothes.
-They were tools and supports, instruments.
-The visible grammar of the woman the virus was teaching her to become.
+The clothes were tools and supports, giving visible shape to the woman the virus was teaching her to become.
 
 She also understood something worse and calmer: awareness itself would not save her. Knowing that she had been changed did not crack the structure. It made her more resilient inside it. She could look directly at what had happened and would still choose the shape that now felt proper, disciplined, and beautiful.
 

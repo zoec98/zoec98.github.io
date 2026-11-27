@@ -3,81 +3,35 @@ title: "Chapter 51: The Conference"
 weight: 51
 ---
 
-
 # The Conference
 
-The next morning, the group gathered for brunch at Henry’s place.
-Anna wore a 1950s flower-print dress with large petticoats, a cinched waist, and long sleeves.
-She had on short blue leather gloves and a matching headscarf, with a mask concealing her face,
-completing the vintage look.
-Sonia was dressed in a floor-length gray pencil skirt and a white blouse buttoned at the back.
-Her elbow-length leather gloves tucked under the cuffs, and she wore a straw hat pinned to her bun.
-She was masked as well.
-Mara, in her usual attire, had on a bonnet and a mask fixed to the collar of her iGuardian, keeping her head still.
-She wore a white blouse locked in the back, an Edwardian walking skirt in deep navy blue,
-and her usual ballet knee-boots under the Yoyah Sheengzoh.
+The next morning, Henry hosted brunch. He and the other men talked on the terrace while Anna, Sonia, and Mara sat locked to their chairs inside. Anna’s flower-print skirt spread over her petticoats; Sonia’s gray pencil skirt kept her knees close; Mara’s navy walking skirt hid the narrow Yoyah Sheengzoh beneath it. Their masks left the conversation to their hands.
 
-The women, locked to their chairs, signed to each other while the men talked outside on the terrace, their conversation taking on a more serious tone.
+*Henry saw the Freeborn before they attacked,* Sonia signed. *They dressed badly for the opera, but he noticed how one man left his ward struggling behind him.*
 
-Anna glanced around before signing to Mara.
-The leather of her tight gloves creaked softly. *This one heard there was an attack during intermission. What happened?*
+Anna’s blue gloves creaked as she answered. *How did they avoid infection all these years? And who paid for those weapons?*
 
-Mara’s fingers moved gracefully. *Yes. A group of Freeborn tried to free us. It was chaotic, but the Grenadiers stopped them quickly.*
+Mara kept her hands inside the reach allowed by her chair. *I will ask my contacts. I want to know before they try again.*
 
-Sonia added, *Apparently one woman noticed them beforehand. The women in the group were obviously underdressed and uncorseted, and the men behaved rudely. They tried to blend in, but badly. Because of the attack on Zendaya, she grew suspicious and called the police helpline. The Grenadiers were already on the way when it began.*
+A message lit Mara’s phone on the table. She glanced at it and signed, *The agenda for next week’s pandemic conference has arrived.*
 
-Anna's eyes widened with interest. *That is fascinating. How did the Freeborn stay uninfected by something as contagious as LASS-VASH-2024? Why form a terrorist group only now, three years after the Change? And where did they get money for their equipment?*
+Sonia leaned forward. *Who will speak?*
 
-Mara’s fingers paused before she signed. *This one will use her contacts. More information is needed. That group cannot be allowed to cause serious harm.*
+*Dr. Cheng opens it. Neuroactive viruses and future pandemic response.* Mara added, *He runs CBI and Maylee Shufoo. I found that connection for you some time ago, Sonia.*
 
-The women exchanged nods, understanding the seriousness of the situation.
-Mara’s vague response suggested she had ways of gathering information, and they would discuss it more once she had news.
+Sonia’s hands stopped. She had met Cheng in Shanghai. Anna knew how badly that meeting had ended, but Mara did not.
 
-The conversation then shifted to other topics.
+*Will he recognize me?* Sonia asked.
 
-Mara mentioned that she had received the agenda for the upcoming conference on viruses and pandemic control.
+Anna reached as far as her chair allowed and touched Sonia’s arm. *You will be masked. It has been three years.*
 
-Sonia signed with curiosity. *What is the conference focused on?*
+*He may remember anyway.* Sonia looked down at the gray leather of her gloves. The blouse buttoned behind her and the skirt held her legs together; for once, the familiar restraint did little to settle her.
 
-Mara signed. *The conference will cover the medical and legal aspects of pandemic control. It is a major event for all of us. There will be sessions on antiviral development, vaccine distribution strategy, and the legal side of pandemic response.*
+Mara signed, *You may ask Henry to let you leave his session. I will go with you.*
 
-Anna nodded. *It sounds very informative. Who is speaking?*
+Sonia shook her head. *I want to hear what he says.* She steadied her hands in her lap. *If he recognizes me, I will deal with it then.*
 
-Mara’s hands showed a hint of amusement.
-*One of the keynote speakers is Dr. Cheng, CEO of CBI.*
-She turned to Anna.
-*And did Anna know he is also CEO of Maylee Shufoo? This one found that out for Sonia a long time ago. He will speak on neuroactive viral disease and future pandemic preparedness. There are several other well-known experts from medicine and law as well.*
-
-Sonia's hands froze mid-sign. She signed quickly, anxiously. *Dr. Cheng? Are you sure?*
-
-Mara nodded, noticing Sonia’s reaction. *Yes. Why? Is something wrong?*
-
-Sonia’s hands shook slightly as she signed. *When this one met him in Shanghai three years ago... the situation was not favorable.*
-From her signs, it was clear there was more to the story.
-Anna knew the details, but Mara did not, and Sonia wasn’t ready to share.
-*It has been three years, but this one worries he might recognize her.*
-
-Anna reached over, gently touching Sonia's arm to calm her. *Sonia, that was a long time ago. Now you are masked or veiled, and even if he sees your bare face, he probably will not recognize you. You have changed, and so has the world.*
-
-Sonia took a deep breath, trying to steady her hands. *This one knows. Still, the thought makes her nervous. He was involved...*
-Her hands paused, then she started again.
-*What if somehow he realizes who she is?*
-
-Mara’s eyes softened with understanding. *Sonia has come a long way since then. Dr. Cheng may not remember her at all. Besides, we are going to the conference to learn and to make a difference. If she feels uncomfortable, she need not attend his session.*
-
-Sonia nodded, her fingers moving more slowly. *Thank you, Mara. This one appreciates that. She will try to focus on the positive side of the conference.*
-
-Anna signed. *Feeling nervous is normal, but we are in this together. We will support one another.*
-
-Later that week, the conference at the International Conference Center began with a quiet sense of anticipation.
-The venue,
-designed to accommodate thousands, had most of its space unused,
-except for a small section set up for the 200 attendees.
-The main auditorium had been thoughtfully divided:
-one half was arranged with locking fempads for unattended women,
-while the other half was set up for men and their wards.
-The seating was cleverly designed,
-allowing the chairs to convert easily from standard seats to secure women's seats with locking arms and modified beds.
+Later that week, only a small section of the vast International Conference Center was set up for the 200 attendees. One side of the auditorium held locking fempads for unattended women; the other had seats for men and their wards. The ordinary-looking chairs could convert when a woman needed to be secured.
 
 Anna, Sonia, and Mara arrived without their guardians.
 Philippe had programmed Mara’s iGuardian to guide her to the center
@@ -98,64 +52,26 @@ wore a pale blue dress with a flared skirt and short sleeves that covered her el
 The dress had a playful polka-dot pattern, giving it a relaxed "casual Friday" vibe.
 Her mask was simple and plain white, without any embellishments, and she wore a light summer hat pinned to her bun.
 
-The three women made their way to the women’s section and locked themselves into the fempads. 
-They felt the firm grip of the restraints as they settled into place, 
-a reassuring pressure that anchored them in the midst of the growing crowd.
-The atmosphere was thick with anticipation, though the room was eerily silent,
-save for the soft clicking of heels and the rustling of fabric as other women took their places.
-The subdued murmur of male voices drifted from the other side of the room, adding to the quiet tension.
+The three women knelt on fempads in the unattended section. Sonia fitted her mask against the headrest. When the holding arms closed, her skirt held her knees together beneath them. Anna tested her own restraints with a small shift of her shoulders; Mara waited while her iGuardian confirmed the lock.
 
-As the lights dimmed, Dr. Cheng stepped onto the stage, ready to deliver his keynote on neuroactive diseases.
-Sonia, already anxious,
-felt her heart race
-as she realized she was now locked into a fempad for a talk given by the very man she had been avoiding.
-The mask she wore, along with her complete coverage in Changed attire,
-meant there was little chance of being recognized,
-yet the anxiety gnawed at her.
-She had to consciously breathe deeply, forcing herself to stay calm,
-knowing there was no real danger, though the memories of Shanghai made it hard to relax.
+The lights dimmed. Dr. Cheng crossed the stage, and Sonia gripped the edge of her fempad. He could not see her face from there. She counted her breaths anyway, conscious of the holding arms whenever she tried to shift.
 
-Dr. Cheng began his lecture,
-titled "Neuroactive Parasites and Viruses: Common Pathways from Toxoplasma Gondii to Emerging Human Influences,"
-speaking with the calm authority of someone deeply knowledgeable in his field.
-Sonia and Anna, both familiar with the LASS-VASH-2024 virus,
-quickly noticed that Dr. Cheng was only scratching the surface of the virus’s true nature.
-For them, his presentation was interesting but lacked the depth they knew was possible.
-However, for most of the audience, his revelations were groundbreaking.
-He spoke about how a hypothetical virus could influence behavior, and the audience hung on every word.
+His lecture, “Neuroactive Parasites and Viruses: Common Pathways from Toxoplasma Gondii to Emerging Human Influences,” treated a behavior-changing virus as a possibility. Sonia watched the diagrams advance. He described pathways she and Anna knew LASS-VASH-2024 had already crossed, then moved on without naming it. Across the aisle, men bent over their notes. Sonia glanced at Anna, who held her gaze for a moment before looking back at the stage.
 
-As the lecture ended, the women were automatically released from their fempads, and they filed out in an orderly manner.
-The silence was only broken by the sound of their heels and the soft swish of their skirts.
-The stillness of the event was almost unnerving,
-with only the occasional murmur of male voices breaking through the quiet.
+When the lecture ended, the fempads released the women. Heels clicked as they filed out, skirts brushing the aisle.
 
-In the main hall, the space was divided again.
-The unattended women had their own section, where they could switch from masks to veils modestly for refreshments.
-Or, in Mara’s case, she had the option to be locked into a women’s chair with a feed bag if she wished to take a break.
-The wards accompanied by their guardians mingled in the other half, quietly discussing the topics of the day.
+In the main hall, unattended women could change from masks to veils behind a screen before taking refreshments. Mara could remain masked and use a feed bag in one of the locking chairs. The wards who had come with guardians gathered on the other side of the room.
 
-Sonia and Mara walked over to the refreshment bar, eyeing the options laid out on the table.
-Anna, unimpressed by the usual conference fare, stayed back, making a quiet joke about the poor quality of the coffee.
-Mara picked up a feed bag, reading the label with mild interest.
+Sonia and Mara stopped at the refreshment bar. Anna remained a few steps behind, studying the coffee with visible disapproval. Mara picked up a feed bag and turned it to read the label.
 
-Suddenly, the kitchen door beside them burst open with a loud crash.
-A group of armed intruders, their strange breathing masks identifying them as Freeborn, stormed into the room:
-The door slammed into Mara with brutal force, hitting her body and face.
-The titanium shell of her iGuardian and her fixed mask absorbed most of the blow and protected her from harm,
-but the impact still knocked her off her feet.
-She lost her balance, and fell hard onto her back, her narrow skirt preventing her from getting up.
-She tried to turn her head to find Sonia, but her locked-on mask held her head rigid.
-She lay there, trapped and helpless, like an overturned bug unable to right itself.
+The kitchen door struck her before she heard it open. Its edge hit her mask and shoulder. The titanium shell beneath her clothes took much of the force, but she fell onto her back, the narrow skirt binding her legs. She tried to roll toward Sonia. Her fixed collar would not let her turn her head.
 
-Around her, muffled cries filled the air—panicked sounds from gagged women who couldn't scream.
-The clicking of heels echoed as others tried to flee, their movements frantic and chaotic.
-Then, a gunshot rang out, loud and terrifying, freezing everyone in place.
-Mara felt a rough hand grab her, flipping her onto her stomach.
-She felt the cold edge of a knife scrape against the back of her iGuardian, followed by the harsh buzz of a taser.
+Boots crossed the floor. Mara caught a glimpse of breathing masks above the tables: Freeborn. Someone grabbed a woman by the arm; another ward stumbled in her heels. Their gags turned screams into muffled cries.
 
-A powerful shock jolted through her body, sent from her fried iGuardian through all electrodes at once.
-The pain was overwhelming, blurring her vision as she slipped into unconsciousness.
+Mara began to sign *Sonia?* but a shoe pinned her gloved hand to the floor.
 
-The intruders worked quickly, rounding up several Changed women, including Sonia and Mara.
-Within moments, they retreated, leaving behind a scene of chaos and fear.
-Sonia and Mara, along with the others, were gone, taken by the Freeborn, their fate uncertain.
+A gunshot cracked against the high ceiling. The room went still. Rough hands rolled Mara onto her stomach. Metal scraped the back of her iGuardian. She knew the sound of a blade against its shell and braced for the next touch, but the buzz of a taser came first.
+
+Every electrode fired at once. Her back arched against the floor. The room broke into bright fragments, then vanished.
+
+The Freeborn took Sonia and Mara with the other captive women through the kitchen door.

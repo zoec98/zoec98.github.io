@@ -3,12 +3,11 @@ title: "Chapter 34: Trial Maid"
 weight: 34
 ---
 
-
 # Trial Maid
 
-The week after Sonia's night in the maid dress stretched and tightened around her at once.
+The week after Sonia's night in the maid dress passed slowly.
 
-Work continued. Meetings, data, polite evasions, careful clothes. She functioned. She was even good at functioning. But something in her had turned toward Henry and stayed there. By Wednesday, keeping that turn private had begun to feel less like dignity than delay.
+She kept up with meetings and data, polite evasions and careful clothes. Through it all, she thought of Henry. By Wednesday, keeping that turn private had begun to feel less like dignity than delay.
 
 They met again at Les Petits Chats after work.
 
@@ -32,7 +31,7 @@ He glanced at her hands, then back to her face.
 
 Henry did not answer at once.
 
-That was wise. The proposition deserved the weight of a real pause.
+She waited while he considered the proposition.
 
 "You mean as my maid."
 
@@ -48,11 +47,9 @@ He sat back, considering her with an attention that made the café around them f
 
 "Why now?"
 
-Because I am already half there.
-Because going home to my own apartment feels increasingly like being sent away from the life I want.
-Because I liked sleeping at your feet more than I have liked most conventional attempts at intimacy in my adult life.
+She was already halfway to his house in her mind. Going home to her apartment felt like leaving the life she wanted. She had slept more peacefully at his feet than she had beside anyone else.
 
-She did not say any of those first.
+She kept those answers to herself.
 
 *Because I would rather test this honestly than keep circling from safe distance,* she signed. Then, after a beat, more quietly: *And because I miss it.*
 
@@ -82,7 +79,7 @@ He nodded once.
 
 "All right. A trial."
 
-Relief hit so cleanly she had to hide it by reaching for her coffee.
+She reached for her coffee to hide her relief.
 
 "There is one condition," he said.
 
@@ -100,11 +97,7 @@ He held her gaze while the meaning settled.
 
 "You may still refuse the arrangement."
 
-She could.
-
-That remained important.
-
-It also remained less appealing than the thought of accepting.
+She could refuse. Knowing that made her choice feel sharper.
 
 The belt was not simply denial. She understood that at once. It was structure. It was him taking responsibility for the edges of something she already wanted badly enough to distrust herself with it.
 
@@ -140,15 +133,13 @@ She curtsied.
 
 "Come in."
 
-No flourishes. No joke to soften it.
-
-The directness steadied her.
+His directness steadied her.
 
 He took the suitcase and led her through the house slowly, not as a tour but as orientation. Study. Kitchen. Laundry. The small maid room beside his own room. Storage. Service stair. Bell pull. Rail points at certain thresholds, less common than in London but present where they would matter. He showed her where things belonged and how he expected the house to look at the end of an evening.
 
 "You can change now," he said when they reached the maid room. "When you are ready, come to the study."
 
-The room was narrow and orderly, not cruelly sparse, only specific. Bed, wardrobe, mirror, a chair, drawers for things she would need to keep in place. It should have felt diminishing. Sonia set the suitcase down and felt instead a strange, shameful surge of relief. No ambiguity. No decorative femininity without function. A room for a woman whose role had been decided.
+The room was narrow and orderly. Bed, wardrobe, mirror, a chair, drawers for things she would need to keep in place. Sonia set down her suitcase and felt a shameful surge of relief. The narrow room gave her role a place in the house.
 
 She changed into the maid uniform carefully, taking more time than she needed because the ritual itself mattered. When she stepped into the study afterward, Henry was at his desk with a key ring and a flat white box laid out before him.
 
@@ -174,9 +165,7 @@ Sonia had imagined it already and still felt her stomach turn when she saw it. W
 
 "You may still say no."
 
-There was the exit again.
-
-She hated him a little for leaving it there because refusing remained technically possible and therefore acceptance had to remain hers.
+He offered her the choice again. She hated him a little for making her accept it with full knowledge of what she was doing.
 
 "No," she said. "I want it."
 
@@ -200,8 +189,7 @@ Henry noticed.
 
 "No, Sir."
 
-It was not too much.
-It was almost too right.
+It fit too well for her comfort.
 
 He touched the side of her waist lightly where the corset and belt met.
 
@@ -217,8 +205,7 @@ Sonia stopped before him.
 
 "That is the point."
 
-Yes.
-It was.
+She knew.
 
 He dressed her again afterward, not fully, only enough to settle her back into the uniform. By then her thoughts had become oddly simple, not empty but ordered.
 
@@ -238,9 +225,7 @@ The fear had not vanished. She was afraid of the discipline, of correction, of t
 
 But lying there in the little maid room beside Henry's bedroom, locked and held and no longer required to negotiate with herself about what she wanted, Sonia felt something open instead of close.
 
-She had not become less herself.
-
-She had become easier to inhabit.
+For once, she was at ease with herself.
 
 Sometime after midnight, with one hand resting over the corseted line of her stomach and the other tucked under her cheek, Sonia finally slept with the calm knowledge that the trial had already begun to answer its own question.
 

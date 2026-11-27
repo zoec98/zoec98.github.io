@@ -3,13 +3,11 @@ title: "Chapter 10: Sonia packs and flies to Shanghai"
 weight: 10
 ---
 
-
 # Sonia packs and flies to Shanghai
 
-Arriving at GAIA, Sonia did not go straight upstairs.
-She said goodbye to Anna, who continued up to her office and stopped in the GAIA lobby and decided to do some science: Changed vs. Unchanged numbers.
+At GAIA, Sonia said goodbye to Anna and stayed in the lobby to count the Changed and Unchanged.
 
-Changed women were the easiest to spot: gloves, fitted skirts, high collars, scarves or hats, the same contained economy of movement she had already started to recognize. Changed men took longer. Their clothes varied less, but the posture gave them away sooner or later. A new stillness. More attention to the women with them. An altered kind of ease in taking up space.
+Changed women were the easiest to spot: gloves, fitted skirts, high collars, scarves or hats, the same contained economy of movement she had already started to recognize. Changed men took longer to spot. Their clothes varied less, but their posture gave them away. A new stillness. More attention to the women with them. An altered kind of ease in taking up space.
 
 Fifteen minutes gave her enough for a working sample.
 
@@ -29,7 +27,7 @@ She started with the data she trusted most: spread curves, outbreak timing, inte
 
 Boutiques.
 
-She pinned dates to a wall timeline until the pattern stopped looking like coincidence. Outbreak, then Maylee Shufoo. Another outbreak, another boutique. Not always the same week or the same district, but close enough to stop being funny.
+She pinned dates to the wall until the pattern became clear. Outbreak, then Maylee Shufoo. Another outbreak, another boutique. Not always the same week or the same district, but close enough to stop being funny.
 
 The boutiques were not a side effect.
 
@@ -41,7 +39,7 @@ Viruses did not sign leases or register shell companies. People did.
 
 She went hunting for the people.
 
-Maylee Shufoo in Geneva led to a registration. The registration led to Veridis Quo. Veridis Quo led to Maximilian Grothe, who existed on paper and almost nowhere else. Drexel and Saigne LLC appeared in the margins through consulting records, asset-protection language, restructuring filings, boring corporate language wrapped around something rotten. Sonia could follow enough of it to know she was out of depth and still nowhere near the actual hand on the wheel.
+Maylee Shufoo in Geneva led to a registration. The registration led to Veridis Quo. Veridis Quo led to Maximilian Grothe, who existed on paper and almost nowhere else. Drexel and Saigne LLC appeared in the margins through consulting records, asset-protection language, restructuring filings, boring corporate language wrapped around something rotten. Sonia could follow enough to know she needed help finding whoever controlled it.
 
 She reached for her phone.
 
@@ -151,7 +149,7 @@ By the next morning Mara had sent thirty-seven files and a message with no greet
 
 Sonia read standing up.
 
-Mara had pulled the whole structure into the light. Veridis Quo fed into overseas entities. Drexel and Saigne sat between clusters of holdings like reactor shielding. Maylee Shufoo linked outward to another chain Sonia had never heard of before seeing the documents:
+Mara had mapped the corporate structure. Veridis Quo fed into overseas entities. Drexel and Saigne sat between clusters of holdings like reactor shielding. Maylee Shufoo linked outward to another chain Sonia had never heard of before seeing the documents:
 
 迷人的景象
 
@@ -230,7 +228,7 @@ Clara looked up, and for one strange second she seemed almost warmly pleased.
 
 "Of course. If there is useful data to gather, you should gather it."
 
-The answer was reasonable. That was what made it wrong.
+The answer was reasonable, but Sonia knew Clara's habits too well to trust it.
 
 Sonia had worked under Clara for years. Pre-Change Clara would have asked six harder questions before offering support, then three more while pretending she had already decided. This Clara approved the trip as if helping Sonia do difficult work gave her genuine satisfaction.
 
@@ -292,7 +290,7 @@ It really meant "hold still."
 
 Sonia touched the collar once with two fingertips and imagined it closed around a woman's throat, posture corrected, gaze managed, dependence built directly into dress.
 
-The boutiques were teaching the same lesson as the virus, not through genes, but through ritual, inconvenience, beauty, public expectation, and the slow conversion of care into control.
+The boutiques taught the virus's lesson through beauty, inconvenience, ritual, and public expectation. Care became a form of control.
 
 She bought nothing else.
 

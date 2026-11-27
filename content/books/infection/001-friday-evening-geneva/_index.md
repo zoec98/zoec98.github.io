@@ -3,12 +3,11 @@ title: 'Chapter 1: Friday Evening, Geneva'
 weight: 1
 ---
 
-
 # Friday Evening, Geneva
 
 Sonia flew from Shenzhen back to Geneva with the biohazard container chained to her wrist and plugged in whenever she could get access to power.
 
-There had been no direct flight, so she had changed planes in Frankfurt after a miserable layover spent sitting beside a wall socket, too tired to read and too responsible to wander off for proper food. By the time she stepped out of Geneva airport, her white blouse was crumpled, her charcoal trousers had given up any claim to elegance, and there were dark shadows under her eyes. Only her black blazer had survived the trip with some dignity left.
+With no direct flight, she had changed planes in Frankfurt after a miserable layover beside a wall socket, too tired to read and too responsible to wander off for food. By the time she stepped out of Geneva airport, her white blouse was crumpled, her charcoal trousers had given up any claim to elegance, and there were dark shadows under her eyes. Only her black blazer had survived the trip with some dignity left.
 
 She took a taxi straight from the airport to Campus Biotech.
 
@@ -20,18 +19,13 @@ The driver looked back at her in the mirror. "Lequel?"
 
 Friday traffic by the lake turned ten kilometers into a crawl. Sonia sat in the back with one hand on the sample case and watched Geneva slide past in broken pieces between stopped cars. She kept returning to the same thought: a virus this large should not exist in such a stable form. It should have been unstable, messy, falling apart as it spread. It was not.
 
-Eventually the taxi pulled into a parking bay in front of the GAIA building, all glass, steel, and mirrored surfaces, set down on Campus Biotech between older blocks, the park by the lake, and the tracks near Geneve-Secheron.
+The taxi pulled up outside GAIA's glass-and-steel building on Campus Biotech, between older blocks, the lakeside park, and the tracks near Geneve-Secheron.
 
 Sonia paid, got out, and went straight inside without dropping her luggage at home. More than anything, she wanted the sample container off her wrist.
 
 Inside, she swiped her access card, scanned her retina, and headed for the elevator. The lift dropped her three floors underground into the sequencing lab that Anna ran.
 
-The setup looked like something taken straight out of a sci-fi flick.
-Arrays of PCR machines were paired with AI powered analytics computers for rapid sequencing of unknown viruses.
-Screens, blinkenlights, some replacement computer parts, chemical analytics equipment,
-freezers and chillers, and a lone Bunsen burner with a tripod and an asbestos plate,
-hosting an Erlenmeyer flask.
-The latter part was used mostly to make Anna's specialty coffee.
+The lab was crowded with PCR machines, analysis computers, chemical equipment, freezers, spare parts, and a lone Bunsen burner beneath an Erlenmeyer flask. Anna used the burner mostly for her specialty coffee.
 
 Anna looked up as Sonia stepped out of the lift.
 
@@ -107,9 +101,9 @@ Sonia straightened. "You're sure?"
 
 Sonia stared at the screen.
 
-So it was engineered. Either built from scratch or assembled from existing material and modified well beyond anything that should have been in circulation. The finding did not answer the obvious questions, but it made them impossible to ignore.
+So it was engineered. Either built from scratch or assembled from existing material and modified well beyond anything that should have been in circulation. The finding raised questions they could no longer ignore.
 
-"But who did it?" Sonia asked quietly. 
+"But who did it?" Sonia asked quietly.
 "And why?"
 
 Anna shook her head. "The markers don't tell us that. They only tell us someone made it."
@@ -182,4 +176,4 @@ Back in her own flat, she kicked off her sneakers, checked the sequencers remote
 
 She went to bed with all of it in her head.
 
-Sleep came, but lightly, and the night was full of uneasy fragments she could not remember clearly in the morning.
+She slept lightly and woke with only fragments of uneasy dreams.

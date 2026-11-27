@@ -3,12 +3,11 @@ title: "Chapter 29: Anna and Julien in London"
 weight: 29
 ---
 
-
 # Anna and Julien in London
 
 London began with rain on brick and the feeling that the city had been designed by people who regarded weather as a moral fact.
 
-The B&B on Great Titchfield Street was narrower than Anna had imagined and more ingenious. Brick exterior, polished brass, a small ground-floor boutique, a pair of upper rooms given over to guests, and everywhere little systems of accommodation shaped specifically around the Changed life. Nothing announced itself as spectacular. That was the point. The city did not think restraint was exotic. It thought it was infrastructure.
+The B&B on Great Titchfield Street was narrower than Anna had imagined and more ingenious. Behind its brick and polished brass sat a ground-floor boutique and two guest rooms fitted for Changed life. Restraint appeared everywhere as ordinary infrastructure.
 
 Mike Smith greeted them first, broad-shouldered, dryly cheerful, already reaching for the luggage. His Wendy followed a step later, practical and warm in the distinctly British way that made efficiency sound like kindness. She wore a belted rain cape over a structured dress, gloves, a hat with layered veils, and the visible rail attachment at the back of her corseted waist as casually as a woman elsewhere might wear a handbag strap.
 
@@ -34,11 +33,11 @@ Wendy laughed softly.
 
 "That is usually the correct answer."
 
-Their suite occupied the upper floor and looked out over wet rooftops, chimney pots, and a surprising amount of green. The rooftop garden Wendy had mentioned in her message was real, not decorative, and still visible even in the rain: raised beds, herbs, a small water catchment system, careful use of every piece of space.
+Their suite occupied the upper floor and looked out over wet rooftops, chimney pots, and a surprising amount of green. Wendy's rooftop garden was visible even in the rain: raised beds, herbs, and a small water catchment system fitted into every spare corner.
 
 Inside, the more revealing details emerged.
 
-The rail system ran along the ceiling of the bedroom and sitting room both, with a clean exterior track visible outside the window, linking the domestic interior to the street below. Dock points had been built into furniture, not as curiosities but as expected conveniences. There were hooks placed exactly where hats, veils, muffs, and capes would need to be managed. A standing support near the dressing mirror suggested that no one in the house considered female dressing entirely independent work.
+The rail system ran along the ceiling of the bedroom and sitting room both, with a clean exterior track visible outside the window, linking the domestic interior to the street below. Dock points were built into the furniture where guests would need them. There were hooks placed exactly where hats, veils, muffs, and capes would need to be managed. A standing support near the dressing mirror suggested that no one in the house considered female dressing entirely independent work.
 
 Anna stood in the middle of the room and turned slowly, looking upward.
 
@@ -76,7 +75,7 @@ The tailor downstairs examined Anna's existing corsets and proposed rail adaptat
 
 Anna listened with growing fascination while locked to the small fitting dais with her hands arranged and her veils still in place.
 
-This was what London seemed to do best. It took female dependence and moved it out of the realm of embarrassment. It treated it as a design category.
+London had made female dependence a matter of design, and Anna could find no trace of embarrassment in it.
 
 Wendy joined them midway through the fitting with a tray of tea, as if she had wandered in by chance and not because British hospitality required a competent woman to appear at exactly the useful moment.
 
@@ -102,11 +101,7 @@ Julien fastened her into one of the lighter setups before they went up: catsuit,
 
 When he finished and stepped back, Anna could feel what had changed immediately.
 
-Geneva had arranged her into correctness. London arranged her into managed weatherproof display.
-
-She could walk. She could not hurry.
-She could see. She could not see widely.
-She could travel. She would not travel unassisted.
+Geneva had taught her to look proper. London dressed her for rain and display, narrowing her stride and view until she could travel only with Julien's help.
 
 Julien looked her over once and then asked the only question that mattered.
 
@@ -126,4 +121,4 @@ The connection was light, almost gentle.
 
 The meaning of it was not.
 
-She looked out over wet London and felt, not fear, but excitement sharpen into something calmer and more enduring. This city had not invented what she already was. It had simply externalized it, built it into walls, weather, clothing, and movement until dependence could travel openly as care.
+She looked out over wet London as excitement settled into something calmer. The city had built her dependence into walls, weather gear, and the way people moved, so that Julien's care could accompany her everywhere.

@@ -3,18 +3,16 @@ title: "Chapter 4: Anna is Changed"
 weight: 4
 ---
 
-
 # Anna Is Changed
 
 By Thursday morning the fever had broken enough for hunger to come back.
 
-It hit without dignity.
+Hunger hit hard.
 Anna stood in the kitchen in yesterday's T-shirt, shaking slightly, and ate whatever she could reach first. Bread. Yogurt. Half a banana. Water straight from the bottle. She leaned against the counter while she swallowed, waiting to see whether her stomach would reject all of it.
 
 It held.
 
-She should have felt relief.
-Instead the first thing that really reached her was the mess.
+The mess caught her eye before relief could reach her.
 
 Crumbs on the counter.
 A smear of yogurt near the sink.
@@ -153,7 +151,7 @@ Feminine.
 Soft.
 
 Each word landed with a corresponding pulse somewhere in her body.
-The sensation was not pleasure yet, but a loosening, a reduction in panic, a dangerous easing, a subtle redirection of attention away from violation and toward appearance.
+The sensation eased her panic and drew her attention from the violation to her appearance. Pleasure had not come yet.
 
 Anna dug her fingernails into her palms.
 "This is not better."
@@ -184,8 +182,7 @@ Memory tampering, reward-linked conditioning, a reinforcement schedule attaching
 
 The other part was tired, tired enough that happiness, even counterfeit happiness, had started to look like relief.
 
-That was the progression, she realized with a clarity that made her want to retch.
-Not one single decisive assault, but constant attrition.
+The virus wore her down through constant small demands, she realized, and she wanted to retch.
 You get sick.
 You lose sleep.
 You lose strength.
@@ -221,7 +218,7 @@ She scrubbed harder in answer and paid for that too, because vigorous obedience 
 
 When she stepped out and wiped the mirror clear with the flat of her hand, the confrontation started again.
 
-The woman in the glass was beautiful by standards Anna distrusted on principle, composed to please, a body drawn toward fantasy with enough taste left intact to keep the whole thing from tipping into parody.
+The woman in the glass was beautiful by standards Anna distrusted: composed to please, her body altered toward fantasy without tipping into parody.
 
 That was what made it obscene.
 If it had made her grotesque, resistance would have been simple.

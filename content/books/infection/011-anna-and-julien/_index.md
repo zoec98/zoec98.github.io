@@ -3,12 +3,11 @@ title: "Chapter 11: Anna and Julien"
 weight: 11
 ---
 
-
 # Anna and Julien
 
-While Sonia was in Shanghai, Anna's life narrowed and deepened around Julien.
+While Sonia was in Shanghai, Anna spent more and more of her days with Julien.
 
-It did not happen all at once. That was part of why it felt so natural. One morning became several. Breakfast became a habit. Being expected became a pleasure so steady she started waking a few minutes before the alarm, already warm with it.
+One morning became several, so gradually that the new routine felt natural. Breakfast became a habit. Being expected became a pleasure so steady she started waking a few minutes before the alarm, already warm with it.
 
 One morning, she dressed with more care than usual because Julien had told her to come early.
 
@@ -24,8 +23,7 @@ She went to his bedroom and stopped a respectful step from the bed.
 
 Julien woke without jolting. He had started doing that. The new order sat in him more comfortably now, but not carelessly. He looked at her, took in the outfit, the folded hands, the fact that she had come as asked, and his face changed in that way she had already learned to crave.
 
-Approval first.
-Then warmth.
+Approval warmed his face.
 
 "Good morning, Anna," he said. "Come here."
 
@@ -73,7 +71,7 @@ When Julien came out dressed for work, he stopped and looked at the table, then 
 
 She did.
 
-The first days taught them both that he liked being looked after and that she liked being directed through the small domestic details that had once seemed beneath notice. Coffee poured for him at the right strength. Eggs set down hot. His bag placed by the door before he remembered to ask. Her body answered each successful anticipation with relief and readiness. The work was ordinary. The approval was not.
+In those first days, he grew used to her care, and she learned how much she liked his direction in small domestic tasks. Coffee poured for him at the right strength. Eggs set down hot. His bag placed by the door before he remembered to ask. Her body answered each successful anticipation with relief and readiness. The work was ordinary. The approval was not.
 
 One morning, after tasting the eggs, Julien glanced at the second plate and then at her waiting posture.
 
@@ -111,9 +109,7 @@ He fed her again.
 
 It became their habit after that, not every morning, but often enough that Anna started hoping for it the moment she laid the table. Julien was attentive in a way that made obedience easier to bear and therefore more dangerous. He remembered what she liked. He noticed if the coffee was too bitter for her, if the toast scratched, if she had a faint mark at her waist from yesterday's belt. He would tell her to kneel, then feed her carefully, then praise her for the meal she had made with her own hands.
 
-The contradiction should have felt absurd.
-
-Instead it made sense in the place inside her that had been taught to answer care with surrender.
+Being fed by the man she had cooked for made sense to the part of her that answered care with surrender.
 
 At dinner he was less hurried, more settled. They fell into a second ritual there. Anna cooked. Julien tasted the first bite. If pleased, he said so. Sometimes he told her to sit. Sometimes to kneel. Once, after she served roast chicken with potatoes and thyme, he said "Good Girl" so softly it felt almost private, and the force of it made her grip the edge of the table to stay steady.
 
@@ -133,7 +129,7 @@ She did. It took effort now. The reward had a way of making her want to hide ins
 
 "Good. I say it because you do well, and because I like what it does to you."
 
-There was nothing cruel in it. 
+There was nothing cruel in it.
 Anna breathed in carefully.
 
 "I like what it does to me too, Sir."
@@ -252,7 +248,7 @@ Lily saw the look and gave a small nod.
 
 The second corset was the one that mattered.
 
-Lily laced her in slowly, pausing whenever Anna needed to adjust, then tightened again. The pressure gathered around her waist and ribs with deliberate patience. Her shoulders drew back. Her lower spine curved. Her chest rose. By the time Lily tied the last knot, Anna could feel the whole architecture of the garment dictating how she would stand, turn, sit, bend, and ask for help.
+Lily laced her in slowly, pausing whenever Anna needed to adjust, then tightened again. The pressure gathered around her waist and ribs with deliberate patience. Her shoulders drew back. Her lower spine curved. Her chest rose. By the time Lily tied the last knot, Anna could feel the garment dictating how she would stand, turn, sit, bend, and ask for help.
 
 She opened her eyes to the mirror and almost did not know herself.
 
@@ -293,13 +289,9 @@ The blouse went on over the corset in stages: sleeves guided into place, cuffs c
 
 Her chin lifted slightly under the collar's guidance. Her gaze fell without needing to be told.
 
-The result in the mirror was almost shocking.
+In the mirror she looked elegant and radiant, with her helplessness plain in every line.
 
-Elegant.
-Helpless.
-Radiant.
-
-Anna felt a pulse of shame at how much she liked that third part because of the second.
+Anna felt a pulse of shame at how much she liked looking radiant because her helplessness showed.
 
 "Too much?" Lily asked.
 
@@ -332,7 +324,7 @@ Anna looked at herself for one more long moment.
 
 The woman in the mirror would need help to dress. Help to undress. Help to endure long hours gracefully. She would receive that help from a man whose approval already went through her like heat.
 
-The thought was so intimate it almost counted as a confession.
+She could almost have confessed the thought aloud.
 
 "I will take this one," she said.
 

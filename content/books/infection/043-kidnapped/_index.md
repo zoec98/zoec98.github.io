@@ -3,11 +3,10 @@ title: "Chapter 43: Kidnapped!"
 weight: 43
 ---
 
-
 # Kidnapped!
 
 The Green Gala at the Ecoville Hotel was coming to an end.
-Guests, still excited from the evening, were making their way to their vehicles.
+Guests made their way to their vehicles.
 Zendaya, enclosed in her metallic red fembot suit and covered with flowers and leaves, approached her hexacopter with Tom Holland's help.
 By then the suit was almost completely locked, leaving her unable to move without assistance.
 
@@ -18,7 +17,7 @@ Their riders, four figures in dark clothing wearing advanced breather masks, lea
 "Get away from her!" Tom shouted, stepping forward.
 One of the attackers shoved him to the ground.
 
-"Get back, everybody!" another barked, waving a compact but very dangerous-looking weapon.
+"Get back, everybody!" another barked, waving a compact weapon.
 
 The crowd scattered in panic.
 The hexacopter's engines spun up, blades accelerating.
@@ -37,7 +36,7 @@ Sirens answered almost immediately as the Grenadiers arrived in flashing light.
 
 The chase spilled into Geneva's narrow streets.
 The bikes darted through the web of side roads, cutting hard through corners.
-The Grenadiers followed close behind, using advanced tracking systems to keep pace.
+The Grenadiers followed close behind.
 
 One of the bikers, Eliza, looked back.
 
@@ -58,7 +57,7 @@ He came up with the weapon still in hand as the officers closed around him.
 
 "Drop it! You are surrounded!"
 
-Max hesitated, then saw the truth of the situation and let the weapon fall.
+Max looked at the officers closing in and let the weapon fall.
 He raised his hands in surrender.
 
 Eliza reached a dead end and tried to turn back, only to find the way blocked.
@@ -92,11 +91,9 @@ The female captor dragged Zendaya across the pad and into the hut, then strapped
 "We will be safe here for now," she said, her voice muffled behind the breather.
 
 Outside, the male captor folded the hexacopter and concealed it from view.
-Up there they were alone.
-Only the distant sound of running water broke the silence.
 
-Inside, Zendaya's eyes searched desperately for any way out.
-The gagged fembot hood restricted her vision, and she was bound thoroughly enough that movement was almost impossible.
+Inside, Zendaya searched the small room for a way out. The hood narrowed her view, and the straps held her against the chair.
+She could hear running water beyond the hut.
 Her female captor kept glancing at the door.
 
 "We have to move fast," the man said as he came in and shut it behind him. "The Freeborn Alliance will send someone soon."
@@ -124,7 +121,7 @@ They fumbled with the suit while Zendaya sobbed and twitched from the belt's rep
 
 Then flashbangs detonated.
 
-The hut exploded with white light and concussive sound.
+White light and a sharp blast filled the hut.
 The kidnappers stumbled back, blinded and deafened, hands flying to their faces.
 The door burst inward, and a team from the Commandement des Forces Spéciales stormed the room in goggles and tactical gear, firing stun rounds as they moved.
 
@@ -144,5 +141,4 @@ She was secured onto a rescue stretcher, lifted out of the hut, and winched into
 
 As the aircraft climbed and turned back toward Geneva, Zendaya's eyes fluttered shut.
 Exhaustion and the sedative pulled her under.
-The ordeal was over.
-She was safe.
+The blanket stayed tucked around her as the helicopter carried her toward Geneva.

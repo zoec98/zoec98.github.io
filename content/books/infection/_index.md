@@ -40,16 +40,15 @@ Any remaining errors are mine alone and reflect my own need for further correcti
 they should not be attributed to Shmabahamoha.
 
 # Introduction
-
 ## Sonia: Meet LASS-VASH-2024
 
 Subject: Meet LASS-VASH-2024
 
 Anna,
 
-I am back in Shenzhen airport, half dead, under-caffeinated, and carrying a sample that makes no sense.
+I am back at Shenzhen airport, half dead, short on caffeine, and carrying a sample that makes no sense.
 
-The local reports call it the Large Self-Stabilizing Viral Airborne Shenzhen Strain. I shortened that to `LASS-VASH-2024` because I refuse to type the full thing every time. The symptoms sound almost insulting for something this elaborate: three to five days of fever, vomiting, headaches, and unusually vivid dreams. Nasty, yes. Catastrophic, no.
+The local reports call it the Large Self-Stabilizing Viral Airborne Shenzhen Strain. I shortened that to `LASS-VASH-2024` because I refuse to type the full thing every time. The symptoms sound almost insulting for something this elaborate: three to five days of fever, vomiting, headaches, and vivid dreams. Nasty, but hardly catastrophic.
 
 But the genome is absurd.
 
@@ -89,7 +88,7 @@ There is something else here you’d enjoy hating.
 
 A boutique chain called `Maylee Shufoo` keeps turning up in the shopping districts here. The name is written in Chinese on the windows, and the whole thing looks like a very expensive dare.
 
-The style is impossible to miss. Pencil skirts so tight they change the way women walk. High collars that look half blouse, half restraint. Gloves with too many buttons. Corsets sold as if they were office basics. Some pieces look Victorian, some look like polished corporate wear, some look almost ceremonial. It has that fascinating thing you sometimes get here, where fashion crosses over into discipline and nobody acts as if that is strange.
+The style is impossible to miss. Pencil skirts so tight they change the way women walk. High collars that look half blouse, half restraint. Gloves with too many buttons. Corsets sold as if they were office basics. Some pieces look Victorian, some look like polished corporate wear, some look almost ceremonial. Fashion crosses into discipline here, and nobody seems to find that strange.
 
 The almost open, everyday bondage aspect is wild. Not nightclub fashion, not costume, not even subculture exactly. Just a shop on a normal street selling elegance, restraint, and inconvenience as if every woman obviously wants that.
 
@@ -99,7 +98,7 @@ I took a photo.
 
 ![](maylee-shufoo-2.jpg)
 
-Maybe it means nothing. Maybe it is just Shenzhen being Shenzhen and me being too sleep-deprived to walk past a novelty shop without writing you a field report.
+Maybe it means nothing. Maybe I am too tired to walk past a novelty shop without writing you a field report.
 
 See you tomorrow if I survive customs and jet lag.
 

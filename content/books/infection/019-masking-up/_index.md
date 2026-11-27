@@ -3,7 +3,6 @@ title: "Chapter 19: Masking up"
 weight: 19
 ---
 
-
 # Masking Up
 
 Anna asked Julien for permission in the sitting room after breakfast, when the apartment was still quiet and the light off the lake had not yet turned harsh.
@@ -92,7 +91,7 @@ The fitting itself was intimate enough to make her blush. Lily settled the first
 
 She looked in the mirror.
 
-The transformation was immediate.
+She saw the change at once.
 
 Her blouse and corset already shaped her into the woman she had been becoming for months. The mask finished the thought. It quieted her. Drew the eye upward. Made every small movement of the head feel deliberate and composed. The woman in the glass looked more modest than Anna usually managed to feel and somehow more exposed at the same time, as if the mask had stripped away the last untidy piece of private self she still carried into public.
 
@@ -110,9 +109,7 @@ Praise while masked went through Anna differently. Sharper. More private. As if 
 
 She tried the plainer white one next and felt the difference at once. The painted version was elegance. This one was surrender. It left her less decorated, more abstract, almost severe. The woman in the mirror no longer looked like Anna dressed beautifully. She looked like a ward already halfway absorbed into a role.
 
-That was the one that frightened her.
-
-That was also the one she could not stop looking at.
+The plain white mask frightened her, yet she could not look away.
 
 In the end she bought both.
 
@@ -122,11 +119,11 @@ In the end she bought both.
 
 The painted one for ordinary public use. The white one for days when she wanted the greater discipline of it.
 
-When Lily wrapped one, and Anna kept the other on. She felt light and solemn at once. Not because she believed she had crossed into some entirely new life. She was already living that life. This only made it visible.
+Lily wrapped the white mask while Anna put the painted one back on. She felt light and solemn at once. She was already living this life; the mask made it visible.
 
-Outside, she put the painted mask back on before going home.
+Outside, she walked home in the painted mask.
 
-The city looked different through it. Not literally. Her vision remained clear. But the act of moving through the street unable to speak shifted her attention elsewhere: posture, pace, eye line, hands, the management of space. Men looked at her and saw what she intended them to see. Women looked and understood immediately. A few gave her the smallest nods of recognition.
+Unable to speak as she walked, Anna paid closer attention to posture, pace, eye line, hands, the management of space. Men looked at her and saw what she intended them to see. Women looked and understood immediately. A few gave her the smallest nods of recognition.
 
 By the time she reached Julien's building, the mask no longer felt like an object resting against her face.
 
@@ -194,9 +191,7 @@ Lily signed toward a pale white piece, then a painted floral one, inviting prefe
 
 Sonia picked up a Jurenmuse and looked at herself in the mirror with it held to her face.
 
-The thought came fast and ugly.
-
-Muzzle.
+Muzzle, Sonia thought at once.
 
 Not because the thing looked crude. Because it didn't. It looked refined enough to make refusal seem childish.
 
@@ -218,7 +213,7 @@ Too easily.
 
 She looked in the mirror and lost her face.
 
-That was melodramatic. She knew it even as she thought it. The face was still there under the porcelain. Her eyes were still her own. But the visible self she had used all her life to signal mood, resistance, wit, distaste, intelligence, all of it had been reduced to gaze and posture. The mask did not merely cover her mouth. It rewrote what kind of woman she appeared to be.
+She knew the thought was melodramatic. The face was still there under the porcelain. Her eyes were still her own. But the visible self she had used all her life to signal mood, resistance, wit, distaste, intelligence, all of it had been reduced to gaze and posture. The mask did not merely cover her mouth. It rewrote what kind of woman she appeared to be.
 
 Quiet.
 
@@ -322,7 +317,7 @@ That stung. Anna lowered her gaze for a moment, then lifted it again.
 
 "Maybe in that one narrow respect." She touched the edge of one paper with her fingertip. "The thing is monstrous, Sonia. It is also brilliant. I don't know how to make those truths stop touching."
 
-That was better than blind devotion. Worse, in some ways, because it was intelligent.
+Anna's clear-eyed admiration troubled Sonia more than blind devotion would have.
 
 "Can you find a weakness?"
 

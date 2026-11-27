@@ -3,20 +3,15 @@ title: "Chapter 23: Sonia does not want to be alone"
 weight: 23 
 ---
 
-
 # Sonia Does Not Want To Be Alone
 
 Sonia left the vial in the back of her refrigerator behind a jar of mustard and half a bottle of white wine she had been meaning to throw out for months.
-
-That did not make it less present.
 
 The knowledge of it sat in the apartment like another person. Every time she opened the fridge she saw the little glass promise tucked in the corner and felt the same nauseating pull. Relief. Defeat. Curiosity. She stopped opening the refrigerator unless she absolutely had to.
 
 Three days later she was back in a privacy cabin with Anna.
 
-Not because she had changed her mind about the vial.
-
-Because she had begun to realize that the vial was not the only answer the city was offering her.
+She had begun to see another answer the city was offering, and she wanted to ask Anna about it.
 
 Anna had already removed her mask by the time Sonia entered. She sat with tea and a plate of sliced fruit untouched in front of her, posture still perfect even inside the hidden little room where women were allowed to unfasten themselves enough to eat. Sonia locked the cabin door, set down her bag, and pulled her own mask off with more force than elegance.
 
@@ -30,7 +25,7 @@ Sonia sat.
 
 Anna waited.
 
-That was one of the things Sonia both loved and hated now. Anna had become very good at waiting in a way that made the other person either speak honestly or hear herself refusing to.
+Sonia both loved and hated the way Anna waited until the other person spoke honestly or heard herself refusing to.
 
 "I don't want to be alone," Sonia said.
 
@@ -140,7 +135,7 @@ Anna answered without hesitation.
 
 "How he handles power when he doesn't need to impress you."
 
-That was the first sentence of the conversation that sounded less like theory and more like something earned.
+For the first time, Anna sounded as though she was speaking from experience.
 
 "Meaning."
 
@@ -212,7 +207,7 @@ Anna nodded once, as if ticking something off an invisible list.
 
 "No." Anna's mouth softened. "Not all. How does he make you feel."
 
-That was the question Sonia had been trying to avoid by turning Henry into a case study.
+Sonia had turned Henry into a case study to avoid that question.
 
 "Supported," she said after a moment.
 
@@ -244,7 +239,7 @@ Sonia gave a small, humorless laugh.
 
 "It isn't tidy." Anna's voice dropped. "It only becomes clearer when you stop lying to yourself about what feels good."
 
-That one hurt because it was aimed well.
+Anna knew where to aim.
 
 "And if what feels good is the sort of thing feminist mothers warn their daughters about from birth?"
 
@@ -374,8 +369,4 @@ She stood in front of the mirror for a long moment with the mask in one hand.
 
 Then she set it down gently and thought of Henry.
 
-Not as a theory.
-
-Not as a symbol.
-
-As a man she was going to allow herself to notice on purpose.
+She would let herself notice Henry as a man.

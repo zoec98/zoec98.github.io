@@ -3,12 +3,11 @@ title: "Chapter 14: In Shanghai"
 weight: 14
 ---
 
-
 # In Shanghai
 
 Sonia stepped off the plane into damp Shanghai heat and understood at once that Geneva had only been a beginning.
 
-The airport was bright, crowded, and so disciplined it made her skin tighten. Women moved through it in restrictive elegance so consistent it no longer looked like fashion. Fitted jackets over corseted waists. High collars. Gloves. Narrow skirts or local variants that forced the same short, careful gait. Men beside them varied more in age, build, and dress, but not in bearing. They all carried the same settled authority Sonia had started noticing back home, only here it looked older, deeper, fully at home in itself.
+The bright, crowded airport was disciplined enough to make her skin tighten. Women moved through it in restrictive elegance so consistent it no longer looked like fashion. Fitted jackets over corseted waists. High collars. Gloves. Narrow skirts or local variants that forced the same short, careful gait. Men beside them varied more in age, build, and dress, but not in bearing. They all carried the same settled authority Sonia had started noticing back home, only here it looked older, deeper, fully at home in itself.
 
 More complete, she thought.
 
@@ -18,7 +17,7 @@ By the time she reached the outer concourse, she knew her Geneva wardrobe would 
 
 A Mirende Ginciao storefront solved that problem for her.
 
-The boutique stood just beyond the airport flow, all lacquered wood, quiet light, and polished self-possession. The mannequins in the window were dressed for a world that had stopped pretending functionality was neutral. Severe collars. Controlled waists. Skirts that asked for help without ever admitting the need aloud.
+The boutique stood just beyond the airport crowds, its lacquered wood and quiet light promising composure. The mannequins in the window were dressed for a world that had stopped pretending functionality was neutral. Severe collars. Controlled waists. Skirts that asked for help without ever admitting the need aloud.
 
 Sonia stood outside for one breath too long, then went in.
 
@@ -34,7 +33,7 @@ The woman nodded as if the request contained more than the words.
 
 "Of course."
 
-What she brought was not Geneva's language copied directly, but a local dialect of the same coercion. A deep blue corset. A Gowbao Yoohoo blouse designed to close without assistance but still cut to keep the shoulders back and the head properly placed. A narrow overskirt to hide the Yoyah Sheengzoh beneath it. Gloves. Heels chosen to alter the body all day, practical enough for walking, but only just.
+What she brought was a Shanghai version of the same coercion Sonia had seen in Geneva. A deep blue corset. A Gowbao Yoohoo blouse designed to close without assistance but still cut to keep the shoulders back and the head properly placed. A narrow overskirt to hide the Yoyah Sheengzoh beneath it. Gloves. Heels chosen to alter the body all day, practical enough for walking, but only just.
 
 "This will travel well," the saleswoman said. "Respectable. Restrained. Serious."
 
@@ -54,7 +53,7 @@ She stepped into the overskirt and then the heels.
 
 The gloves came last.
 
-The woman in the mirror had become legible to Shanghai in a way Sonia no longer was.
+The woman in the mirror would pass easily in Shanghai. Sonia no longer recognized herself in her.
 
 It worked.
 
@@ -90,7 +89,7 @@ Underneath the relief sat a faint disappointment.
 
 She swore at herself under her breath, showered, changed into a hotel T-shirt, ordered bad noodles, and spread Mara's files and Jiang Han's material across the desk.
 
-Dr. Mingyu Cheng emerged from the documents piece by piece rather than all at once. American-born Chinese. Family money sharpened by personal brilliance. Neurological biotech. Cheng Biotech Industries. Rich. Respectable. Untouchable in his villa in Xuhui. Sonia read old interviews, board notes, clipped profiles, and the careful little public myths wealthy men accumulated around themselves. Visionary. Modernizer. Philanthropist. The vanished collaborators sat at the edge of all that polished material like missing teeth. Nothing linked cleanly enough to force a door open. Everything suggested a perimeter built to absorb curiosity and redirect it into admiration.
+Dr. Mingyu Cheng emerged from the documents piece by piece rather than all at once. American-born Chinese. Family money sharpened by personal brilliance. Neurological biotech. Cheng Biotech Industries. Rich. Respectable. Untouchable in his villa in Xuhui. Sonia read old interviews, board notes, clipped profiles, and the careful little public myths wealthy men accumulated around themselves. Visionary. Modernizer. Philanthropist. The vanished collaborators barely appeared in that polished material. Nothing linked cleanly enough to force a door open. Every public account seemed designed to turn curiosity into admiration.
 
 She read until the lines blurred.
 
@@ -110,7 +109,7 @@ A maid.
 
 She sat with that for a long time, elbows on knees, one hand against her mouth.
 
-The logic was simple enough. The recoil was not.
+The plan was simple. Sonia still recoiled from it.
 
 Service fit the world Cheng had built. Service fit the boutiques, the subway, the men who guided without asking and the women who made that guidance look natural. Service fit the shape the clothes kept trying to teach her body even when her mind rejected the lesson.
 

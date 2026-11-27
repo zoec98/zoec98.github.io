@@ -3,12 +3,11 @@ title: "Chapter 32: Maid Service"
 weight: 32
 ---
 
-
 # Maid service
 
 By the time they finished unloading the equipment at Henry's villa, Sonia should have gone home.
 
-That was the sensible version of the evening. Thank him, leave, take a shower, sit alone with the afterimage of the hood and the chains and try to decide what any of it meant before seeing him again.
+She could thank him, leave, shower, and try to make sense of the hood and chains alone.
 
 Instead she heard herself say, "If you are not in a hurry, Sir, would you let me cook for you?"
 
@@ -20,9 +19,9 @@ Henry looked at her for one measured second.
 
 "All right."
 
-The drive across Geneva felt stranger than the mountain road had. Less dramatic, more intimate. They were no longer heading toward an agreed experiment. They were carrying its consequences back into ordinary streets.
+The drive across Geneva felt more intimate than the mountain road. Their experiment now followed them through ordinary streets.
 
-Once inside her apartment, Sonia asked him to wait in the sitting room and went to change. She opened the wardrobe, looked at her work clothes, looked at the maid dress folded behind them, and understood before she touched it that this was not costume. It was hunger.
+Once inside her apartment, Sonia asked him to wait in the sitting room and went to change. She opened the wardrobe and found the maid dress behind her work clothes. She wanted to put it on badly enough to embarrass herself.
 
 She put it on anyway.
 
@@ -32,7 +31,7 @@ When she entered the sitting room, Henry was standing near the bookshelf, lookin
 
 He turned.
 
-The silence that followed was not surprise. It was recognition.
+His gaze settled on the dress, then returned to her face.
 
 Sonia lowered her gaze and curtsied.
 
@@ -48,7 +47,7 @@ He set the frame down carefully.
 
 That one word settled her more effectively than any reassurance could have done.
 
-She cooked something simple: pasta, butter, herbs, a little lemon, anchovies worked down into the pan until they became depth rather than fish. Henry sat where he could watch her. Sonia was aware of him every second, not in a nervous way, but in the way a compass is aware of north. She moved more quietly than usual, more efficiently too, because the role simplified the work. Chop, stir, plate, wipe, carry. No spare motion. No spare self.
+She cooked something simple: pasta, butter, herbs, a little lemon, anchovies worked down into the pan until they became depth rather than fish. Henry sat where he could watch her. Sonia knew where he sat even when she faced the stove. She moved more quietly than usual, more efficiently too, because the role simplified the work. She chopped, stirred, plated, wiped, and carried the meal to him with no wasted movement.
 
 When she set the plate before him, she asked, "May this humble maid stand by, Sir?"
 
@@ -90,7 +89,7 @@ He finished the mouthful he was on before answering.
 
 "Fear means you are paying attention."
 
-The line should have irritated her. Instead it relieved her, because it let the fear remain inside the room without forcing it to become a crisis.
+His answer relieved her. He had heard her fear and let it remain part of the evening.
 
 When he finished eating, she cleared the table, washed the dishes, wiped down the counter, and restored the kitchen with the satisfaction of a person allowed to do the work she had been craving all evening. Henry did not praise every motion, he let the role stand. He expected it to continue.
 
@@ -102,9 +101,9 @@ She crossed to him and curtsied again.
 
 "What else does my maid want tonight?"
 
-The question went through her like a key turning.
+His question made her kneel a little straighter.
 
-She could have answered politely. Could have said whatever pleased you, Sir, and left it at that. Instead the truth came out before she could polish it.
+She nearly said whatever pleased you, Sir, but the truth came out before she could polish it.
 
 "To be useful. To be looked after. To stay like this a little longer."
 
@@ -114,7 +113,7 @@ Henry sat back, studying her.
 
 She obeyed.
 
-Once there, close enough to feel the heat of him, Sonia understood that the maid role had carried her much further than an outfit should have been able to. She was not playacting service. She was inside it. Her body had already organized itself around the logic of command, usefulness, attention, approval.
+Once there, close enough to feel the heat of him, Sonia understood that the maid role had carried her much further than an outfit should have been able to. She had settled into service so completely that she waited for his next command before she knew what she wanted.
 
 Henry rested one hand lightly at the side of her neck.
 
@@ -226,7 +225,7 @@ Later, breakfast was on the table, the cushions were stacked away, and Sonia kne
 
 "Talk to me," he said.
 
-The first person came back more slowly than she expected.
+Her own voice sounded strange after so long in the role.
 
 "About what, Sir?"
 
@@ -260,7 +259,7 @@ Henry leaned forward slightly.
 
 "Do you think it is the virus?"
 
-That was the old emergency exit. She heard it and refused it.
+She heard the escape in his question and refused it.
 
 "No." Sonia lifted her eyes to him for the first time in several sentences. "I think the virus made the world easier to read. I think Shanghai showed me something. I think yesterday proved I want it. But wanting it is mine."
 
@@ -282,4 +281,4 @@ She thought of the maid dress on her body, the rug under her knees, the peace sh
 
 "Yes, Sir," she said. "I do."
 
-By the time he left that morning, Sonia was still not ready to name what had changed. She only knew that the maid role no longer felt like cover, or experiment, or even kink in any limited sense. It felt like an access point into a life where belonging to someone in the right way might make her more free, not less.
+By the time he left, Sonia could no longer call the maid role an experiment. She had felt peaceful in it, and she wanted to know whether belonging to Henry could become part of her life.

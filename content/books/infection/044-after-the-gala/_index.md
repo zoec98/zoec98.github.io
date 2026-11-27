@@ -3,64 +3,38 @@ title: "Chapter 44: After the Gala"
 weight: 44
 ---
 
-
 # After the Gala
 
-Mara's day ended in the early morning hours, her body exhausted by the night's events and the restrictive clothing she had worn.
-Every step had been a struggle, every smile something carefully balanced against the demands of the dress.
-The evening had begun with a crisis when Zendaya arrived bare-faced, breaking one of the most visible social rules.
-Mara had helped manage that, only to watch relief vanish when Zendaya was kidnapped by unknown terrorists.
-Now, as she prepared for bed, uncertainty about Zendaya's fate left her deeply unsettled.
+By the time Philippe led Mara to their suite, the ballroom had emptied. Her tree costume weighed on her, and each step in the stiff skirt took care. She leaned on him as the ballet boots carried her through the door. She still did not know where Zendaya had been taken.
 
-Philippe guided her to their suite, steadying her as she took unsteady steps.
-The stiff ballet boots gave her additional support, and she was grateful for it.
-The events of the night still weighed heavily on both of them.
-
-When they entered the suite, they found Liliane asleep in a chair, still in uniform.
-Philippe woke her gently, and together they began removing Mara's outfit.
-The headdress came off first, bringing welcome relief from its weight.
+Liliane had fallen asleep in the chair beside the dressing table, still in uniform. Philippe woke her. Between them they lifted the crown from Mara's head. Air touched the back of her neck, and she had to steady herself against the bed.
 
 Philippe's phone buzzed with a message.
 His face softened as he read it.
 
-"Mara," he said quietly, "Zendaya has been rescued. All four kidnappers have been caught."
+"Mara," he said quietly, "They found Zendaya."
 
-The tension went out of Mara's body.
+Mara held out her hands for the phone, though the branch sleeves kept her from taking it. *Zendaya alive?*
 
-*Thank God,* she signed. *Know who they were, or what they wanted?*
+"Alive. A doctor is with her. All four kidnappers are in custody."
 
-Philippe shook his head.
+Mara gripped Philippe's sleeve. *Does Tom know?*
 
-"Not yet. They were well-equipped but badly trained. It is still unclear who they were or what they wanted."
+"He knows. They have told him she is safe."
 
-Mara hand-danced her disappointment and unease.
+Mara watched him set the phone aside. Beyond the suite door, someone hurried down the corridor. She followed the steps until they faded.
 
-*Unsettling think such well-funded group is out there.*
-
-"I know," Philippe said, squeezing her hand. "But for now Zendaya is safe, and the immediate danger is over. We will learn more in time."
-
-She tried to take comfort from that.
-
-*Hope so. This night much more than expected.*
-
-Philippe gave her a reassuring smile.
-
-"We will handle it, Mara. Together."
-
-They continued the careful business of undressing her, removing the stiff layers that had encased her all evening.
-With each piece that came away, Mara felt both relief and a growing vulnerability.
-Philippe supported her while Liliane worked each part of the dress free.
+Liliane opened the stiff layers while Philippe supported Mara's waist. Mara's shoulders eased with each piece they removed, but she kept looking toward the door.
 
 Once the outer costume was gone, Philippe and Liliane finished undressing her until only the iGuardian remained.
 Then Philippe dismissed Liliane with the dismantled dress and wished her good night.
 
-Without the elaborate outfit, the iGuardian left Mara feeling exposed.
+Without the costume, she felt exposed in the iGuardian. She had watched strangers seize a woman whose suit left her unable to run. The thought stayed with her even here, behind a locked hotel door.
 Philippe slipped a pair of high heels onto her feet. After years in ballet heels, flat shoes were out of the question.
 The height felt almost comfortable by comparison.
 
-He led her into the bathroom for a quick wash.
-The iGuardian handled most of the process, but Philippe washed the exposed skin with his own hands, gentle and careful.
-The warmth of the water and the steadiness of his touch eased some of the tension from her body.
+He led her into the bathroom for a quick wash. The iGuardian handled most of the process, but Philippe washed the exposed skin with his own hands.
+She leaned into his hand when he washed the back of her neck.
 He removed her mask so she could brush her teeth, then guided her to the bed.
 
 As always, he had her kneel beside it so he could do her hair.
@@ -68,35 +42,23 @@ He undid the bun, loosened the braids, and gave it only the care it truly needed
 His fingers moved through it with practiced skill, lulling Mara toward sleep.
 She was almost gone by the time he relaxed the collar, braces, and corset of the iGuardian, lifted her into bed, and cuffed her hands in front of her, making sure she was secure without being uncomfortable.
 
-Mara barely noticed when Philippe settled against her from behind, his warm body a comfort against the hard titanium line of the iGuardian.
-His presence kept the nightmares of the kidnapping at bay.
-Instead she dreamed only of the evening's successes, safe in the knowledge that Philippe would protect her.
+Mara barely noticed when Philippe settled against her from behind. She fell asleep listening to his breathing.
 
-She woke again before dawn, the room still dark.
-The only sound was Philippe's quiet breathing behind her.
-She felt the firm embrace of the iGuardian, the elevation of her feet in heels, and the restriction of the cuffs.
-Even so, she felt vulnerable.
-Her legs were bare, her arms were ungloved, her mouth was empty, and her face was uncovered.
-That exposure unsettled her.
+She woke before dawn and listened to Philippe breathe. The iGuardian held her torso, but her legs were bare, her arms ungloved, her mouth empty, and her face uncovered. The sheets touched too much of her. She could still picture Zendaya's uncovered face in the entrance lights, then the empty drive after the aircraft had gone.
 
-As she stirred, Philippe woke, sensing the discomfort in her body.
-He shifted closer in silent comfort.
-Mara took a breath and spoke softly.
+Philippe stirred when she moved against the cuffs. Mara waited for him to wake fully before she spoke.
 
 "Sir, may I please have my mask?"
 
-Her voice, almost unused over the last three years, came out hoarse.
-She hated speaking, preferring the elegance and precision of hand-dancing, but with her hands cuffed she had no other way to communicate.
+Her voice came out hoarse. With her hands cuffed, she could not give him the more precise answer she wanted to sign.
 
-"I feel insecure without it."
+"Please, Sir. I want it on."
 
-Philippe understood immediately.
-
-"Of course, Mara," he said gently.
+"Of course," he said.
 
 He reached to the nightstand, picked up her Jurenmuse, and turned back to her.
 He placed the gag into her mouth and locked the mask to her collar.
-The snug fit and enclosing pressure around her face made her feel safer at once.
+The familiar pressure settled around her face. She could breathe without listening for every sound in the corridor.
 
 "Thank you, Sir," Mara tried to say, but only a pleased muffled sound escaped.
 
@@ -104,11 +66,7 @@ Philippe smiled and caressed her shoulder.
 
 "You are welcome, Mara. Better now?"
 
-Mara cuddled back against him as much as the stiff iGuardian allowed, deeply relieved.
-The warmth of his body and the security of the mask let her relax again.
-
-She drifted back into sleep, her mind at ease.
-The protective iGuardian and Philippe's presence let her surrender to the darkness feeling safe, loved, and cared for.
+Mara pressed back against him as far as the iGuardian allowed and fell asleep again.
 
 The next morning, Philippe guided her through the usual cleaning and dressing routine with patient care.
 He helped her into stockings and gloves, checking that every seam lay straight.
@@ -127,87 +85,40 @@ She attached a feed bag to the port on Mara's mask and began serving Philippe hi
 Mara felt the feed gag expand in her mouth, the nutrient liquid spurting down her throat in familiar measured pulses.
 Her swallowing was automatic by now, drilled into her by years of repetition.
 
-A few minutes later, Sonia and Henry entered.
-Henry, elegant in a stylish suit, waved to Philippe, who motioned them over.
+Sonia and Henry came in a few minutes later. Henry greeted Philippe and locked Sonia into the chair opposite Mara, where the women could see each other's hands. Sonia wore a niqab for breakfast, its open lower edge allowing her to eat.
 
-"Good morning, Philippe," Henry said. "Good morning, Mara."
+*Zendaya?* Sonia signed before the maid had finished setting her plate down.
 
-"Good morning, Henry. Sonia," Philippe replied.
+*Rescued. Doctor with her. Tom knows.* Mara paused. *I have heard nothing more.*
 
-Henry locked Sonia into the chair opposite Mara so the two women could see each other.
-Sonia's dress was equally elaborate, though closer-fitting: a blouse buttoned in the back and a floor-length mermaid skirt.
-For breakfast she wore a niqab that allowed her to eat rather than a mask.
-As soon as she was secured, her eyes met Mara's, and they began signing at once.
+Henry looked to Philippe. "Four in custody, I hear. Do we know who sent them?"
 
-*Heard about Zendaya?* Sonia signed, concern clear in her face.
+"No. They had equipment and a route, but little training. We should wait for the Grenadiers before we guess."
 
-Mara nodded.
+Mara watched Sonia absorb that answer. The niqab left enough of her face visible to show how tired she was.
 
-*Yes. Philippe told me this morning. She was rescued, and all four kidnappers were caught.*
+*I saw her carried toward aircraft,* Sonia signed. *Henry held me at entrance. I could not get near her.*
 
-Henry leaned toward Philippe.
+*I could not either.* Mara looked at her bound skirt beneath the table. *I thought of it all night.*
 
-"What do we know about them?"
+Sonia rested her fingers against the edge of Mara's chair for a moment. The men went on speaking quietly about the investigation. Mara was glad to let them.
 
-Philippe shook his head.
+After breakfast, Sonia noticed Mara shift her weight in the locked chair.
 
-"Very little so far. They were well-equipped but badly trained. We do not know their motives yet. It is unsettling."
+*You seem sore. Tree dress?*
 
-Sonia signed quickly, concern tightening her eyes.
+*Tree dress, then trying to sleep. I have kept up ballet, but yesterday showed me how little strength I have when someone must move me.* Mara signed the admission carefully. *I want to improve that, if Philippe agrees.*
 
-*Poor Zendaya. Know how she is?*
+Sonia considered her. *Anna trains with Julien. Pony work. She wears a restrictive suit and guide bit while he takes her through an endurance course before a sulky. It began as discipline for difficult women, but she enjoys the distance now. She might show you what helps her.*
 
-"Safe, and apparently unharmed," Philippe assured her. "She is being cared for and should return soon."
+Mara remembered Anna from Sonia's stories: once a runner, now finding a new way to use her endurance. *Would like to see it. May I ask Philippe?*
 
-Relief passed between the two women at once.
+"You may," Philippe said. He had turned toward them when he saw Mara signing his name. "Tell me what you have in mind."
 
-*Thank goodness she is safe. Last night terrifying,* Mara signed.
+Mara showed him Sonia's suggestion. Philippe listened, then looked to Henry.
 
-Henry nodded.
+"Could Julien and Anna receive us one afternoon?"
 
-"We will need to stay vigilant. If one group was willing to go that far, there may be others."
+"I can ask," Henry said. "Let Julien decide what he wants her to demonstrate."
 
-Philippe agreed.
-
-"Absolutely. We must protect everyone and be prepared for future threats."
-
-Sonia, sensing how heavy the mood had become, shifted the conversation with a trace of a smile in her signing.
-
-*See Zendaya's outfit last night? Despite everything, transformation fascinating. From scandalously bare-faced woman to increasingly robot-like figure, all while still incorporating nature. Quite spectacle.*
-
-Mara nodded.
-
-*Yes, intriguing. Outfit became increasingly strict and mechanical. Amazing how fashion can express those contrasts. Also reminded me how important flexibility and muscle strength remain when wearing something as restrictive as robot suit, or my iGuardian.*
-
-Sonia's eyes lit up.
-
-*Exactly. Strictness of our dress demands different fitness. Reminded me of Julien Moreau's Anna. Before Change she ran. Now she stays fit with pony training. Rigorous, but effective.*
-
-Mara's interest sharpened.
-
-*Pony training? Heard of it, but never saw practice. How work for her?*
-
-Sonia signed with real enthusiasm.
-
-*Fascinating. Anna wears special suit that restricts her and has guide bit like pony. She is put before sulky, and Julien guides her through endurance course. Combination of physical training and discipline.*
-
-Mara nodded thoughtfully.
-
-*Sounds challenging and intriguing. Would like learn more. Maybe arrange visit?*
-
-Sonia's hands moved eagerly.
-
-*Sure Anna happy show you. She adapted well and enjoys training now.*
-
-The conversation flowed easily, their hands saying what voices did not.
-Henry and Philippe watched them with quiet approval.
-
-Philippe turned to Henry.
-
-"It is good to see them connecting. They have much to share. Pony training sounds interesting. Mara could use more strength work. She focuses so much on mobility at the moment."
-
-Henry nodded warmly.
-
-"It is demanding. It began as a discipline program for problematic women, meant to build obedience and submission and keep them physically exhausted. But many well-adjusted women do it now for fitness."
-
-Philippe and Henry agreed that they would look into the practice for their wards soon.
+Mara's hands rested in her lap. She wanted the visit, though she was not ready to think of it as a cure for the helplessness she had felt on the drive. Across the table Sonia met her eyes and signed, *I will come too.*

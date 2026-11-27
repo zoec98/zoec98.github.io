@@ -3,76 +3,61 @@ title: "Chapter 37: Planning a charity ball"
 weight: 37
 ---
 
-
 # Planning a charity ball
 
-Back in the present, Mara reached the café where Philippe was waiting.
-It was a modern place with outdoor seating, and the specially shaped women's chairs were clearly visible.
-Her belt's corrections stopped as soon as she came close enough for Philippe's phone to pick up her iGuardian's signature.
-Mara curtsied in greeting, her body trembling slightly from the exertion and the corrections.
-Philippe stood to greet her with a smile.
+At the café, Mara found Philippe at an outdoor table. The correction ceased as she entered range of his phone. Relief weakened her knees; she held the curtsy until he acknowledged her.
 
-He did not mention her lateness.
-The iGuardian had already delivered the necessary correction.
-His phone had notified him when it began, but he had chosen to leave it in discipline mode a while longer.
-It would keep Mara silent and exact, correcting even the smallest deviation from protocol.
-It would do her good to be reminded, from time to time, of the expected behavior.
+He looked at her for a moment. His phone still showed discipline mode active, and she took care to raise her eyes only when he pulled out the women's chair opposite him.
 
-He rose and motioned for her to sit opposite him, making sure she had a clear view of him.
-As Mara sat, the back of her corset locked into the matching braces of the women's chair, securing her in place.
-At Philippe's gesture, a waitress approached and connected a feed bag to the adapter on Mara's mask so she could receive nourishment.
+"You made me wait," he said.
+
+Mara signed, *I lost track of time with Sonia. I am sorry, Sir.*
+
+"I know. Sit now. We have work to do."
+
+The chair caught the back of her corset when she settled into it. Philippe checked the lock with one hand, then signaled the waitress to attach a feed bag to Mara's mask. Mara kept her hands in her lap while the first measured swallow arrived.
 
 Philippe's meal arrived shortly afterward, and he began to eat.
-He glanced at Mara with warm attentive eyes.
+He glanced at Mara.
 
-"We need to discuss the upcoming charity ball," he said, his tone both businesslike and affectionate. "It is the annual Green Gala, raising funds for the Ecological Preservation Fund."
+"Tell me where we stand with the Green Gala," he said.
 
 Mara signed her reply.
 
-*Yes, Sir. I have been coordinating with organizing committee. We secured several important guests, including national and international celebrities.* She added, *Theme this year is Nature's Elegance, pointing to ecological awareness.*
+*Theme is Nature's Elegance. Guest list almost complete.*
 
 Philippe nodded, pleased.
 
 "Good. Who are the key attendees?"
 
-Mara signed, *We have confirmations from Sir William Lemieux's Helena, the well-known environmental scientist, and Lord Hargreaves, the philanthropist, with his ward Caroline. Internationally, we secured Tom Holland and his ward Zendaya. Their presence will draw significant media attention.*
+Mara signed, *Sir William Lemieux and Helena confirmed. Lord Hargreaves and Caroline too. Tom Holland and Zendaya will draw press.*
 
 Philippe smiled.
 
-"Excellent work, Mara. These guests will help ensure the event's success. Is there anyone else we should consider?"
+"Good. Anyone missing?"
 
 Mara hesitated briefly before signing.
 
-*Met old acquaintance today, Henry Serrurier's Sonia from GAIA. She specializes in viral diseases. Given ecological focus, her expertise could be relevant. Might be beneficial include her guardian and her on guest list.*
+*I met Henry Serrurier's Sonia at garden. We knew each other before.* Mara's fingers slowed. *She works at GAIA. May we invite them?*
 
 Philippe considered that.
 
-"Extend an invitation to Henry Serrurier and his ward. Your judgment has proven reliable."
+"You may. I trust your judgment." He waited until she met his eyes. "I am glad you found each other again."
 
-He glanced at her feed bag, noting how low it was getting.
-He knew Mara needed to gain a little weight, but he also knew the constraints of her corset required small, frequent feedings.
-
-As the bag neared empty, he signaled the waitress.
+Her feed bag was nearly empty. She needed to gain weight, though the corset allowed only small feedings. He signaled the waitress.
 
 "Please disconnect the feed bag and clean the adapter."
 
 The waitress complied, detaching the bag and wiping the adapter clean.
 Mara remained motionless, posture perfect, eyes fixed on Philippe.
 
-He resumed the conversation.
+Mara signed, *Thank you, Sir. I will write to Henry this afternoon.*
 
-"I am glad you met Sonia again. Connections like hers are valuable. Make sure she feels welcomed and appreciated. Your network is a great asset, Mara."
+Philippe touched her gloved hand.
 
-Mara's hands moved in fluid hand-dancing.
+"You have done well with the list. I expect the same care at the hotel tomorrow."
 
-*Thank you, Sir. I will make sure Henry Serrurier and his ward receive proper invitation. Grateful for your trust and support.*
-
-Philippe's smile softened, and he touched her gloved hand gently.
-
-"You have earned it, Mara. Continue to do so, and we will achieve great things together."
-
-As always, when Philippe praised her, a wave of arousal moved through her.
-She relaxed into her corset, closed her eyes behind the mask, and let herself enjoy the feeling.
+Praise sent a warm pulse through Mara. Her shoulders settled against the corset, and she closed her eyes behind the mask.
 
 When they were both finished, Philippe asked for the bill, paid it, and rose.
 He took out a ward handle, a small grip he could attach to control Mara more directly.
@@ -88,7 +73,7 @@ He clicked her corset adapter into the fempad's locking arms, which gently drew 
 Once she was secure, Philippe sat down opposite her.
 
 As the cab pulled away, Philippe held Mara's gloved hand, a small gesture of comfort.
-She could not look up or turn her head, her vision too limited, but she felt his presence, steady and reassuring amid all her constraints, a silent promise of care.
+She could not turn her head to see him. His hand stayed around hers until the cab stopped.
 
 The ride was short.
 Soon they arrived at Philippe's villa in Cologny.
@@ -107,14 +92,7 @@ The soft pulses of the guidance system were a constant reminder of how little co
 
 In the bedroom, the system guided her into a corner and then stopped.
 She stood there perfectly still, breathing shallowly through mask and gag.
-The room was quiet except for the faint rustle of her clothes as she shifted, trying to find some comfort within her rigid constraints.
-
-Her mind began to drift, and she found a strange peace in the simplicity of obedience.
-In moments like this she felt relief from the constant demands of her strategic mind.
-Here she did not have to think or plan. She only had to follow.
-Philippe's presence, and his care, gave her a comforting sense of security.
-The pulses guiding her reminded her that she was safe.
-She was secure.
+Her skirt rustled when she shifted. She stopped at once, waiting for another pulse. None came. With nothing to plan or decide, she let her weight settle into the corset and listened for Philippe.
 
 A few minutes later Philippe entered the room, his expression softer.
 
@@ -165,7 +143,7 @@ Mara obeyed.
 He began undoing her hair, which had been tightly braided and rolled into a bun.
 With great care he released the braid, letting her hair fall over her shoulders.
 Then he brushed it in long tender strokes.
-The intimacy of the moment wrapped around them, a sharp contrast to the disciplined exterior he otherwise maintained.
+Mara closed her eyes as the brush passed over her scalp.
 Once her hair was brushed through, he braided it again, this time loosely for sleep, and placed a gentle kiss on her head.
 
 Then he raised her, guided her into the bed, put her legs into the sleep shackles, arranged her braid so she would not lie on it, and attached a tether from the top of the bed to the connector between her shoulder blades, a restraint and charging cable at once.
@@ -265,48 +243,21 @@ Philippe smiled.
 
 "Excellent. Your dedication to the garden is admirable. Now, about the Green Gala. We will visit the newly built Ecoville Hotel in Grand-Saconnex. It is not far from the garden," he assured her.
 
-"The hotel is designed around ecological principles and uses no concrete," he continued. "Instead, it is constructed entirely from wood and other natural materials. The grand ballroom is ideal for our event, which makes it a suitable location. You will review the facilities and give me an assessment of their suitability."
+"I will collect you at two for the hotel visit. What needs your attention before then?"
 
-Mara signed her acknowledgment, since she could not nod.
+Mara waited for the gag to release before she signed. *Native planting near old runway. Volunteer workshop. Rainwater system if parts arrive.*
 
-*I will make sure note any details or adjustments needed.*
+"And the students?"
 
-Philippe took a sip of coffee, watching her intently.
+*Camille will supervise them. I want one girl to help with compost bins. She chose work without being told yesterday.* Mara stopped, aware that she had described a small breach as progress.
 
-"Mara, your presence and your judgment are invaluable. Your ability to see details others miss is one of your greatest strengths."
+Philippe read her hands and looked up. "You can decide whether she is ready. Tell Camille what you expect."
 
-Warm pride moved through her at the words.
+Warmth rose in Mara's chest. He had given her responsibility without asking her to pretend the judgment was his. She lowered her gaze before signing, *Yes, Sir.*
 
-*Thank you, Sir. I will do utmost to ensure everything perfect.*
+He finished his coffee and came around to unlock her chair. At the door he set the garden as her destination, and the guide sent its first pulse beneath her breast covers. Mara curtsied. Philippe checked the clasp of her bonnet and let her go.
 
-When he finished breakfast, Philippe stood and came around the table to where Mara sat.
-He gently detached the feed bag and unlocked her from the chair.
-
-"Let us get you ready for the garden. You have a busy day ahead."
-
-He signaled the maid, who had stood silent and motionless by the entrance the entire time, to clear away the breakfast things.
-
-Then he helped Mara to her feet and set her guidance for the main door.
-There he configured the iGuardian's geofencing to allow her to proceed to the garden and move within it.
-Finally he opened the door for her.
-
-"I will see you at two," he said, his voice carrying that familiar note of affectionate authority. "Make sure everything runs smoothly."
-
-Mara curtsied and signed a quick response.
-
-*Yes, Sir. I will.*
-
-Again she felt guide mode activate.
-A prickling sensation from the electrodes buried beneath the domes that lifted and cradled her breasts told her which way to turn and go.
-The system would also remind her to stay on course with escalating corrections if she strayed or dawdled.
-It led her to the tram that would take her to the garden and instructed her to wait in line with the other unattended women.
-The iGuardian's Bluetooth functions identified her to the tram and logged her in on her transport pass.
-Once she reached the garden, the iGuardian allowed her to move freely inside the geofence Philippe had set around it.
-It would also make sure she went through feed and waste-relief cycles at the booth at the times he had scheduled, while keeping him informed if it detected any resistant behavior that might require correction.
-
-Mara's day in the community garden was mostly routine.
-She oversaw the planting as planned, coordinated the volunteers, and gave her workshop.
-The structure of the day gave her a sense of calm and purpose.
+At the garden, the old runway beds occupied her morning. She showed the volunteers where to set the rainwater tank, then led the students through planting. The soil had once held fuel and metal; now a girl in a gray blazer pressed a seedling into it and looked to Mara for approval. Mara signed it before moving to the next bed.
 
 Shortly before two, Mara felt the subtle signals from the iGuardian reminding her to prepare for Philippe's arrival.
 Determined not to slip into discipline mode again, she made sure her appearance was immaculate, smoothing her skirt and adjusting her bonnet.
@@ -320,134 +271,38 @@ She curtsied and signed.
 
 Philippe led her to the tram stop, and soon they were on their way to the Ecoville Hotel in Grand-Saconnex.
 
-The Ecoville Hotel was an impressive sight, blending naturally into the parkland around it.
-The three-story building, constructed entirely from natural materials, radiated harmony with its surroundings.
-Wooden beams and large varioglass panels, dimmed slightly against the sun, allowed natural light to flood the interior, while green roofs and climbing plants provided both insulation and beauty.
+The three-story Ecoville Hotel stood among trees and planted beds. Wood beams held up the entrance canopy; varioglass dimmed the afternoon sun. Philippe guided Mara through the doors.
 
-At reception they were greeted by a female concierge whose waist was laced into an impressively narrow silhouette.
-She wore the service uniform used throughout the hotel, including the identical full-face mask worn by all the staff.
-It concealed her entire face except for her eyes and enforced both anonymity and silence.
-Her lower body could not be seen at all, as she appeared to be built into the reception desk, her waist locked into place so that she remained fixed there.
+At reception, a woman in the hotel's flower-named uniform was fixed to the desk by a narrow waist lock. Her brass plate read *Marguerite*. She signed a welcome, then released another masked woman from the waiting lockbox. *Fleur will show you the ballroom, Sir.*
 
-*Welcome to Ecoville Hotel,* she signed to Philippe.
+Fleur led them through a hall where vines climbed the walls. The ballroom opened beyond it, all reclaimed wood and high windows facing the park. Philippe stopped near the entrance.
 
-"We are here to review the venue for the upcoming Green Gala," Philippe replied.
+"Take your time," he told Mara. "I want your judgment."
 
-The concierge's hands moved, pointing to the decorative brass name plate fixed at the front of her collar.
+Mara made a slow circuit while Fleur walked beside her. Her boots clicked on the polished floor. She studied the sightlines from the back tables, then the terrace doors. The stage could be seen from most of the room, but a line of chairs beside the far wall would face a pillar.
 
-*Welcome, Sir. My name is Marguerite. We expected you.*
+*Move those chairs,* Mara signed. *Women secured there should see stage too.*
 
-She gave a signal to one side, and another woman appeared, released from a waiting lockbox.
-She was dressed identically and wore exactly the same mask, curtsying to Philippe.
-Marguerite introduced her as Fleur, again by pointing to the name plate that was the only visible difference between them.
+Fleur checked the floor plan. *We can put tether bar along window wall instead.*
 
-*Fleur is event manager for hotel. She will show you around and answer your questions,* Marguerite signed.
+Mara tested the proposed position with her own narrow field of vision. *Yes. Keep room behind it for guardians to reach them.*
 
-Mara found herself thinking, with invisible amusement behind the mask, that perhaps every woman working there had been given a flower name.
+Outside, she tried to follow Fleur onto the terrace. Her heel sank into a seam of soft ground. Philippe caught her arm before she pitched forward.
 
-Fleur took over, curtsying once more before guiding them onward.
+"That answers one question," he said.
 
-*Please follow me.*
+Mara recovered her balance and signed to Fleur. *Paving plates here and beside garden path. Matching wood, if possible. Guests in long skirts will need the full route.*
 
-Philippe nodded, and they followed.
-As they walked, Mara took in the elegance of the building.
-Wood, natural fibers, living plants. The whole hotel seemed to breathe, embodying the ecological principles it advertised.
+*I will ask maintenance,* Fleur signed. She hesitated, then showed Mara the outdoor breakfast area beyond the vines. Several women sat locked into chairs with feed bags attached. *Catering already has supplies for ports like yours. We can set aside a private station for anyone who needs help.*
 
-Fleur led them into the grand ballroom, a vast room with a high ceiling, full of plant life.
-The roof structure of exposed wooden beams gave it real grandeur.
-Large windows opened onto the surrounding park, filling the room with natural light.
-The floor was reclaimed wood polished to a warm glow, and the walls were lined with living plants that deepened the sense of being inside something cultivated rather than merely built.
+Mara signed her approval. She asked about lighting and learned that bioluminescent plants lined the walkways, with LEDs available for the stage. Fleur had considered more than Mara expected. They worked through the remaining placements together until the floor plan bore marks in both their hands.
 
-Philippe turned to Mara.
+Philippe had gone into the garden while they planned. When Mara found him there, he looked at the marked sheet before he looked at her.
 
-"What do you think, Mara?"
+"Well?"
 
-Turning her whole body in mincing en-pointe steps to compensate for her restrictions, Mara surveyed the room.
-Then her hands moved in fluid evaluation.
+*Good venue, Sir. Fleur has route and seating changes. She understood why they matter.*
 
-*Perfect, Sir. Ballroom captures essence of Green Gala. Beautiful and inspiring atmosphere for guests.*
+Philippe gave Fleur a nod. "Thank you. Send me the revised plan tomorrow."
 
-Philippe smiled with clear satisfaction.
-
-"Excellent. Let us discuss the arrangements in detail."
-
-Mara began her inspection of the ballroom with a critical eye, noting every detail.
-She glided across the floor, her hobble skirt and ballet boots hidden beneath the bustle, while the rapid clicking of her heels echoed softly.
-
-The ballroom opened onto a beautiful terrace leading into the surrounding park.
-The view was breathtaking, all greenery and careful landscaping.
-But Mara quickly identified a problem.
-Some stretches of the terrace had soft ground where women in heels and formal dress would struggle.
-She herself could not step into those areas in her present attire.
-
-She signed the point to Fleur.
-
-*Need paving plates or wooden planks in these areas, fitted to style of event. Otherwise guests in heels will struggle.*
-
-Though Fleur's mask revealed nothing, her body language showed attentive understanding.
-She signed agreement and made note of it.
-
-*Will ensure those adjustments made, Madam Mara.*
-
-Back inside the ballroom, Mara identified several places where tether bars or lockable women's chairs should be installed.
-Some guests from more restrictive cultures would need proper means to secure their women while attending to other matters.
-It would be grossly impolite not to provide for that.
-
-She signed the observation to Fleur.
-
-*Must ensure female guests are comfortable and secure while guardians mingle or attend bar.*
-
-Fleur noted that as well, her hands moving efficiently.
-
-*Understood, Madam Mara. We have proper equipment here. Only needs installation according to your specifications.*
-
-Mara then asked about the lighting.
-Fleur explained in fluid hand-dancing that the hotel used British bioengineered bioluminescent plants for its base lighting, creating a soft natural glow.
-An additional LED system was available for events that needed stronger illumination.
-
-*Bioluminescent plants delightful touch,* Mara signed, genuinely intrigued. *Guests will be impressed.*
-
-*Also in garden, along all walkways,* Fleur explained.
-
-Satisfied with the lighting, Mara turned to the question of the stage.
-As she and Fleur discussed placement and design, Philippe drifted out into the park-like garden, leaving Mara to the planning.
-
-Fleur explained that the ballroom had a modular stage system that could be assembled according to the event's needs.
-Mara studied the plans and identified the best position for visibility and access.
-
-*Stage should go here,* she signed, indicating the point that gave a clear view from every part of the room. *Everybody must see speakers and performers clearly. More restrictive restraint stations should also be placed where women can still see stage.*
-
-Fleur nodded.
-
-*Can arrange that, Madam Mara. Will coordinate with staff to match your specifications.*
-
-At last Mara addressed another practical point.
-
-*Some guests will require nourishment through feed ports,* she signed, indicating her own mask. *Guardians prefer more controlled diet. Please ensure catering prepared with feed bags and suitable nutrition.*
-
-Fleur reassured her at once.
-
-*Increasingly popular trend. We are fully equipped. No need worry.*
-
-She pointed toward the outdoor breakfast area, barely visible through the greenery.
-Mara adjusted herself and the poke of her bonnet until she could see what Fleur meant.
-Nearly half the female guests seated there were already locked into women's chairs with feed bags dangling from them.
-
-Once the review was complete, Mara was satisfied.
-The venue was almost perfect, and with a few minor adjustments it would be ideal for the Green Gala.
-She was confident the event would succeed and reflect all the careful planning Philippe had allowed her to invest in it.
-
-With the details noted and Fleur's assurances in place, Mara joined Philippe outside in the garden.
-He was admiring the calm landscape when she approached, the soft rustle of her skirts announcing her.
-
-Philippe turned with a smile.
-
-"How does it look, Mara?"
-
-Her hands moved with practiced grace.
-
-*Beautiful, Sir. Only few minor adjustments needed. It will be perfect for Green Gala.*
-
-Philippe nodded, clearly pleased.
-
-"Excellent. Let us make sure everything is ready. This will be an event to remember."
+Fleur curtsied and went back inside. Mara watched her cross the terrace on the firm path, then let Philippe guide her the same way. The gala would fill this room with women whose clothes and devices shaped where they could go. This time she had made sure they would reach every part of it.

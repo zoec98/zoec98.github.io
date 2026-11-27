@@ -3,12 +3,11 @@ title: "Chapter 22: The Vial"
 weight: 22
 ---
 
-
 # The Vial
 
 They met in a privacy cabin at the Lakeside Café because neither of them felt like performing this conversation in public.
 
-By then the cabins had lost any sense of novelty. Women stepped in and out of them between errands, meetings, lunches, coffees, adjustments. The city had folded female concealment into infrastructure with insulting speed. Sonia still hated that.
+By then the cabins felt ordinary. Women stepped in and out of them between errands, meetings, lunches, coffees, adjustments. The city had folded female concealment into infrastructure with insulting speed. Sonia still hated that.
 
 Inside the cabin she removed her mask and set it on the table between them. Anna did the same, more gracefully, then smoothed her headscarf back into place and reached for her satchel.
 
@@ -30,7 +29,7 @@ Sonia sat back.
 
 Anna arranged the papers in front of her with the focused tidiness Sonia had known since university. Some habits survived anything.
 
-"The virus is bigger in intent than we thought."
+"The virus has a broader purpose than we thought."
 
 "Bigger than engineered patriarchy and memory rewriting."
 
@@ -54,7 +53,7 @@ Anna considered, then shook her head once.
 
 "Not entirely."
 
-For a moment the absurdity of it almost made Sonia laugh. Then it settled back into horror. Cheng had not merely wanted obedient women and supervisory men. He had wanted a whole species reordered around interdependence, managed desire, sustainable limits, collective pressure. The patriarchy was not a side effect. It was one structural choice inside a larger redesign.
+Sonia almost laughed at the absurdity before its horror settled in. Cheng had not merely wanted obedient women and supervisory men. He had wanted a whole species reordered around interdependence, managed desire, sustainable limits, collective pressure. The patriarchy was not a side effect. It was one structural choice inside a larger redesign.
 
 "Jesus."
 
@@ -122,7 +121,7 @@ Sonia gave a short nod.
 
 Anna reached for the sample bag and slid it across the table.
 
-The vial inside was very small. Almost insultingly small for something that could alter a life.
+The vial looked insultingly small for something that could alter a life.
 
 "I can complete the lock."
 
@@ -154,7 +153,7 @@ Sonia laughed once, without humor.
 
 "You are," Anna said. "Painfully."
 
-The cruelty of that was that it came from pity, not contempt.
+Anna sounded pitying, which made the words harder to bear.
 
 Anna went on before Sonia could turn the moment into something theatrical.
 
@@ -182,7 +181,7 @@ Anna did not answer at once.
 
 "Very likely," she said finally.
 
-There was the terror. Not brain death. Not slavery in obvious chains. Relief.
+The promise of relief terrified Sonia.
 
 Sonia looked at the vial again. It was so small. A mouthful of water. Two hours, maybe. Then no more split self. No more putting on the corset each morning and asking whether the comfort meant anything. No more tram rides where approval felt good enough to shame her. No more mask, no more city, no more Henry, no more Anna, all of it pulling at parts of her she had never wanted named.
 
@@ -220,7 +219,7 @@ Anna was not trying to win an argument.
 
 She was trying to help.
 
-That was the unbearable part.
+Her sincerity made the offer harder to bear.
 
 "I don't want to be fixed," Sonia said.
 

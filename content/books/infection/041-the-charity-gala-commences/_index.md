@@ -3,7 +3,6 @@ title: "Chapter 41: The Charity Gala commences"
 weight: 41
 ---
 
-
 # The Charity Gala commences
 
 Philippe carefully supported Mara as she crossed the ballroom, her dress allowing only the smallest possible steps.
@@ -11,154 +10,62 @@ He led her to a tether bar where two other women were already waiting for their 
 Philippe clicked Mara into place, then stepped back to look for staff and for Tom Holland, wanting to follow up on that earlier incident.
 Zendaya's rebellion, brief as it had been, might yet turn into one of the evening's more useful stories.
 
-The two women beside Mara were unmistakably Saudi, their faces hidden behind layers of gauze that left only their eyes visible.
-The inner veils were dark and mysterious, covered by outer veils made of gold coins that chimed softly whenever they moved.
-Their hair was hidden beneath embroidered niqabs, and each abaya was decorated with floral patterns.
-The older woman's abaya was washed in red tones with desert roses and Arabian jasmine, while the younger's was white and yellow with flowers like Arabian primrose and desert marigold.
-Chains clinked beneath the cloth when they shifted.
+The two women beside Mara wore embroidered niqabs over gauze veils. Their mouths were free beneath the cloth, though Mara could see only their eyes. Gold coins chimed along the older woman's veil; chains sounded beneath both abayas when they turned. Red roses covered one gown, yellow marigolds the other.
 
-Mara, acutely aware of the restrictions of her own dress, began the formal introductions.
+Mara gave the formal introduction with hands that moved slowly in their bark sleeves. *Philippe Beaumont's Mara.*
 
-*Philippe Beaumont's Mara.*
+*Abdulaziz Al-Faraj's Layla,* the older woman signed. The younger introduced herself as *Hassan Al-Saud's Amina.*
 
-The older woman answered warmly.
+"Can you breathe in that?" Amina asked through her veil. She sounded concerned enough that Mara laughed behind her own covering.
 
-*Abdulaziz Al-Faraj's Layla.*
+*If I stand still. Philippe chose apt costume for me.*
 
-The younger followed.
+Layla's eyes crinkled. "A tree that can argue with the gardener?"
 
-*Hassan Al-Saud's Amina.*
+Mara signed a cautious *Perhaps* and heard the chains when Layla shifted to look at the stage.
 
-Once the formalities were done, the tone softened.
+*May I ask about chains?* Mara signed.
 
-"Mara, your outfit is breathtaking," Layla said. "It must be difficult to wear."
+"Our guardians had them made for us," Layla said. "They show that we need never work. Mine promised I would never need to hurry anywhere again."
 
-Mara signed with amusement.
+Amina gave a small snort. "He also gave you a maid to carry your purse. Hassan says I must learn to manage mine."
 
-*Thank you, Layla. It is literally breathtaking. Ballet and yoga help me manage.*
+The younger woman lifted the chain beneath her sleeve as far as it would go. Mara saw the polished links and the join that had been welded shut. Amina held it up with pride. The permanent chains displayed her guardian's wealth and made her depend on others for small tasks. She waited for Layla to pull a glass within reach. In her own costume Mara could not lift a glass either.
 
-Amina's eyes sparkled.
+*How do you keep strength?* she asked.
 
-"That is impressive, Mara. I cannot imagine wearing something so restrictive with such grace."
+"Layla makes me exercise," Amina said. "She sits me down with bands and refuses to let me stop at ten."
 
-Mara's bark-covered arms signed thanks for the compliment before she went on.
+"Twelve today," Layla said.
 
-*Your outfits beautiful too. Heard sound of chains. Symbolic?*
+"And we practice Tai Chi with shorter movements," Amina added. "The chains make balance interesting."
 
-Layla nodded, the coins of her veil chiming softly.
+*Ballet keeps me upright,* Mara signed. *Might try your bands if Philippe approves.*
 
-"They are real, and they are symbolic as well. The chains show that our guardians are wealthy enough to afford women who never need to work. Since the Change, it has become a matter of pride and status."
+"Only if you show us how you balance in those boots," Amina said.
 
-Amina added, "They are permanent, welded on as custom requires. We wear them with pride, showing our guardians' care and our commitment to our roles."
+Philippe returned with a feed bag for Mara and drinks for the others. He attached Mara's bag while Layla and Amina looked on.
 
-Mara listened with interest, recognizing the familiar blend of cultural difference and shared female discipline.
+"A little water for our tree," he said. "I have no idea how much sunlight you require."
 
-*Fascinating. Must require great dedication.*
+Their laughter reached Mara as the cool water began to flow. She signed her thanks, and Philippe checked her tether before stepping aside so she could see the stage.
 
-Layla's eyes crinkled with a smile.
+The auctioneer, Charles Dupont, called for the next lot. Onstage Zendaya carried Harry Styles's emerald necklace between hands held stiff by her suit. Its elbow and knee joints had locked since the entrance, just as Philippe had promised the press. She had to turn her whole body to show the stones.
 
-"It does. But we are honored to wear them, and to have help. Being chained means having a maid for many of the practical needs of daily life."
+"Ten thousand euros," Charles called.
 
-The conversation shifted toward physical discipline and fitness.
-Mara, keenly aware of the constraints imposed by her stiff tree-like dress, started it.
+Lord Hargreaves raised a hand. Another man answered from the front table. Mara followed the bids through the crowd, watching wards lean toward their guardians and point to the stage. Caroline could see through the narrow slit in her shell; she touched Hargreaves's arm as the price rose.
 
-*Found long-term chastity belt creates certain challenges, especially for flexibility and strength. I rely on yoga and ballet.*
+"Thirty thousand from Lord Hargreaves. Do I hear thirty-five?"
 
-Layla brightened.
+Mara looked toward the sponsor who had objected to the stage lights that afternoon. He was whispering to his ward. She smiled at him, and his hand went up.
 
-"Yoga and ballet sound wonderful, Mara. I have heard they are excellent for flexibility. How do you manage the exercises with the belt on?"
+"Forty thousand," Charles said.
 
-Mara smiled slightly.
+Philippe came close enough to read Mara's next sign. *He opposed extra stage lighting,* she told him. *Now he wants cameras to see him bid.*
 
-*Adapt many poses around belt. It is matter of finding balance and being gentle with body.*
+"Let him have his moment," Philippe murmured.
 
-Amina nodded.
+At sixty thousand, the necklace went to that man. His ward beamed up at him as applause filled the room. Across the stage, Zendaya waited for an attendant to take the necklace from her restricted hands. Mara watched Tom step forward to help before Charles announced the Maldives holiday donated by Leonardo DiCaprio.
 
-"That is impressive. For us, the chains bring their own challenges. We rely on exercises designed around the areas we can still move freely."
-
-Layla elaborated.
-
-"We do many seated and standing exercises. Resistance bands are excellent for working the arms and legs within our limited range. We also practice a modified form of Tai Chi, which helps with balance and flexibility without wide movements."
-
-Mara's interest sharpened.
-
-*Tai Chi sounds perfect. Might try some of those movements. Difficult stay motivated?*
-
-Amina laughed softly.
-
-"Motivation can be difficult, but our guardians support us and provide the encouragement we need. We also have a maid who assists with the exercises and makes sure the routine remains safe."
-
-Philippe returned carrying a tray of snacks and drinks.
-He offered Mara water in a bag and made a joke light enough to draw soft laughter from both Layla and Amina.
-
-"You probably need plenty of water, Mara. You know, photosynthesis and all."
-
-Mara's eyes crinkled with amusement.
-
-*Thank you, Sir.*
-
-The cool water soothed her throat.
-
-Meanwhile, the charity auction had begun in earnest.
-Zendaya, despite her increasingly restrictive outfit and gag, still moved with practiced elegance.
-Her elbow and knee joints were visibly locked now, adding another layer of restraint.
-
-She presented the items donated by celebrities while the auctioneer, a charismatic man named Charles Dupont, described each one with enthusiasm, his voice carrying through the ballroom.
-
-"Ladies and gentlemen, our next item is a one-of-a-kind necklace donated by Harry Styles," Charles announced. "This stunning piece features rare emeralds set in platinum."
-
-Zendaya lifted the necklace with outstretched arms, the stage lights catching the deep green brilliance of the stones.
-The audience gasped appreciatively, and several wards visibly encouraged their guardians to bid.
-
-"We will start at ten thousand euros. Do I hear ten?"
-
-A hand rose at once.
-
-"Ten thousand!"
-
-"Fifteen!" another man countered almost immediately, his ward clapping excitedly at his side.
-
-The numbers rose quickly.
-
-"Twenty! Twenty-five!"
-
-"Thirty thousand!" came a call from the back.
-
-It was Lord Hargreaves, carrying the quiet authority that made rooms adjust around him.
-Caroline, his ward, stood beside him with her veiled head held high in visible pride.
-
-"Thirty thousand from Lord Hargreaves! Do I hear thirty-five?" Charles pressed.
-
-"Forty thousand!" came another bid from a distinguished man in a razor-cut suit.
-His ward, dressed in an ivy-trimmed gown, beamed up at him in delight.
-
-The room buzzed with excitement.
-Philippe and Mara watched with interest.
-
-"Fifty thousand! Fifty-five!"
-
-"Sixty!" the man in the suit called again.
-
-Charles paused dramatically.
-
-"Going once, going twice... sold! To the gentleman in the sharp suit for sixty thousand euros. Congratulations!"
-
-The room erupted in applause.
-Nearby guests offered congratulatory pats on the back, and the successful bidder's ward looked up at him with obvious admiration.
-
-"Next, we have an exclusive vacation package to a private island in the Maldives, donated by Leonardo DiCaprio," Charles announced, shifting smoothly to the next lot.
-
-Zendaya, moving carefully on rigid knees, presented it with a flourish while images of beaches and luxury villas glowed behind her.
-
-"Bidding starts at twenty thousand euros."
-
-As the bids climbed again, Philippe leaned slightly toward Mara.
-
-"The enthusiasm tonight is extraordinary. The money raised will do a great deal of good."
-
-Mara nodded, her eyes shining.
-
-*Yes, Sir. Wonderful see such generosity. This will make significant impact.*
-
-The auction continued, one item after another fetching impressive sums.
-Mara and Philippe watched with deep satisfaction, both of them knowing how much work had gone into making the evening succeed.
+Philippe checked that Mara could still see over the people standing in front of her. She signed that she could. The first bid for the holiday came from the back of the room, and Philippe met her eyes with a small approving nod. She had worried about the event for weeks; now the crowd was doing the work she had planned for it.

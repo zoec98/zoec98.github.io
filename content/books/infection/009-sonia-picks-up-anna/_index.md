@@ -3,12 +3,11 @@ title: "Chapter 9: Sonia picks up Anna"
 weight: 9
 ---
 
-
 # Sonia picks up Anna
 
 The next day, Sonia did not go back to the lab directly.
 
-She went shopping, and returning home, shut the door, and stood in front of the mirror with a small pile of purchases from Maylee Shufoo spread across her bed like evidence.
+After shopping, she returned home, shut the door, and stood in front of the mirror with a small pile of purchases from Maylee Shufoo spread across her bed like evidence.
 
 The blouse had too much structure in the collar. The skirt was too narrow through the knees. The gloves made her hands look elegant but were entirely impractical. Worst of all was the Yoyah Sheengzoh folded on the blanket beside them, neat and obscene in its restrictiveness. Walking with Grace. The saleswoman had translated the name for her with a warm, approving smile, as if managed movement were an obvious kindness.
 
@@ -20,7 +19,7 @@ Skirt. Heels. Gloves.
 
 She stared at herself.
 
-The woman in the mirror looked plausible, which was the point: not herself, not remotely, but plausible enough to move through the Changed city without drawing every eye.
+The woman in the mirror could pass through the Changed city without drawing every eye. That was the point.
 
 It disgusted her that it worked.
 
@@ -60,9 +59,7 @@ Relief hit first. Then the rest of it.
 
 Anna came out of the neighbor's apartment carrying a folded dish towel she seemed not to realize she still held. She wore a cream blouse closed high at the throat, a sand-colored skirt that held her legs to a disciplined line, satin gloves, and a matching hijab. A wide straw hat hung from one hand. She looked polished, composed, and completely at ease inside a version of femininity that should have read as costume and somehow no longer did.
 
-Sonia saw the problem at once. It was deeper than the clothes.
-
-Anna believed them.
+Sonia saw the problem at once: Anna believed in what the clothes said about her.
 
 "I'm sorry about yesterday," Sonia said before Anna could speak. "I pushed too hard and made it worse. I need your help, and I am trying not to make your life harder while I ask for it."
 
@@ -236,7 +233,7 @@ And the knowledge was doing nothing to loosen it.
 
 If anything, it had been incorporated. Named. Filed. Accepted.
 
-Sonia felt the real shape of the problem then. Anna was not trapped by ignorance. She was stabilized by lucidity.
+Sonia understood the problem then. Anna knew exactly what had happened, and that knowledge helped her live with it.
 
 "That should horrify you."
 
@@ -286,7 +283,7 @@ Anna kept walking, neat and composed beside her.
 
 "I mean the contradictions are stable. I know I was changed. I know parts of my history were rewritten. I also know I prefer what I am now. Those things do not cancel each other out. They support each other."
 
-The plainness of it chilled Sonia more than any fever dream had.
+Sonia shivered at how plainly Anna said it.
 
 "Because once I understand what has happened," Anna said, "I can arrange myself around it properly instead of fighting shadows."
 

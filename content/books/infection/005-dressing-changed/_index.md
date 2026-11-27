@@ -3,14 +3,12 @@ title: "Chapter 5: Dressing Changed"
 weight: 5
 ---
 
-
 # Dressing Changed
 
 By the time Anna got out of the shower, she had already cleaned the bathroom again.
 
 Of course she had.
-There had been droplets on the tiles, a streak on the mirror, damp prints on the floor.
-She had seen them and known at once what would happen if she tried to leave them there. The pressure would start. The wrongness. The soft internal twisting that made disobedience feel filthier than the mess itself.
+Droplets marked the tiles, a streak crossed the mirror, and damp prints covered the floor. She knew what would happen if she left them there. The pressure would start. The wrongness. The soft internal twisting that made disobedience feel filthier than the mess itself.
 
 So she had wiped the mirror.
 Dried the tiles.
@@ -42,8 +40,7 @@ No.
 No, not that.
 Not on you.
 
-She shut her eyes.
-The thought was not fully verbal at first. It came as a refusal in the body and then clothed itself in language she would once have mocked.
+She shut her eyes. The refusal began in her body, then found words she would once have mocked.
 
 Women do not wear pants.
 Nice girls do not wear pants.
@@ -127,7 +124,7 @@ The knowledge arrived immediately, with the same polished certainty as everythin
 Not ruined.
 Unfinished.
 
-The need for makeup passed through her body like another switch being thrown.
+The need for makeup took hold at once.
 Anna actually laughed once under her breath, short and humorless, because of course there was another layer.
 
 Her hands moved before her resistance organized itself.
@@ -179,8 +176,7 @@ She wiped the tears away before they could ruin anything and felt the vicious li
 
 The wardrobe drew her back next.
 
-The old clothes had become unbearable to look at.
-Viscerally, in the body, and not just in theory: The sight of them made nausea turn over in her stomach.
+The sight of her old clothes turned her stomach.
 Too loose, careless, masculine, messy.
 
 She grabbed one of her old sweaters and tried to hold onto the memory attached to it. Winter train platforms. Early mornings. Sonia laughing at something filthy over bad station coffee. Her own shoulders, her own life, her own speed.
@@ -191,13 +187,13 @@ Then the new judgment slid over it.
 Unfeminine, untidy and wrong for you.
 
 Anna made a noise in her throat and threw the sweater onto the bed as if distance alone might break the spell.
-Not enough. 
+Not enough.
 The longer she looked at the old wardrobe, the more the pressure built.
 
 Get rid of it.
 You already know you will never want to wear it again.
 You can feel that.
-It is a certainity.
+It is a certainty.
 You can clean up, remove clutter, and you will feel better once it is out of the room.
 
 She found large bags and started packing with a frantic economy she did not trust.
@@ -283,8 +279,7 @@ Another woman was there in a dress, gloves, hat, and makeup that had the same po
 Same army, different color.
 For a second she thought the sight might comfort her. Proof she was not uniquely trapped. Proof the fever had not singled her out for some private humiliation.
 
-Instead the horror widened when she realized that this was happening at scale.
-It was large scale social change.
+The horror widened when she realized the same change was spreading through the city.
 
 Anna fed the bags into the bin one by one.
 Each release brought a brief wrench of grief and then the now-familiar easing, so that by the time the last bag was gone she could no longer tell where loss ended and relief began.

@@ -3,7 +3,6 @@ title: "Chapter 13: A Giving-Away Ceremony"
 weight: 13
 ---
 
-
 # A Giving-Away Ceremony
 
 Anna did not witness the private conversation between Julien and her father.
@@ -24,7 +23,7 @@ Marc gave a small nod.
 
 "It is agreed."
 
-The words went through her so quickly she had to catch herself on posture alone. Relief came first. Then gratitude. Then the deeper, stranger sensation underneath both: that the shape of her future had just been made formal by two men discussing her over a closed door and that this, rather than humiliating her, had filled her with peace.
+She held herself upright as relief gave way to gratitude and then to the stranger realization that the shape of her future had just been made formal by two men discussing her over a closed door and that this, rather than humiliating her, had filled her with peace.
 
 "Thank you, Sir," she said.
 
@@ -54,9 +53,7 @@ That pleased her absurdly.
 
 They walked the path slowly because Anna's clothes required it and because neither of them seemed in a hurry to leave. Julien asked practical questions. Guest count. Timing. Privacy. The room for tea afterward. Anna answered where she could and deferred where she should. Once or twice he settled a decision with a simple "we will do it that way," and each time she felt the same deep easing she had come to associate with being competently directed.
 
-The guest list remained small.
-
-Marc, of course. A few people from Julien's side. A few from hers. No one noisy. No one careless. The day did not want a crowd.
+They kept the guest list small: Marc, a few people from Julien's side, and a few from hers. Anna wanted a quiet day.
 
 "Sonia," Anna said, before she could overthink it.
 
@@ -76,7 +73,7 @@ Anna lowered her eyes.
 
 That part mattered more than she wanted to admit. Sonia had not approved of any of this. Sonia might never approve of any of it. But Anna wanted her there anyway, wanted her to see that this was not confusion anymore, not fever damage, not a phase that would pass if handled correctly. This was her life now. Chosen, even within the shape of what had been done to her. Especially there.
 
-The dress took longer.
+Choosing the dress took longer.
 
 Lily received the news with exactly the right degree of pleasure, enough to feel warm, not enough to become vulgar.
 
@@ -88,7 +85,7 @@ Anna's face warmed.
 
 "Good."
 
-Lily pulled fabrics, sketched lines, laid options against Anna's skin and stepped back to study the effect. The foundation, they all agreed, would remain strict. Corset. Controlled movement. Proper posture. The visible layers could be made softer, more ceremonial, but what mattered would still be there underneath: the architecture that held her where she belonged.
+Lily pulled fabrics, sketched lines, laid options against Anna's skin and stepped back to study the effect. They agreed on a strict foundation. Corset. Controlled movement. Proper posture. The visible layers could be made softer, more ceremonial, but what mattered would still be there underneath: the architecture that held her where she belonged.
 
 "Nothing too bridal in the old sense," Lily said. "This is not innocence."
 
@@ -102,9 +99,7 @@ Anna could not help smiling.
 
 What they arrived at was more elegant than girlish: a formal silhouette built over restraint, with Chinese details worked into the surface so the whole thing felt less like costume than like an evolved local ritual. Beautiful, but not free. Refined, but unmistakably dependent. Lily spoke of drape, line, and occasion. Anna heard all of that and also the quieter truth beneath it: Julien would be able to look at her and see, before anyone said a word, that she had come ready to be handed into his care.
 
-That thought stayed with her all evening.
-
-So did the language.
+The thought and its language stayed with her all evening.
 
 Giving away.
 Into his care.
@@ -112,7 +107,7 @@ Julien Moreau's Anna.
 
 None of it frightened her anymore, not really. It made her restless, tender, and a little ashamed of how much she liked imagining the formal surrender of it: her father's hand, Julien's acceptance, the visible shift in how others would address her afterward, the tea she would pour, the first quiet private minutes after, when the ritual would be over and the reality would still remain.
 
-That night, back in Julien's apartment, she knelt beside his chair while he reviewed a seating note from the Jade Garden and made one or two final practical corrections. The domesticity of that nearly undid her more than the grander thoughts had.
+That night, back in Julien's apartment, she knelt beside his chair while he reviewed a seating note from the Jade Garden and made one or two final practical corrections. That small domestic scene moved her more than the grander plans had.
 
 "You are distracted again," he said without looking up.
 

@@ -3,12 +3,11 @@ title: "Chapter 26: Fashionista"
 weight: 26
 ---
 
-
 # Fashionista
 
 Anna's giving-away stayed with Sonia longer than she wanted to admit.
 
-It was not the ceremony itself, though that had been hard enough to watch, or even the moment Marc and Julien settled things over Anna as if a woman could be passed from one set of hands to another without the world stopping in protest. What stayed with Sonia was Anna's face: calm, fulfilled, deeply, sincerely pleased by a structure Sonia had been raised to call degrading.
+The ceremony had been hard enough to watch. Marc and Julien had settled things over Anna as if a woman could pass from one man's care to another without protest. But Sonia kept seeing Anna's face: calm, fulfilled, sincerely pleased by a structure Sonia had been raised to call degrading.
 
 It should have made the whole system easier to hate.
 
@@ -18,7 +17,7 @@ She wanted to know why it worked.
 
 Monday morning, she decided to stop pretending that question was theoretical.
 
-She arrived at GAIA in a new lace-covered mask and clothes chosen with more intention than usual: a fitted skirt, a cream blouse, tight gloves, heels just impractical enough to alter the way she moved all day. Nothing outrageous by the standards Geneva had settled into. Enough, however, that a man who cared about such things would notice.
+She arrived at GAIA in a new lace-covered mask, a fitted skirt, a cream blouse, tight gloves, and heels that would alter the way she moved all day. By Geneva's standards, the outfit was unremarkable. A man who cared about such things would still notice.
 
 Henry noticed.
 
@@ -28,7 +27,7 @@ He let her finish her first tasks before crossing the corridor toward her desk. 
 
 *Good morning, Sir.*
 
-The title came easily now. That still irritated some older part of her. It no longer stopped her.
+The title came easily now, though some older part of her still resented it.
 
 Henry tilted his head slightly as he studied the mask.
 
@@ -68,9 +67,9 @@ Henry glanced once at the collar of her blouse, then back to her eyes.
 
 *No, Sir.*
 
-They stood in the corridor while people moved past in the normal Changed choreography of workday Geneva: women with shortened steps and careful posture, men carrying coffee, opening doors, pausing to let a woman settle herself before passing through a narrow space. It would have been easy to turn the conversation theoretical. The building offered endless excuses for theory.
+They stood in the corridor while people passed: women with shortened steps and careful posture, men carrying coffee or opening doors, pausing to let a woman settle herself before they entered a narrow space. Sonia could have turned the conversation into theory. The building offered endless excuses.
 
-Henry did not take them.
+Henry kept his gaze on her.
 
 "You are dressing further in," he said.
 
@@ -94,9 +93,7 @@ The sentence stayed with her all morning.
 
 By lunch she had turned it over enough times to understand what it required. He did not want an essay or another polished conversation about aesthetics and the Changed world and what clothing meant. He wanted a demonstration, or perhaps he wanted to see whether she was serious enough to make one.
 
-The idea should have embarrassed her out of it.
-
-Instead it followed her back to Anna's apartment after work with the clean persistence of hunger.
+The idea followed her back to Anna's apartment after work and stayed with her as she climbed the stairs.
 
 Anna opened the door wearing the settled contentment of a woman who had stopped fighting her own life. Sonia still did not know whether that sight comforted or infuriated her more.
 
@@ -174,9 +171,7 @@ The niqab came last.
 
 Sonia looked at herself in the mirror and knew she had crossed from workwear into statement. She was not dressed to get through the day efficiently. She was dressed to make dependence visible and then ask a particular man to touch it.
 
-That realization should have sent her home.
-
-Instead it steadied her.
+The realization steadied her.
 
 Anna rode up with her to GAIA and left her near Henry's office with a look that contained too much amusement to be charitable.
 
@@ -202,7 +197,7 @@ She curtsied.
 
 "Sir, might I request your assistance with my attire?" she said through the niqab.
 
-That made the moment explicit. No theory left to hide in.
+The request left her no theory to hide in.
 
 Henry set the folder in his hand on the desk without taking his eyes off her.
 
@@ -236,7 +231,7 @@ Something warm and dangerous entered Henry's expression.
 
 Then he went down on one knee in the corridor and buttoned the kick pleat another two increments closed.
 
-The intimacy of that act nearly undid her, not because he touched her legs, but because he did it calmly, as if a woman presenting herself for adjustment in a work corridor were something he was entirely prepared to handle.
+His calm nearly undid her. He adjusted her skirt in a work corridor as if he had expected her to ask.
 
 He rose and moved behind her to release the sleeve fastenings enough that she could work.
 
@@ -268,7 +263,7 @@ Henry stood from his desk immediately.
 
 "Come here."
 
-He re-pinned her upper sleeves, because way home required less gesture and more containment, then adjusted the kick pleat back to a level she could manage safely. The reversal should have felt like rescue. Instead it felt almost disappointingly temporary.
+He re-pinned her upper sleeves because the way home required less gesture and more containment, then opened the kick pleat enough for her to walk safely. She was disappointed by how temporary it all felt.
 
 He noticed that too.
 
@@ -298,11 +293,7 @@ That distinction mattered more than it should have.
 
 She made it home with Anna's help, because the outfit still required another woman's hands to undo completely and because Sonia was too tired by then to be vain about it. Later, alone, with the blouse opened and the corset still marking her ribs, she sat on the edge of the bed and replayed the day in hard bright pieces: Henry kneeling in the corridor, Henry refusing full release, Henry bringing coffee, Henry inviting her to Champel as if he had already seen enough to decide the next move.
 
-She had meant the office stunt as a test.
-
-It had been that.
-
-It had also been an admission.
+She had meant the office stunt as a test. It had also been an admission.
 
 Sonia was no longer merely studying Changed femininity from the outside. She was beginning to use it as a language for desire, and Henry had answered her in the same language at once.
 
@@ -320,7 +311,7 @@ She moved from piece to piece with the pleased fascination of a woman who had al
 
 That opened the conversation Henry had clearly wanted.
 
-"I hear you're going to London with Anna to take posession of her. London will take some adjustment," he said to Julien, lifting a fitted cape from its stand and turning it so the concealed hardware became visible. "The British are less interested in hiding support systems. Geneva still prefers the fiction that a properly guided woman is simply very disciplined. London likes visible solutions."
+"I hear you're going to London with Anna to take possession of her. London will take some adjustment," he said to Julien, lifting a fitted cape from its stand and turning it to show the concealed hardware. "The British are less interested in hiding support systems. Geneva still prefers the fiction that a properly guided woman is simply very disciplined. London likes visible solutions."
 
 Julien examined the cape with real interest.
 
@@ -340,7 +331,7 @@ Anna turned to Sonia then and signed with bright quick hands, *Visible dependenc
 
 Henry watched the exchange, then said, "That is the British specialty."
 
-The talk moved naturally from there into the trip itself. Train compartments designed for guardians and wards. Accomodation with integrated rails and domestic dock points. Outdoor systems built for rain, mud, and long walking distances without forcing women into masculine practicality. Anna listened as if Henry were describing a city made specifically to flatter her new instincts. Julien listened like a man quietly preparing himself to be competent in another country's version of care.
+They turned to the trip itself: train compartments designed for guardians and wards, accommodation with integrated rails and domestic dock points, outdoor systems built for rain and mud without forcing women into masculine practicality. Anna listened as if Henry were describing a city made to flatter her new instincts. Julien quietly prepared to be competent in another country's version of care.
 
 Sonia listened too, but with divided attention. She cared about the London discussion. She also cared, more than she wanted to admit, about the case Henry had not opened yet, the flat white one on the far worktable.
 
@@ -368,9 +359,7 @@ Julien, who had been looking over the hardware with professional interest, asked
 
 His gaze moved to Sonia.
 
-Not a command. Not yet.
-
-An opening.
+He left her an opening.
 
 Sonia could have left it there. Let Anna admire, let Julien ask technical questions, let the evening remain civilized and observational.
 
@@ -380,7 +369,7 @@ Anna's eyes shifted to her at once. Julien looked from Sonia to Henry and unders
 
 "Yes," he said.
 
-There was no audience-performance in the way he said it. Only acceptance of the terms she had just set.
+He accepted the terms she had set without making a performance of it.
 
 Anna helped at first, because some of the underlayers still required another woman's practical touch before a man could make the final decisions. The technicality of that helped Sonia keep her balance. Stockings. Corset. The first skirt. Gloves. Collar. Each step had an order. An objective. A reason.
 
@@ -416,9 +405,9 @@ No one named the atmosphere that formed around the demonstration.
 
 No one needed to.
 
-Henry fitted the attachment with grave concentration and checked it twice before using it. Sonia stood between Anna and Julien in the middle of the room and let him handle her in front of them all. The technicality made it possible. The technicality made it impossible too. His fingers at the side of her face, the brief adjustment at her jaw, the careful angle of the vessel, the pause while he made sure she was ready: every part of it could be defended as proper procedure.
+Henry fitted the attachment with grave concentration and checked it twice before using it. Sonia stood between Anna and Julien and let him handle her in front of them. The practical explanation gave her something to hold on to as his fingers reached her face. His fingers at the side of her face, the brief adjustment at her jaw, the careful angle of the vessel, the pause while he made sure she was ready: every part of it could be defended as proper procedure.
 
-None of it felt procedural from the inside.
+She felt every touch.
 
 The first cool mouthful was so controlled, so cleanly measured, that Sonia had time to register each part separately: the pressure, the swallow, the awareness of being watched, the helplessness of needing it given. Nothing overt happened. No one said anything indecent. Julien only observed. Anna only watched. Henry only repeated the process with the same exact, unhurried attention he had given the closures.
 
@@ -440,9 +429,7 @@ The demonstration ended there. Henry and Anna helped Sonia out of the more final
 
 But for Sonia the evening had already divided itself into before and after.
 
-Before, restrictive fashion had been a language she was learning to speak for Henry.
-
-After, it had become something else: a way to stand inside managed helplessness under his hands and discover that even public technicality could carry a private charge strong enough to alter the whole shape of a room.
+Restrictive fashion had been a language Sonia was learning to speak for Henry. Now she knew how it felt to stand helpless under his hands while the others watched, their practical discussion unable to quiet the private charge between them.
 
 At the door, while Anna and Julien made their slower, more encumbered way down the front steps, Henry kept Sonia back for one last second under the excuse of seeing them out properly.
 

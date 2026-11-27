@@ -3,12 +3,11 @@ title: "Chapter 24: Anna's Giving-Away"
 weight: 24
 ---
 
-
 # Anna's Giving-Away
 
 Anna's bridal suite overlooked the inner garden at Jade Garden, though little of the view was visible once Claudette began dressing her properly.
 
-The morning had the hushed seriousness of a ritual everyone in the room already understood. Nothing felt hurried. That made it more intense. Each piece arrived in order, each fastening narrowing the day toward its true purpose.
+The morning had the hushed seriousness of a ritual everyone in the room already understood. The unhurried pace made each step more intense. Each piece arrived in order, each fastening narrowing the day toward its true purpose.
 
 Claudette started with Anna's underlayers, then the corset.
 
@@ -16,11 +15,9 @@ The first tightening only gathered the garment around her. The second brought po
 
 Anna held the dressing screen and breathed through it.
 
-The pressure did not feel punitive this morning.
+This morning the pressure felt ceremonial.
 
-It felt ceremonial.
-
-The Yoyah Sheengzoh came next under the dress, forcing the day into the body before the outer beauty had even appeared. Claudette lifted the heavy red fabric after that, settling the modernized hanfu over Anna with the kind of care that made dressing feel like consecration. Red with gold. Structured through the waist and shoulders, then falling in rich controlled lines that still allowed almost no heedless movement. The headscarf was pinned last, smooth over the hair Claudette had already braided and rolled away into disciplined neatness.
+The Yoyah Sheengzoh came next, making its demands on her stride before the dress concealed it. Claudette lifted the heavy red fabric after that, settling the modernized hanfu over Anna with the kind of care that made dressing feel like consecration. Red with gold. Structured through the waist and shoulders, then falling in rich controlled lines that still allowed almost no heedless movement. The headscarf was pinned last, smooth over the hair Claudette had already braided and rolled away into disciplined neatness.
 
 The white Jurenmuse waited on the vanity.
 
@@ -28,7 +25,7 @@ Anna looked at it while Claudette arranged the final folds of fabric at her wris
 
 Today she would wear the severe one.
 
-Not the painted face. Not the softer public prettiness of ordinary afternoons. This was the day she ceased to be her father's Anna and offered herself formally into Julien's care. The white porcelain felt right for that. Less decorative. More absolute.
+She left aside the painted face she wore on ordinary afternoons. This was the day she ceased to be her father's Anna and offered herself formally into Julien's care. The white porcelain felt right for that. Less decorative. More absolute.
 
 Claudette brought the mouthpiece to her with the same calm professionalism she had brought to the corset laces.
 
@@ -64,7 +61,7 @@ Then she began the private ritual she had taken up in recent weeks, the one she 
 
 *Silence, I will honor.*
 
-The mask on her face turned the promise from abstraction into practice. Silence no longer meant merely speaking less. It meant accepting that composure, restraint, and visible modesty could be more beautiful than expression left loose.
+The mask made her promise tangible. Silence no longer meant merely speaking less. It meant accepting that composure, restraint, and visible modesty could be more beautiful than expression left loose.
 
 *In obedience, I will be graceful.*
 
@@ -129,8 +126,6 @@ Then the second sequence, the one for Julien:
 *To you, I offer loyalty, obedience, and faithful conduct.*
 
 *Your guidance, I will honor, and your house, I will uphold with diligence and grace.*
-
-The room felt smaller by the time she finished.
 
 Sonia had gone very still.
 

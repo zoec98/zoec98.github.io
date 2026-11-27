@@ -3,14 +3,13 @@ title: "Chapter 18: Immune to the Virus, but not to Social Pressure"
 weight: 18
 ---
 
-
 # Immune To The Virus, But Not To Social Pressure
 
 The virus had not rewritten Sonia's mind the way it had rewritten Anna's.
 
 That did not mean she was untouched.
 
-Geneva kept pressing on her from the outside.
+Geneva pressed on her from every side.
 
 Two days after her return, she stepped onto a tram in a soft blouse and an ordinary skirt and knew almost immediately she had made a mistake. Not a moral mistake. A practical one. The carriage was full enough that everyone had time to look and not so crowded that anyone had to pretend not to.
 
@@ -34,7 +33,7 @@ The one in green glanced down at Sonia's ungloved hands.
 
 "Poor thing."
 
-That was worse than open contempt would have been. Sonia kept her eyes on the page in front of her and felt heat rise into her face anyway.
+The pity stung more than contempt would have. Sonia kept her eyes on the page in front of her and felt heat rise into her face anyway.
 
 At the next stop a man got on, broad-shouldered, middle-aged, carrying a leather briefcase. He paused beside the women, took in the row, and then looked at Sonia. Not with desire. Not even with much curiosity. Assessment, then polite disappointment, as if she had arrived underdressed to a formal lunch and made the whole carriage fractionally less orderly to look at.
 
@@ -92,7 +91,7 @@ Anna looked up.
 
 "I think they believed they were."
 
-The distinction irritated Sonia because it was fair.
+Sonia hated how fair that distinction was.
 
 She blew on her coffee and watched a woman near the window settle into her chair while the man beside her adjusted the fall of her scarf without being asked. The woman thanked him under her breath and leaned into the correction as if it had relieved a small strain she had not wanted to manage alone.
 
@@ -164,11 +163,9 @@ She sat with her knees pressed neatly together because the underskirt required i
 
 Sonia stared out the window.
 
-The exchange had taken seconds. It should have meant nothing. Instead it sat warm and ugly under her ribs. Not the seat itself. The little current of recognition that ran through the moment. You are dressed properly. You are behaving properly. You may belong here.
+The brief exchange left warmth under Sonia's ribs, and she resented it. Not the seat itself. The little current of recognition that ran through the moment. You are dressed properly. You are behaving properly. You may belong here.
 
-That calm did not look fake on other women.
-
-That was the problem.
+That calm did not look fake on other women, and Sonia could not dismiss it.
 
 By the time she stepped off near the lakeside, the movements had come back fully. The smaller stride. The hand checking the skirt before sitting. The slight turn of the shoulders when making room for someone to pass. Nothing dramatic. Nothing she had to think through. Shanghai had settled into her body deeper than she wanted to admit.
 
@@ -184,7 +181,7 @@ The other stirred her drink.
 
 "Then she should stop insisting on looking unfinished."
 
-Neither woman sounded cruel. That was what made the line stay with Sonia.
+Their matter-of-fact tone made the line stay with Sonia.
 
 Unfinished.
 
@@ -224,6 +221,4 @@ She thought of the tram seat offered with that little nod. Of the approving glan
 
 Then she thought of taking the corset back out tomorrow morning instead of shoving it away again.
 
-That thought did not feel like defeat.
-
-It felt dangerous for subtler reasons.
+The thought felt less like defeat than a desire she did not yet trust.

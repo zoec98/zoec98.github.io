@@ -3,12 +3,11 @@ title: "Chapter 17: Return from Shanghai"
 weight: 17
 ---
 
-
 # Return from Shanghai
 
 Sonia came back to Geneva at sunset and knew before she reached passport control that the city had moved on without her.
 
-It was there in the posture of the women ahead of her in line, in the practiced way they managed luggage with gloved hands and short, contained movements, in the men beside them who stepped in without discussion to lift, carry, direct, decide. Two months were not long enough to rebuild a city from the ground up. Long enough, apparently, to make what would once have looked theatrical start passing for ordinary.
+It was there in the posture of the women ahead of her in line, in the practiced way they managed luggage with gloved hands and short, contained movements, in the men beside them who stepped in without discussion to lift, carry, direct, decide. In two months, what had once looked theatrical had become ordinary.
 
 By the time she reached her apartment she was too tired to do anything useful with the data from Cheng's household. She showered, stood too long under hot water, then lay awake in her own bed with Shanghai still pressed into her body. Her shoulders kept trying to settle into the set the corset had taught them. When she turned on her side, she missed the rigid certainty of being laced.
 
@@ -42,7 +41,7 @@ The Lakeside Café had kept its awning, its polished windows, its view of the wa
 
 She saw Anna at once and still had to stop for half a second before walking over.
 
-Anna was dressed for afternoon rather than display, but that only made the change harder to dismiss. Dark fitted jacket. Pale high-collared blouse. Gloves laid neatly beside her cup. A hat pinned with understated care. Her corset set her upright in a way that no longer looked imposed from the outside. It looked inhabited. She sat with a composure Sonia had once associated with very old paintings of very expensive women who had never been allowed to slump in their lives.
+Anna was dressed for afternoon rather than display, but that only made the change harder to dismiss. Dark fitted jacket. Pale high-collared blouse. Gloves laid neatly beside her cup. A hat pinned with understated care. Her corset set her upright in a way that no longer looked imposed from the outside. It looked inhabited. She sat as straight as the women in old portraits, her posture now a habit.
 
 Then Anna looked up and smiled, and for a moment the years before the virus came flooding back so hard Sonia almost hated her for it.
 
@@ -134,7 +133,7 @@ No embarrassment. No defensive edge. No sense that she had to justify herself to
 
 "I know how it sounds to you," Anna said. "Or I think I do. But it isn't degradation, Sonia. It feels like being settled. Properly. I don't know how else to explain it without making you angry."
 
-That landed more cleanly than any speech could have. Anna still knew her well enough to predict the shape of the argument and gentle it in advance.
+Anna knew her well enough to anticipate the argument and soften it before it began.
 
 Sonia wrapped both hands around her cup, though the coffee had already started cooling.
 
@@ -156,7 +155,7 @@ Anna blinked, as if that should not have been in question.
 
 "Yes."
 
-The grief of it came strangely. Not as shock. The shock was long gone. This was smaller and meaner. The grief of realizing your friend had crossed somewhere you could still reach her physically but not morally, not without tearing something open in her that she would call healing.
+Sonia grieved for a friend she could still touch but no longer reach in the way that mattered. Pulling Anna back would mean tearing open something Anna now called healing.
 
 "Sonia?"
 
@@ -306,7 +305,7 @@ The faintest smile touched Sonia's mouth.
 
 That won her a small laugh, real and surprised and achingly familiar.
 
-For a few seconds they were only themselves again, or near enough to make the loss hurt.
+For a few seconds Sonia recognized their old friendship clearly enough to feel its loss.
 
 Then the moment passed. The café remained what it had become. The lake shone beyond the windows. Around them women sat in fitted jackets and corsets, rising carefully when men approached the table, lowering their eyes when spoken to, smiling as if this had always been how peace was meant to look.
 

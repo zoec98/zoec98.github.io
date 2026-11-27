@@ -3,18 +3,17 @@ title: "Chapter 8: Good Girl"
 weight: 8
 ---
 
-
 # Good Girl
 
 Anna walked home carefully in her Yoyah Sheengzoh, one gloved hand on the rail, the other gathering her skirt.
-The underlayer kept her steps short and neat. It asked for balance, patience, grace. Her body had already learned how to give all three.
+The underlayer kept her steps short and neat. Her body had learned its demands for balance and patience.
 
 Sonia's anger still clung to her a little, less as doubt than as a faint, unpleasant aftertaste.
 Anna could see the old roughness in it now: the blunt voice, the careless posture, the assumption that wanting freedom from everyone was the same thing as strength. She had once spoken that way herself. The memory of it felt coarse.
 
 She reached her floor and found her neighbor on the landing, bent over two shopping bags and a carton of bottled water. He looked pale and annoyed with his own weakness. When he straightened, he swayed a little and caught the wall.
 
-Julien Moreau. She knew the name from the postboxes. They had lived across from each other for months and never done more than exchange hallway pleasantries. The omission struck her now as shabby. A proper introduction ought to have happened long ago.
+Julien Moreau. She knew the name from the postboxes. They had lived across from each other for months and never done more than exchange hallway pleasantries. She felt shabby for never having introduced herself properly.
 
 Anna set her own parcel down, smoothed her skirt, and curtsied.
 
@@ -36,7 +35,7 @@ He gave a short, embarrassed laugh.
 
 She bent for one of the bags before he could reach for it again. The simple usefulness of the motion soothed her. Lift. Carry. Assist. Good steps, right steps.
 
-His apartment was the mirror of hers, but less carefully kept. He had probably been orderly before the illness. The shape of it suggested that. Desk cables were tied. Books stood in straight rows. A jacket had been hung rather than dropped. But sickness had broken the surface order. Used glasses stood on the coffee table. A blanket was twisted on the sofa. Medicine packets and tissues crowded the kitchen counter. One shirt had been left over the back of a chair as if he had been too tired to finish taking care of himself.
+His apartment was the mirror of hers, but less carefully kept. He had probably been orderly before the illness. Tied desk cables, straight rows of books, and a jacket hung in its place suggested his usual habits. But sickness had broken the surface order. Used glasses stood on the coffee table. A blanket was twisted on the sofa. Medicine packets and tissues crowded the kitchen counter. One shirt had been left over the back of a chair as if he had been too tired to finish taking care of himself.
 
 The sight tugged at her instantly, not just because it was untidy, but because her body knew what order would feel like.
 
@@ -76,7 +75,7 @@ He stopped.
 
 The reward came back stronger. It ran through her in a small bright pulse that made her thighs tighten. She turned back to the counter before he could see too much in her face.
 
-He watched her after that. She felt it even when she did not look at him. The attention settled over the room almost like another garment, something invisible but close-fitting. Being watched made every movement sharper. Her posture improved. Her hands became more precise. When she carried his folded blanket to the bedroom and returned with the empty medicine cups, she felt his eyes follow the line of her waist and the restrained swing of her skirt.
+He watched her after that. She felt it even when she did not look at him. Her posture improved under his attention. When she carried his folded blanket to the bedroom and returned with the empty medicine cups, she felt his eyes follow the line of her waist and the restrained swing of her skirt.
 
 It should have embarrassed her.
 
@@ -98,7 +97,7 @@ He was quiet for a few seconds.
 
 "Everything since the fever feels..." He shook his head and tried again. "Too fast. Like my mind has already made room for things I didn't agree to."
 
-Anna turned toward him fully. He looked tired, serious, and unsettled, newly built and still learning the shape of the frame rather than comfortably occupying it.
+Anna turned toward him fully. He looked tired and unsettled, still learning what the Change expected of him.
 
 "Yes, Sir," she said softly. "It can feel very fast."
 

@@ -3,16 +3,15 @@ title: "Chapter 2: A Run by the Lake and Breakfast"
 weight: 2
 ---
 
-
 # A Run by the Lake and Breakfast
 
 Anna woke early and went out before she had time to think herself into staying home.
 
 The lake air still carried the night's cold. It bit pleasantly at the back of her throat as she ran north along the shore, past wet grass and dark tree trunks, with the city only half awake behind her. The first stretch felt easy. The second did what she had gone out there for and burned through the restless energy she had brought back from the lab.
 
-She pushed the pace in short bursts, then eased off, then pushed again. By the time she turned for home, her legs were warm and heavy and her mind had settled into the blunt, useful rhythm of breath and footfall.
+She alternated short bursts of speed with an easier pace. By the time she turned for home, her legs were warm and heavy and her mind had settled into the blunt, useful rhythm of breath and footfall.
 
-It did not last.
+The calm faded at home.
 
 Back in her apartment, she left a trail of damp clothes on the way to the shower and stood under hot water until the chill went out of her skin. Then, still barefoot, she sat at her desk and checked the sequencers through the GAIA VPN.
 
@@ -21,8 +20,7 @@ No errors.
 No dramatic new result waiting for her overnight.
 The data would come when it came.
 
-She should have been relieved.
-Instead the familiar unease tightened again.
+The familiar unease returned.
 
 CRISPR-fold markers.
 Blood-brain-barrier access.
@@ -50,8 +48,7 @@ Anna reached for her coffee and stopped mid-motion when she heard the sentence f
 
 "It's just not practical."
 
-There it was.
-Delivered in a patient male voice, smooth with the confidence that the discussion had already been won.
+The man's patient voice carried the confidence of someone who thought the discussion was over.
 
 Anna turned her head.
 
@@ -243,8 +240,7 @@ The people around them laughed. Keller flushed dark red. Then, because he was no
 Anna had remembered the line for years because it was funny, but also because it showed her the way the world worked for women.
 Her mother had not smiled to soften it. She had not apologized for embarrassing him. She had corrected him cleanly and gone on speaking as if that were the most natural thing in the world.
 
-That was the part that stayed:
-The expectation that her work should be met at full height.
+What stayed with Anna was her mother's expectation that people would meet her work on its merits.
 
 Anna looked out over the lake with her coffee cooling in her hand.
 She wished, sharply and unexpectedly, that she could call Elena right then and tell her about the table next to hers, about Sienna, about the virus, about Sonia at home in isolation and a genome she could not stop worrying at.

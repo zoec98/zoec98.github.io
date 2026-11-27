@@ -3,14 +3,11 @@ title: "Chapter 28: A Photography Project"
 weight: 28
 ---
 
-
 # A Photography Project
 
-The day after Henry invited her to lunch, and while Anna and Julien traveled north, Sonia met him at Les Petits Chats and tried to treat it like an ordinary invitation.
+While Anna and Julien traveled north, Sonia met Henry at Les Petits Chats. She knew before she sat down that his invitation meant more than lunch.
 
-It was not ordinary. She knew that before she sat down.
-
-The café had small iron tables under plane trees, striped awnings, and the kind of polished quiet that made every gesture visible. Sonia had chosen one of the outside tables because she needed air and because being seen with Henry in public no longer felt like a risk she should avoid. It felt like a line she was walking toward on purpose.
+Small iron tables stood under plane trees and striped awnings. In the quiet café, every gesture seemed visible. Sonia had chosen one of the outside tables because she needed air and because being seen with Henry in public no longer felt like a risk she should avoid. It felt like a line she was walking toward on purpose.
 
 ![](sonia-at-the-cafe.jpg)
 
@@ -18,9 +15,9 @@ The café had small iron tables under plane trees, striped awnings, and the kind
 
 She wore a teal pencil skirt, a cream blouse, and long leather gloves. The lace-covered mask she had ordered recently sat beautifully on her face, less blank than the smooth porcelain styles that had become popular and somehow more intimate for that. By the time Henry arrived she had already eaten. She preferred not to perform the gag and veil ritual in front of him until she knew exactly why he had asked to see her.
 
-Then he appeared at the corner of the terrace and all that caution felt a little thin.
+When he appeared at the corner of the terrace, her caution faltered.
 
-He came toward her in a dark suit, not overdressed, just exact. Sonia rose. He took in the mask, the gloves, the line of her waist, and the fact that she had stood for him before he said a word. The look lasted only a second. It still altered something in her.
+He came toward her in a dark suit, not overdressed, just exact. Sonia rose. He took in the mask, the gloves, the line of her waist, and the fact that she had stood for him before he said a word. His look lasted a second and stayed with her.
 
 "Sonia."
 
@@ -38,13 +35,11 @@ Sonia set down her cup and signed.
 
 "As a collaboration." He stirred his coffee once, then set the spoon down. "And not the polite kind where nothing is risked. I have pieces that need a body, a temperament, and someone who understands what restrictive dress does when it is doing its work properly."
 
-She should have laughed at the seriousness of that.
-
-Instead she signed, *Why me, Sir?*
+*Why me, Sir?* she signed.
 
 Henry's expression hardly changed. "Because you don't disappear in these clothes. Even when you are covered, you make choices inside the restriction. You push back, then use it. That reads."
 
-The answer went through her more cleanly than praise should have.
+The answer reached her more cleanly than praise.
 
 She leaned back slightly, trying not to show that it had landed.
 
@@ -54,9 +49,7 @@ He did not rush. That was one of the things she had begun to trust about him.
 
 "A real shoot. Proper location. Proper styling. Time to do it well." He watched her face, not the mask. "You would be dressed, posed, adjusted, and directed. Some of the pieces are severe. One or two are severe enough that you would need to surrender most of the practical control."
 
-That could have been a warning.
-
-It did not sound like one.
+The prospect sounded less like a warning than an invitation.
 
 Sonia felt the old split appear in her almost automatically. The part of her raised to hear danger first. The part that had knelt on tiled floors in Shanghai, had taken instruction, had found something in obedience she had not wanted to name. Henry's phrasing reached both parts at once.
 
@@ -76,9 +69,9 @@ She held his gaze.
 
 "Enough that you would have to trust me."
 
-That was the first truly honest thing either of them had said.
+His answer cut through the careful terms of their conversation.
 
-Sonia lowered her eyes for a moment, not as surrender exactly, but to think inside her own body. The thought of being costumed for Henry was exciting. The thought of being arranged by him was worse. Worse in the way that meant better, if she were being honest. She did not yet like how easily those categories had begun to collapse.
+Sonia lowered her eyes for a moment and considered what her body wanted. The thought of being costumed for Henry was exciting. The thought of being arranged by him was worse. Worse in the way that meant better, if she were being honest. She did not yet like how easily those categories had begun to collapse.
 
 *Photographs shown afterward?*
 
@@ -92,7 +85,7 @@ Sonia let out a breath she had not realized she was holding.
 
 That answer mattered.
 
-It mattered because he could have asked for display. He could have asked for obedience. Instead he had asked for trust and had left her room to give it.
+He had asked for trust and left her room to give it.
 
 *You already have ideas,* she signed.
 
@@ -104,7 +97,7 @@ That pleased him. She saw it.
 
 He began with the location: an abandoned villa above the lake, half reclaimed by weather and vines, enough ruined elegance to hold strong shapes without looking theatrical. Then he moved to light, timing, fabric behavior outdoors, how dull stone made brocade look more severe, how a hood changed the relationship between posture and presence, how a woman locked into a silhouette she could not negotiate herself became legible in a different register.
 
-When he spoke about clothes in this mode he did not sound like a collector showing off. He sounded like a man building circumstances.
+When he spoke about clothes, Sonia could see him building a place for her inside them.
 
 Sonia listened and asked sharper questions than he expected. About balance. About whether latex should read as futurity or ceremonial gloss. About the difference between a woman who looked trapped and a woman who looked given over. About how far the line could be pushed before a photograph stopped reading as fashion and turned into simple cruelty.
 
@@ -114,9 +107,7 @@ Henry answered each question seriously.
 
 The sentence sat between them.
 
-Sonia should have disliked it. It was too close to home.
-
-Instead she felt heat rise slowly through her chest.
+Heat rose slowly through Sonia's chest. His words came too close to home.
 
 *Complicit,* she signed back.
 
@@ -142,9 +133,7 @@ She did. Once she started, she could not quite stop. A long latex skirt held out
 
 "You have better taste than most people who think they have opinions about fashion," he said.
 
-That should have sounded dry.
-
-It landed as praise.
+His dry words landed as praise.
 
 Sonia had worn enough masks with gags by now to know what happened in her body when approval struck in the right place. The sensation was not as automatic as it was in Anna. It still had to pass through resistance. But once it got through, it stayed.
 
@@ -168,7 +157,7 @@ Her pulse stepped once, hard.
 
 "I think you want to find out."
 
-The answer hit too close to the bone to dodge.
+She had no answer that would hide what she wanted.
 
 She could have refused then. Could have turned the lunch back into banter and logistics and left with the gentler version of him intact. Instead she looked at him through the lace of her mask and recognized something she had been circling for weeks: she wanted to be seen by him in the condition of surrender, not despite the surrender but through it.
 
@@ -180,7 +169,7 @@ She could have refused then. Could have turned the lunch back into banter and lo
 
 "Then do not ask for them."
 
-That settled it more than reassurance would have.
+His bluntness settled her.
 
 Sonia lowered her gaze, not out of compulsion but because saying yes required passing through a point of shame she could feel in her throat.
 
@@ -198,7 +187,7 @@ He did not pounce on the answer. He let it stand.
 
 One word. Enough.
 
-They spent the rest of lunch on practicalities: timing, transport, what he would bring, what she should wear to arrive in, what level of privacy they could expect. Yet even the logistics carried a charge now, not because either of them spoke crudely, but because the underlying shape had been accepted. Sonia had agreed to let Henry build circumstances around her body and direct her inside them. That was the fact under everything else.
+They spent the rest of lunch on practicalities: timing, transport, what he would bring, what she should wear to arrive in, what level of privacy they could expect. Even the logistics carried a charge now that they had accepted what the shoot would ask of her. Sonia had agreed to let Henry build circumstances around her body and direct her inside them. That was the fact under everything else.
 
 By the time they stood to leave, the afternoon had softened into a pale gold that made the street look briefly less exhausted than it was.
 
@@ -208,9 +197,7 @@ Sonia paused.
 
 "When I tell you to hold still during the shoot, hold still."
 
-There was no threat in it. No performance.
-
-Only expectation.
+He spoke with quiet expectation.
 
 Sonia felt her stomach tighten around the words in a way she knew better than to dismiss.
 

@@ -3,11 +3,9 @@ title: "Chapter 40: Two years earlier: Exploration"
 weight: 40
 ---
 
-
 # Two years earlier: Exploration
 
-Back at home, Mara quickly realized how much she needed to adjust to life with the iGuardian.
-The device's constant grip on her body left little room for error, and she soon understood that even the simplest movements could become uncomfortable if she did them wrong.
+At home, Mara had to relearn how to move in the iGuardian. A careless shift could drive an insert against her or bring a correction.
 
 During the week she was fitted with the device, Philippe hosted a formal dinner.
 Mara's task was to make sure the household staff prepared everything perfectly.
@@ -15,7 +13,7 @@ She moved carefully through the grand hallway, her heels clicking against the ma
 Any time she shifted her weight the wrong way, the iGuardian's inserts pressed uncomfortably against her insides, reminding her to maintain the proper posture: hips straight, chest out, shoulders back.
 
 If she slouched or moved too much against the device, she received a correction.
-The iGuardian seemed to be learning, adjusting its responses to achieve more with less.
+The corrections grew smaller as it learned which ones made her straighten.
 
 When she entered the dining room, she found the staff setting the table.
 The soft rustle of her skirt was the only sound as she approached.
@@ -25,14 +23,11 @@ Mara began to inspect the table settings.
 When she leaned forward slightly to check the alignment of the silverware, she failed to push her back far enough, and the inserts made themselves felt as her hips slipped out of line.
 She quickly corrected her posture, pressing her hips back into the exaggerated pose the iGuardian demanded.
 The shoulder braces forced her chest out even farther, reminding her not to bend the wrong way.
-Every movement became a balancing act she had to master, as if she were learning to stand, walk, and move all over again while maintaining the proper line.
+She held the line as carefully as she once had in ballet class.
 
 She signed her approval to Claire, the head of staff, her hands moving gracefully despite the strain.
 Claire nodded and returned to her work.
-Mara hesitated, feeling the relentless pressure of the corset around her torso and the pull in her back.
-The fact that she could not bend or slouch without triggering a correction frustrated her.
-To cope, she straightened herself even more and focused on her breathing.
-She relied on her ballet and yoga training to hold the posture.
+Mara wanted to stretch her aching back. She found a ballet stance that let her rest without slouching and held it until Philippe entered.
 
 The real challenge came when she had to sit.
 
@@ -67,15 +62,14 @@ Even so, she forced herself to remain still, breathing shallowly inside the tigh
 Later that evening, Mara sat beside Philippe, her posture as rigid as the women's chair she was locked into.
 The chair had a narrow seat, and its backrest had arms that slotted into the iGuardian between her shoulder blades and at the small of her back through narrow slits in her dress.
 Once seated, she was locked in place and held there until someone released her by pressing a button at the top of the chair, far out of her reach.
-The heavy folds of her Victorian-style dress cascaded around her, hiding the mechanics of both the chair and the device.
+The folds of her dress hid the chair's locks.
 
 Across the table, diplomats engaged in lively conversation about matters of state and trade while servants moved efficiently around them, serving dinner.
 The rich aromas of the meal filled the air, but Mara could not partake in the same way.
 Her nourishment came through the feed port in her mask.
 
 A maid approached her silently and attached an elegantly designed bag to the feed port.
-It was filled with nutrient liquid, part of a new technology meant to ensure wards received their sustenance in a controlled and sanitary way.
-From the outside the arrangement looked modest, almost refined, but Mara knew better.
+The bag held her dinner. From across the table, the arrangement might have looked almost refined.
 
 When the maid activated the flow, the feed gag inside Mara's mouth slowly filled and expanded, extending deep into her throat.
 Eventually it filled completely, forcing nutrient liquid down her throat before shrinking slightly and beginning again.
@@ -100,9 +94,7 @@ Each time it released another portion of nutrient liquid, she braced herself and
 Her throat worked mechanically.
 The taste was bland and faintly salty, nothing like the rich food being served to everyone else.
 
-Despite the humiliation, she knew she had to maintain her composure.
-Her role was to sit quietly, hands folded, posture perfect, and endure the feeding process with the same grace and submission expected of her in every other part of her life.
-The discomfort, the control, the loss of even this simple autonomy, all of it reminded her of her place.
+She kept her hands folded while the next pulse swelled in her mouth. No one at the table could see the effort it took to swallow.
 
 Philippe turned slightly toward her and rested a hand affectionately on the back of her chair.
 
@@ -116,7 +108,7 @@ Mara kept her eyes fixed forward, her breathing steady and controlled.
 She swallowed again as another pulse of nutrient slid down her throat, forcing herself to concentrate on the rhythm and routine of it.
 
 Much later that evening, after the dinner was over and the guests had gone, Mara finally lay in bed with her body encased in the rigid shell of the iGuardian.
-It was her first night experiencing the full extent of the device's restrictions, and every sensation felt new and unsettling.
+It was her first night in the device, and she could feel every point where it touched her.
 Philippe had undressed her down to mask, gloves, stockings, and boots, while the corset, neck corset, and shoulder braces had been relaxed for the night.
 
 He attached restraints to her legs, locking them apart by about a meter, and connected a restraint and charging cable to the attachment point between her shoulder blades.
@@ -131,21 +123,9 @@ When he stepped back, satisfied with his work, he gave her a brief nod.
 
 *Good night, Sir,* Mara signed, her hands moving slowly.
 
-Left alone in the darkness, she explored the iGuardian with her gloved hands, trying to familiarize herself with its contours.
-Her fingers traced the hard lines of the breast covers and the smooth unyielding surface of the crotch cover.
-But the moment her touch lingered too near those areas, a searing pain shot through her from the electrodes embedded inside the device.
-The correction was sharp and immediate, a brutal reminder not to test the limits of her chastity.
+She traced the edge of a breast cover with one gloved finger, then let it wander toward the crotch shield. A sharp correction struck before she could touch it. Her hand jerked away, and she waited for Philippe to return, afraid the device had told him she had done something worse. No one came.
 
-Gasping silently, Mara jerked her hands away.
-The lesson was clear.
-Any attempt to touch herself, even unintentionally, would be met with consequences.
-Chastity was not merely expected. It was enforced.
-
-She learned to keep her hands far from the restricted areas, every movement measured to avoid another correction.
-
-The hours of the night stretched on, each one another lesson in stillness and restraint.
-The tension in her body never fully eased.
-The constant pressure of the iGuardian and the restraints kept her on edge even in sleep.
+She kept her hands on the sheet after that. When she finally slept, the tether held her in the same position in which he had left her.
 
 When morning came, the device automatically released Mara from its nighttime restraints.
 The back restraint unclipped with a soft click, and the ankle restraints retracted, allowing her to move again, though the iGuardian remained firmly in place.
@@ -161,8 +141,7 @@ Dressing herself was even harder now in the iGuardian than it had been before, b
 
 She dressed quickly, putting on the Yoyah Sheengzoh and a Victorian-style dressing gown over her gloves, stockings, and boots.
 Once that part of the morning was done, she went to the kitchen to prepare Philippe's tea.
-Every movement was cautious, because any mistake might trigger another correction.
-Balancing the tray, she walked carefully down the hallway, posture as perfect as the device demanded, until she reached Philippe's study.
+Wary of another correction, she carried the tray down the hallway with the posture the device demanded.
 
 He was already seated at his desk, reading through a stack of documents.
 Mara paused, steadying herself before she moved forward.
@@ -173,10 +152,9 @@ Philippe glanced up, a slight smile touching his mouth.
 "Good morning, Mara. You may serve the tea."
 
 Mara positioned herself beside the table, moving with care.
-She already knew how crucial it was to maintain the proper posture at all times.
-The iGuardian was unforgiving in its expectations.
+She bent at the knees, keeping her back upright.
 
-She bent at the knees while keeping her back upright and managed to set the cup down without triggering a correction.
+She set the cup down without triggering a correction.
 The relief was brief, but it brought a small measure of satisfaction.
 
 Philippe observed her closely.
@@ -187,10 +165,4 @@ Her hands finally free, Mara signed back, *Thank you, Sir, and good morning to y
 
 Inside, she felt the familiar mixture of frustration and resignation.
 Every movement took so much effort, so much attention, that even the simplest tasks left her tired.
-Still, she knew she had no choice but to continue, to adapt to these new restrictions until they became second nature.
-
-As she stepped back and waited for Philippe's next instruction, she reminded herself of what she had learned so far.
-The iGuardian was not just a device. It was her life now, dictating every aspect of her existence.
-If she meant to survive inside it, she would have to find some kind of peace in the stillness and in the careful deliberate movements it demanded.
-
-And so Mara began to learn, each day another lesson in the restraint, submission, and formality her role required.
+She stepped back and waited for Philippe's next instruction, keeping the tray steady in both hands.
