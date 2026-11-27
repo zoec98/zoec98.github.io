@@ -52,6 +52,28 @@ Read below, or click on the image for the EPUB download:
 
 # Delphine takes a Break
 
+**Storycodes:** Fsolo, Ff, BDSM, self-bondage, latex, gag, hood, breathplay,
+suspension, spreader bar, orgasm denial, overstimulation, edging,
+electrostim, vacuum bed, plugs, public play, exhibitionism,
+risk-of-discovery, consensual-nonconsent, rural setting, house-sitting.
+
+**A burnt-out self-bondage creator house-sits a Provençal farm, dives into escalating restraints,
+and meets a mysterious woman who tests her limits in the woods.**
+
+*Delphine runs a notorious self-bondage livestream, but success numbed the thrill she craves.
+She escapes Paris to watch over a sunlit farm near Roussillon,
+where the barn hides carriages, frames, and every toy a clever pervert could want.
+Alone and hungry for sensation, she builds scenes that flood her body with pressure and denial:
+latex nights on squeaking sheets,
+motorized suspensions that wring climax after climax, a homemade vacuum bed that seals her in merciless stillness.
+Daylight adventures follow,
+from lake swims in heavy rubber to scouting a secret oak above the road for the perfect spread-eagle.
+There, masked and bound, Delphine becomes bait for chance and courage.
+Oceanmaster's knowing hands find her, the mysterious woman that expertly played her body in a previous story,
+and understands control and reward.
+This story blends inventive hardware kink with sensual, confident touch, celebrates exhibitionist risk without cruelty,
+and follows an adult heroine reclaiming desire on her terms as another woman invites her into a deeper game.*
+
 ## Safewording from Business
 
 Delphine had reached her limit.
@@ -90,7 +112,7 @@ She’d been ready to log off and walk away when the email arrived.
 It was from Amelie.
 
 Amelie and Helen ran a small, dreamy farm somewhere near Roussillon, where lavender fields blurred into rolling hills.
-The email was short, as Amelie’s always were: 
+The email was short, as Amelie’s always were:
 “Taking Helen for an extended break, need a house sitter for six weeks.
 You game?” she’d written.
 That was it.
@@ -121,8 +143,6 @@ She greeted Delphine with a warm hug, the faint scent of leather clinging to her
 “Come, I’ll show you around,” Amelie said, her tone casual,
 as if everything about this arrangement was perfectly normal.
 
-![](farm.jpg)
-
 The farmhouse stood two stories tall, its ochre façade weathered by sun and wind, shutters painted a fading blue.
 Ivy curled along the edges of the stone walls, framing windows that reflected the golden light of late afternoon.
 Inside, the layout was simple:
@@ -142,7 +162,7 @@ Amelie gestured toward the corner with a sly smile.
 Helen was already deep in her role, bound in full pony gear.
 A tight leather corset cinched her waist impossibly small, its design clearly meant for carting.
 Her arms were secured behind her in a box tie, the leather straps cutting clean lines against her skin.
-Blinders framed her face, narrowing her vision, 
+Blinders framed her face, narrowing her vision,
 and a sleek bit curved between her lips, muffling any attempt at speech.
 The reins attached to her bridle were tethered short, holding her in place.
 From her rear protruded a ponytail, glossy and black,
@@ -667,7 +687,7 @@ It was terrifying, exhilarating—a perfect storm of helplessness.
 Time blurred.
 The sensation of being trapped consumed her, her mind cycling through waves of panic and arousal.
 She tried to move, to test the limits of her bonds, but the vacuum bed refused to give even a millimeter.
-She was sweating, but that was inside her suit–which clung tightly against the latex of the vacuum bed.. 
+She was sweating, but that was inside her suit–which clung tightly against the latex of the vacuum bed..
 She could do nothing but lie there, vulnerable, controlled, and utterly at the mercy of her own design.
 The faint sound of her own breathing through the tube became her only anchor,
 a reminder that she was still here, still alive, still bound.
@@ -1109,7 +1129,7 @@ Don’t worry—you won’t come.
 That’s what you want, isn’t it?
 To be helpless and denied?"
 
-Her breath hitched. 
+Her breath hitched.
 And still—she nodded.
 
 The hands came next.
