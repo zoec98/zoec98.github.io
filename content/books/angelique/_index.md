@@ -43,7 +43,6 @@ Read below, or click on the image for the EPUB download:
 
 [![](ang-title.jpg)](angelique.epub)
 
-
 # Angelique
 
 ## Chapter 1: A Dinner in Ibiza
