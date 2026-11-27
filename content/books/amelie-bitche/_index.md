@@ -44,8 +44,21 @@ Read below, or click on the image for the EPUB download:
 
 [![](bitche-title.jpg)](bitche.epub)
 
-
 # The Citadel
+
+**Storycodes:** F/f, BDSM, Bondage, Humiliation, D/s, Exhibitionism, con
+
+**A guided tour of a medieval citadel turns into a sensual lesson in restraint,
+exposure, and surrender.**
+
+*When Sonia joins her colleagues on a tour of the old citadel in Bitche, she expects a history lesson, not an awakening.
+Their guide, Amelie, reveals a private collection of medieval punishment devices and selects Sonia as her subject.
+Locked in branks, stocks, fiddles, and the merciless stork,
+Sonia finds herself displayed, humiliated, and helpless before the group.
+Yet beneath the discomfort, a dangerous spark stirs:
+the thrill of submission and the intoxicating pull of Amelie’s authority.
+What begins as a demonstration becomes an invitation to a darker,
+more intimate encounter—one Sonia never imagined desiring.*
 
 Sonia and her colleagues trailed Amelie through the winding corridors of the old citadel,
 surrounded by the cold, damp stone walls that seemed to breathe the shadows of history.
@@ -495,6 +508,17 @@ and Sonia could feel her heartbeat quickening at the thought of what seven o’c
 
 # The Evening
 
+**Storycodes:** F/f, BDSM, D/s, Bondage, Gags, Blindfold, Sensory-deprivation, Caning, Spanking,
+Humiliation, Chastity-belt, Petplay, Ownership, Praise/Degradation, Aftercare, Consensual
+
+**Sonia returns to Amelie and yields to silence, darkness, strict restraint, stinging cane, and tender aftercare.**
+
+*Night falls, and Sonia answers the invitation that has been burning in her pocket.
+In Amelie’s private rooms she accepts the brank, the blind hush of plugs,
+the unforgiving stocks, and the kiss of a cane that teaches her to crave what she once feared.
+Fed, praised, and gently tended after the storm,
+she wakes bound again to find how deep obedience can go and how sweet it feels to be kept.
+By morning she knows what she wants, and when she kneels to ask for it, Amelie is ready to claim her.*
 
 After the tour ended, Sonia and her travel group gathered at a rustic village inn for a hearty dinner.
 Plates of roasted pork, potatoes, and pitchers of beer filled the table, laughter and conversation flowing easily.
@@ -877,6 +901,23 @@ And in the hours that followed, Amelie showed Sonia, again and again, the depth 
 binding her with both tenderness and unrelenting control, leaving her utterly claimed, utterly transformed.
 
 # The Party
+
+**Storycodes:** F/f, BDSM, D/s, Bondage, Electro, Exhibitionism, Voyeurism, Humiliation, Endurance, Nipple-play,
+Objectification, Petplay, Ownership, Collaring, TPE, Orgasm-from-pain, Heels, Obedience-training, Consensual
+
+**On display at Amelie’s party, Sonia holds perfect stillness through bells,
+spikes, and current, then learns what it means to belong.**
+
+*At a private gathering, Sonia becomes the centerpiece of Amelie’s art of control.
+A one-pole prison holds her open and upright, bells turn every tremor into a spark,
+and guests test her training while Amelie watches with quiet pride.
+Sonia endures, poised in heels and collar,
+discovering how deep her hunger for obedience runs when pain and pleasure fuse.*
+
+*When the doors finally close, electricity becomes a language between them,
+pulling Sonia past the edge and into a clarity she cannot deny.
+The morning brings a new truth sealed in titanium at her throat,
+a collar that names her and a life that fits like purpose: service, stillness, and the warm certainty of being owned.*
 
 Sonia stood quietly, naked but for the bells on her nipples and wrists.
 Her skin prickled under the attention of the room,
