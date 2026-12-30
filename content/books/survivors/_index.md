@@ -41,7 +41,7 @@ description: |
 NC, MC, BDSM, D/s, Hypno, Drug, Training, Hum, Pet, Slavery, Drone, Scifi
 {{% /details %}}
 
-{{% details title="** psychologue riding with a RAID team helps mind-control victims on their way to recovery, or so she thinks.**" %}}
+{{% details title="**A psychologue riding with a RAID team helps mind-control victims on their way to recovery, or so she thinks.**" %}}
 
 It began two years ago, somewhere in Dubai, they said.
 From there it traveled through China, and then into Europe.
