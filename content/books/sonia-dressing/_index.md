@@ -45,9 +45,7 @@ elegance, and submission are woven as tightly as the laces that shape her body.
 
 # EPUB
 
-Read below, or download the EPUB here:
-
-[dressing-sonia.epub](dressing-sonia.epub)
+Read below, or [download the EPUB](dressing-sonia.epub).
 
 # Dressing Sonia
 
