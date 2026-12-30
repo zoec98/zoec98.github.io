@@ -13,8 +13,6 @@ description: |
 ---
 
 
-![](masked-title.jpg)
-
 # Books
 
 - [Book 1: Anna - Chapter 1](001-friday-evening-geneva)
