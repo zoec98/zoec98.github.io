@@ -2,11 +2,41 @@
 title: "Slave to the Machine"
 weight: 180
 bookCollapseSection: false
+date: 2026-11-27T00:00:00Z
+description: |
+  Storycodes: Solo-F, Other/f, F/f, Fpov, self-bondage, latex, nanotech, AI-control, encasement, hood, gag,
+  corset, heels, dildos, catheter, enema, depilation, tease-and-denial, orgasm-denial, electroplay,
+  predicament, training, humiliation, public, consensual-power-exchange, romance
+
+  She built a suit that would not listen to her. Then she put it on.
+
+  Anna lives alone above her data center, with a closet full of latex and nobody to tell about it.
+  When she gets hold of a failed pipeline repair fluid that can take any shape and hold it, she sees a programmable restraint.
+  Her suit follows its rules to the letter, and she wrote every one of them herself.
+  Run by run, she closes another loophole and hands over more control,
+  until what she wants is no longer a program, but somebody who knows her.
+
 ---
+
+{{% details title="**Storycodes**" open=true %}}
+Solo-F, Other/f, F/f, Fpov, self-bondage, latex, nanotech, AI-control, encasement, hood, gag,
+corset, heels, dildos, catheter, enema, depilation, tease-and-denial, orgasm-denial, electroplay,
+predicament, training, humiliation, public, consensual-power-exchange, romance
+{{% /details %}}
+
+{{% details title="**She built a suit that would not listen to her. Then she put it on.**" %}}
+
+_Anna lives alone above her data center, with a closet full of latex and nobody to tell about it.
+When she gets hold of a failed pipeline repair fluid that can take any shape and hold it, she sees a programmable restraint.
+Her suit follows its rules to the letter, and she wrote every one of them herself.
+Run by run, she closes another loophole and hands over more control,
+until what she wants is no longer a program, but somebody who knows her._
+
+{{% /details %}}
 
 # EPUB
 
-[Download the EPUB](slave-to-the-machine.epub)
+Read below, or [download the EPUB](slave-to-the-machine.epub).
 
 # Chapter 1: Incomplete Failure
 
@@ -522,9 +552,9 @@ I built the charging station into a niche beside the kitchen. A jointed arm carr
 
 The washroom was worse.
 
-I converted one stall to a squat toilet. Beside it, I marked the bucket's exact position on the floor and programmed the intake channel to extend along a fixed path to that mark. The care pose was a deep, exact crouch: feet wide, heels down, thighs spread, hands behind my neck. The program guided my joints into position with increasing pressure.
+I converted one stall to a squat toilet. Beside the squat toilet, I marked a spot on the floor for a bucket of enema water. The care pose was a deep, exact crouch: feet wide, heels down, thighs spread, hands behind my neck. The program guided my joints into position with increasing pressure.
 
-For the long run, a narrow catheter would remain inside me, continuous with a waste channel the suit could open and close. I gave that valve to the controller. The anal dildo provided the other seal. Between care cycles I would still feel a filling bladder and the need to piss, but neither piss nor shit would leave me because I wanted it to. Once the suit accepted the crouch, it would drain my bladder first, then retract the anal dildo, draw water for an enema, manage the rest of my waste and clean its own inner surface.
+For the long run, a narrow catheter would remain inside me, continuous with a waste channel the suit could open and close. I gave that valve to the controller. The anal dildo provided the other seal. Between care cycles I would still feel a filling bladder and the need to piss, but neither piss nor shit would leave me because I wanted it to. Once the suit accepted the crouch, it would drain my bladder first. Then the anal dildo would withdraw and reshape itself into an enema tube. I programmed the tube to follow a fixed path into the bucket and draw water from it. The suit would manage the rest of my waste and clean its own inner surface.
 
 I had not merely automated hygiene. I had put every bodily function on somebody else's schedule, except the somebody else was code I had written myself.
 
@@ -1290,7 +1320,7 @@ Air touched my skin.
 
 After two days of perfect enclosure, it felt enormous. Coolness moved across sweat, nipples and the raw sensitive skin between my thighs. I gasped as if the room had become the outdoors.
 
-The material gathered around the puck behind me, flowing into its default slick mound. I crawled forward on hands and one knee, naked except for black streaks that withdrew as the nanocells followed their instruction home.
+The material gathered around the puck behind me on the carpet, flowing into its default slick mound. I crawled forward on hands and one knee, naked except for black streaks that withdrew as the nanocells followed their instruction home.
 
 Then nothing held me.
 
@@ -1350,7 +1380,7 @@ I should have felt restored.
 
 Instead, the relief kept giving way to an ease that felt strangely thin. One afternoon, passing the washroom, I stopped and waited for the paired pinch at my nipples. Nothing came. I walked on, free to decide when to return, still expecting the pinch to catch up with me.
 
-On the fourth day I put my leg on a cushion, connected the old puck to the isolated laptop and opened the logs.
+On the fourth day I wheeled myself back to the meeting-room doorway. I slid a shallow tray under the mound and tipped the whole thing, puck and all, back into the tub. The carpet underneath was dry. I put my leg on a cushion, connected the old puck to the isolated laptop and opened the logs.
 
 The controller had remembered everything.
 
@@ -1631,7 +1661,9 @@ I did not change them.
 
 The teasing program became meaner in smaller, more predictable ways. It could move the two dildos separately or together, thicken them by permitted fractions or curl and flex them like probing fingers. The surface around them could draw my labia apart, spread my ass cheeks or hold both open while the internal shapes moved exploratively inside me.
 
-Elsewhere, broad fields of pressure could close around my hips and breasts like gripping hands. The suit could gather and knead a whole breast, circle a nipple with a moving ridge, pinch and twist it or form a soft seal that pulled in pulses like a sucking mouth. Finer ripples could travel over my nipples or clit like slow licks; the same seals could suck and release while harder points pressed, rolled and kneaded beneath them. It could begin on a timer, at random, or because the telemetry showed arousal. It could combine any of those touches, bring me close to the edge and then stop.
+Elsewhere, broad fields of pressure could close around my hips and breasts like gripping hands. The suit could gather and knead a whole breast, circle a nipple with a moving ridge, pinch and twist it or form a soft seal that pulled in pulses like a sucking mouth. Finer ripples could travel over my nipples or clit like slow licks; the same seals could suck and release while harder points pressed, rolled and kneaded beneath them.
+
+The routine could start on a timer or at random. If the telemetry showed I was already aroused, that alone could start it. It could combine any of those touches, bring me close to the edge and then stop.
 
 It would never allow orgasm. If I passed over the edge, it would punish me and ruin the orgasm, increasing the counter.
 
@@ -5579,7 +5611,7 @@ I stared at the prompt.
 
 My hand trembled above **begin**.
 
-“Understood.”
+“Understood,” I said, and pressed it.
 
 “Then get into the tub, cunt.”
 
@@ -5981,6 +6013,8 @@ She assigned core holds instead.
 
 “Your complaint is recorded,” she said while I strained in a supported extension. “It will not shorten the session.”
 
+At half past ten the night before, I'd stayed where I was. I could have spent the night out of the suit.
+
 On the third day, she dressed me for cleaning.
 
 White spread across the black surface at my chest.
@@ -6025,7 +6059,7 @@ I shifted.
 
 “Not with your hand. Kneel. Spread. Press that sealed cunt of yours down.”
 
-I sank into a wide kneeling squat. My thighs burned while the corset held my back straight. The suit raised a blunt nub outside my sealed cunt, over the base of the vaginal dildo, and pressed it against the cloth. The pressure drove the dildo deeper into me. The white apron edge pointed directly at the floor between my spread legs.
+I sank into a wide kneeling squat. My thighs burned while the corset held my back straight. The suit raised a blunt nub outside my sealed cunt, over the base of the vaginal dildo, and pressed it against the cleaning cloth on the floor. The pressure drove the dildo deeper into me. The white apron edge pointed directly at the floor between my spread legs.
 
 “Better. Now move. You know, like one of those robot vacuums. I received a scrubber with holes.”
 
@@ -8510,7 +8544,7 @@ The second canister had arrived three months earlier. Sarah had spent seven week
 
 My own signature allowed Freya considerably better toys.
 
-I had counted on the strength and balance she had spent months forcing into me. Only recently, standing naked and unsuited, had I understood that my steadier legs and harder thighs belonged to me. Freya had strengthened me without ever letting the training feel like a gift.
+I had counted on the strength and balance she had spent months forcing into me. Only recently, standing naked and unsuited, had I understood that my steadier legs and harder thighs belonged to me. I could put my palms together behind my back without the suit. Freya had strengthened me without ever letting the training feel like a gift.
 
 Now she had taken my sight, my speech and one arm in two soft blows.
 
@@ -8686,7 +8720,7 @@ Freya let me watch the difference.
 
 My thighs tightened at the order.
 
-“Sarah, the diner does not open itself. Put on your muggle clothes and go make people believe you are ordinary.”
+"Sarah, the diner does not open itself. Put on some vanilla clothes over your suit, and go make people believe you are ordinary."
 
 “That's cruel,” Sarah said, reaching for the clothes on the hook. “They already know I run a diner.”
 
