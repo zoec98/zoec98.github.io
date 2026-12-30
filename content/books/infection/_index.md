@@ -10,8 +10,28 @@ description: |
 
   A mysterious virus reshapes women’s bodies and minds into submissive fantasies,  rewriting their desires and identities.
 
+  Sonia brings a virus sample from Shenzhen to Anna's laboratory in Geneva, and both women fall ill.
+  When the fever breaks, Anna knows exactly what was done to her, and finds that obedience has become pleasure.
+  Sonia can still say no, in a world that is learning to wear corsets, gloves and masks, and to ask for permission.
+  While she and Mara search for the people behind the virus,
+  each of them has to find out what surrender means to her, and how much of it is her own.
+
 ---
 
+{{% details title="**Storycodes**" open=true %}}
+M/f, F/f, bdsm, con, mind-control, transformation, submission,
+body-modification, humiliation, conditioning, corruption, latex, retro-femininity, dystopia
+{{% /details %}}
+
+{{% details title="**A mysterious virus reshapes women’s bodies and minds into submissive fantasies, rewriting their desires and identities.**" %}}
+
+_Sonia brings a virus sample from Shenzhen to Anna's laboratory in Geneva, and both women fall ill.
+When the fever breaks, Anna knows exactly what was done to her, and finds that obedience has become pleasure.
+Sonia can still say no, in a world that is learning to wear corsets, gloves and masks, and to ask for permission.
+While she and Mara search for the people behind the virus,
+each of them has to find out what surrender means to her, and how much of it is her own._
+
+{{% /details %}}
 
 # Books
 
