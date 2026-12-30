@@ -4,7 +4,7 @@ weight: 200
 bookCollapseSection: false
 date: 2026-12-30T00:00:00Z
 description: |
-  Storycodes: M/f, M+/f, F/f, NC, bdsm, abduction, captivity, slavery, training, conditioning, collar, cuffs, gag,
+  Storycodes: M/f, M+/f, F/f, CNC, NC, bdsm, abduction, captivity, slavery, training, conditioning, collar, cuffs, gag,
   nudity, high-heels, cattle-prod, slapping, caning, breathplay, orgasm-control, oral, sex, group, public-use,
   humiliation, objectification, auction, dark
 
@@ -16,12 +16,12 @@ description: |
   She thinks that she can say yes, go through with it, and come out the same woman.
   The people who come for her have done this many times before, and they know better.
 
-  This is a dark story. It is graphic, and it is noncon from the abduction onwards.
+  This is a dark story, and it is graphic. Technically, it is CNC, but from the actual abduction onwards there is no choice any more.
 
 ---
 
 {{% details title="**Storycodes**" open=true %}}
-M/f, M+/f, F/f, NC, bdsm, abduction, captivity, slavery, training, conditioning, collar, cuffs, gag,
+M/f, M+/f, F/f, CNC, NC, bdsm, abduction, captivity, slavery, training, conditioning, collar, cuffs, gag,
 nudity, high-heels, cattle-prod, slapping, caning, breathplay, orgasm-control, oral, sex, group, public-use,
 humiliation, objectification, auction, dark
 {{% /details %}}
@@ -34,7 +34,7 @@ Then she hears of the Abduction Society, and finds a bar, and a barkeep who tell
 She thinks that she can say yes, go through with it, and come out the same woman.
 The people who come for her have done this many times before, and they know better._
 
-**This is a dark story. It is graphic, and it is noncon from the abduction onwards.**
+**This is a dark story, and it is graphic. Technically, it is CNC, but from the actual abduction onwards there is no choice any more.**
 
 {{% /details %}}
 
