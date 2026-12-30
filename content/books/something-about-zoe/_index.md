@@ -24,8 +24,6 @@ but the people who control the gateway.
 
 {{% /details %}}
 
-![](zoe-title.jpeg)
-
 # EPUB
 
 Read below, or click on the image for the EPUB download:

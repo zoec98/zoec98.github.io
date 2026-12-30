@@ -70,8 +70,6 @@ This is supposed to be dark horror for Halloween.
 
 {{% /details %}}
 
-![](survivors-title.jpg)
-
 # EPUB
 
 Read below, or click on the image for the EPUB download:
